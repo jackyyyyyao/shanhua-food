@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<script>
+/* =====================================================================
+   店家資料（Google 地圖資料，2026/12/22 查詢）
+   ─ 之後要新增或刪除店家，只要改這個 STORES 陣列 ─
+   欄位：
+     name      店名
+     type      類型：牛肉湯／麵食小吃／便當／火鍋／餐廳
+     rating    Google 評分
+     dishes    主打菜（2～3 道）
+     order     推薦點法
+     price     每人價位（顯示用文字）
+     priceMin / priceMax  每人價位數字（價位篩選用）
+     hoursText 營業時間原文（顯示用）
+     hours     每週營業時間：[星期, 時段]
+               星期用「一二三四五六日」任意組合；多個時段用逗號分隔
+               跨過午夜寫成 24 以上，例如凌晨 2:00 寫成 26:00
+               沒有列到的星期 = 固定公休日
+     holidays  臨時公休日期：'YYYY-MM-DD' 或區間 'YYYY-MM-DD~YYYY-MM-DD'
+     lunchOnly true = 只排進午餐
+   ===================================================================== */
+const STORES = [
+  { name: '阿牛仔牛肉湯（善化店）', type: '牛肉湯', rating: 4.5,
+    dishes: ['現切牛肉湯', '免費肉燥飯'], order: '大碗牛肉湯＋肉燥飯',
+    price: '$100–200', priceMin: 100, priceMax: 200,
+    hoursText: '週二至日 11:00–21:30，週一休',
+    hours: [['二三四五六日', '11:00-21:30']], holidays: [] },
+
+  { name: '合化牛肉湯&爐', type: '牛肉湯', rating: 4.6,
+    dishes: ['溫體牛肉湯', '糖醋牛肉', '牛肉炒蛋'], order: '牛肉湯＋糖醋牛肉＋蒜炒高麗菜，肉燥飯吃到飽',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至五 10:30–14:00、17:00–21:00；週六日 11:00–14:30、17:00–21:00；週一休',
+    hours: [['二三四五', '10:30-14:00,17:00-21:00'], ['六日', '11:00-14:30,17:00-21:00']], holidays: [] },
+
+  { name: '一葉牛肉清湯', type: '牛肉湯', rating: 4.7,
+    dishes: ['牛肉湯', '蔥爆牛肉', '涼拌牛肚'], order: '牛肉湯＋肉燥飯＋涼拌牛肚',
+    price: '$100–200', priceMin: 100, priceMax: 200,
+    hoursText: '週二至日 11:00–14:00、17:00–21:00，週一休',
+    hours: [['二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [] },
+
+  { name: '福勝牛肉湯', type: '牛肉湯', rating: 4.2,
+    dishes: ['牛肉湯', '空心菜炒牛肉', '炒牛雜'], order: '牛肉湯＋肉燥飯＋空心菜炒牛肉',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至日 11:00–14:30、16:30–20:00，週一休',
+    hours: [['二三四五六日', '11:00-14:30,16:30-20:00']], holidays: [] },
+
+  { name: '和味牛肉湯&爐', type: '牛肉湯', rating: 4.1,
+    dishes: ['大碗牛肉湯', '蔥爆牛肉', '酸菜炒牛肉'], order: '大碗牛肉湯＋蔥爆牛肉，白飯和肉燥飯免費',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二 11:00–23:30；週三至日 7:30–23:30；週一休',
+    hours: [['二', '11:00-23:30'], ['三四五六日', '07:30-23:30']], holidays: [] },
+
+  { name: '甕·牛肉湯', type: '牛肉湯', rating: 4.5,
+    dishes: ['牛肉湯', '炒牛雜', '牛肉炒飯'], order: '牛肉湯＋炒牛雜，肉燥飯吃到飽',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至六 9:00–21:40；週日 9:00–21:00；週一休',
+    hours: [['二三四五六', '09:00-21:40'], ['日', '09:00-21:00']], holidays: [] },
+
+  { name: '皇聖食堂', type: '麵食小吃', rating: 4.4,
+    dishes: ['蒜頭蚵仔湯', '章魚跳跳飯', '廣式臘腸蛋炒飯'], order: '章魚跳跳飯＋蒜頭蚵仔湯',
+    price: '$100–200', priceMin: 100, priceMax: 200,
+    hoursText: '每天 10:00–13:30、17:00–20:15',
+    hours: [['一二三四五六日', '10:00-13:30,17:00-20:15']], holidays: [] },
+
+  { name: '超悅涼麵', type: '麵食小吃', rating: 4.6,
+    dishes: ['嘉義涼麵', '豆腐蚵嗲', '三色蛋'], order: '涼麵＋蚵嗲＋味噌湯',
+    price: '$100 內', priceMin: 0, priceMax: 100,
+    hoursText: '每天 9:00–18:00（只排午餐，招牌麵常提早賣完）',
+    hours: [['一二三四五六日', '09:00-18:00']], holidays: [], lunchOnly: true },
+
+  { name: '台南芬菊健康餐廳', type: '餐廳', rating: 4.4,
+    dishes: ['大骨湯麵', '紅燒獅子頭', '原味蘿蔔糕'], order: '大骨湯麵＋獅子頭＋蘿蔔糕',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週一至六 11:00–14:00、17:00–20:30；週日 11:00–14:00、17:00–20:00',
+    hours: [['一二三四五六', '11:00-14:00,17:00-20:30'], ['日', '11:00-14:00,17:00-20:00']], holidays: [] },
+
+  { name: '幕張本鍋（善化總本舖）', type: '火鍋', rating: 4.8,
+    dishes: ['20 多種日式湯頭', '自助吧', '冰淇淋吃到飽'], order: '壽喜燒鍋＋自助吧',
+    price: '$250–400', priceMin: 250, priceMax: 400,
+    hoursText: '每天 11:00–22:00',
+    hours: [['一二三四五六日', '11:00-22:00']], holidays: [] },
+
+  { name: "Millie's Bistro", type: '餐廳', rating: 4.4,
+    dishes: ['干貝海膽義大利麵', '松露薯條', '德國豬腳'], order: '海膽義大利麵＋松露薯條（建議訂位）',
+    price: '$400–1000', priceMin: 400, priceMax: 1000,
+    hoursText: '週二至五 11:00–15:00、17:30–22:30；週六日 11:30–15:00、17:30–22:30；週一休',
+    hours: [['二三四五', '11:00-15:00,17:30-22:30'], ['六日', '11:30-15:00,17:30-22:30']], holidays: [] },
+
+  { name: '嵐日餐廳', type: '餐廳', rating: 4.5,
+    dishes: ['漢堡排飯', '日式家常料理'], order: '漢堡排飯',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週一至五 11:00–13:30、17:00–20:30；週六 10:30–14:00、16:30–20:30；週日休',
+    hours: [['一二三四五', '11:00-13:30,17:00-20:30'], ['六', '10:30-14:00,16:30-20:30']], holidays: [] },
+
+  { name: '廳舍餐廳', type: '火鍋', rating: 4.6,
+    dishes: ['剝皮辣椒雞鍋', '甘蔗鍋', '蝦醬高麗菜'], order: '剝皮辣椒雞鍋＋蝦醬高麗菜＋蝦餅（建議訂位）',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至日 11:00–14:00、17:00–20:30，週一休',
+    hours: [['二三四五六日', '11:00-14:00,17:00-20:30']], holidays: [] },
+
+  { name: '胡同小館', type: '餐廳', rating: 4.5,
+    dishes: ['糖醋魚', '檸檬魚', '沙茶鍋'], order: '個人套餐或檸檬魚合菜',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至日 11:00–14:00、17:00–21:00，週一休',
+    hours: [['二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [] },
+
+  { name: 'Mi-Fa Table', type: '餐廳', rating: 4.7,
+    dishes: ['韓式辣豆腐鍋', '厚切炸豬排咖哩飯', '唐揚雞'], order: '炸豬排咖哩飯＋厚切薯條',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週一至六 11:30–14:00、17:30–20:00；週日休；臨時公休 2026/12/24–12/26、2027/1/2',
+    hours: [['一二三四五六', '11:30-14:00,17:30-20:00']],
+    holidays: ['2026-12-24~2026-12-26', '2027-01-02'] },
+
+  { name: '不弍見 食事処', type: '餐廳', rating: 4.8,
+    dishes: ['極上烏龍麵', '日式炸豬排套餐', '叉燒溏心蛋拉麵'], order: '炸豬排套餐（一定要預約）',
+    price: '$400–600', priceMin: 400, priceMax: 600,
+    hoursText: '週三 17:30–20:30；週四至六 11:30–14:30、17:30–20:30；週日 11:30–14:30；週一二休；臨時公休 2026/12/23–12/24',
+    hours: [['三', '17:30-20:30'], ['四五六', '11:30-14:30,17:30-20:30'], ['日', '11:30-14:30']],
+    holidays: ['2026-12-23~2026-12-24'] },
+
+  { name: '鼎記自製麵所', type: '麵食小吃', rating: 4.6,
+    dishes: ['生蒜麻醬乾麵', '黑胡椒乾麵', '青豆芽菜'], order: '麻醬乾麵＋青豆芽菜＋湯',
+    price: '$100 內', priceMin: 0, priceMax: 100,
+    hoursText: '週一至四 11:00–14:00、17:00–20:00；週五 11:00–14:00；週六日休',
+    hours: [['一二三四', '11:00-14:00,17:00-20:00'], ['五', '11:00-14:00']], holidays: [] },
+
+  { name: '麻豆古早味姐妹麵店（善化店）', type: '麵食小吃', rating: 4.4,
+    dishes: ['軟骨飯', '陽春乾麵', '肉燥米粉'], order: '軟骨飯＋肉燥米粉',
+    price: '$100–150', priceMin: 100, priceMax: 150,
+    hoursText: '週日至五 11:00–14:00、17:00–20:30，週六休',
+    hours: [['日一二三四五', '11:00-14:00,17:00-20:30']], holidays: [] },
+
+  { name: '尋味堂牛肉麵', type: '麵食小吃', rating: 4.4,
+    dishes: ['絲瓜蛤蜊麵', '牛肉麵', '三寶拼盤'], order: '牛肉麵＋三寶拼盤，酸梅湯免費',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '每天 10:30–14:00、16:30–20:15；臨時公休 2027/2/5–2/9',
+    hours: [['一二三四五六日', '10:30-14:00,16:30-20:15']],
+    holidays: ['2027-02-05~2027-02-09'] },
+
+  { name: '玉竹根麵食館', type: '麵食小吃', rating: 4.1,
+    dishes: ['餛飩麵', '水餃', '菜頭排骨湯'], order: '餛飩乾麵＋菜頭排骨湯',
+    price: '$100–150', priceMin: 100, priceMax: 150,
+    hoursText: '週一至四、週六日 11:00–21:00，週五休',
+    hours: [['一二三四六日', '11:00-21:00']], holidays: [] },
+
+  { name: '上品麵食館', type: '麵食小吃', rating: 4.3,
+    dishes: ['扁食麵', '骨肉湯', '滷味'], order: '扁食乾麵＋骨肉湯＋中豆干',
+    price: '$100–150', priceMin: 100, priceMax: 150,
+    hoursText: '週一至五 10:00–19:10，週六日休',
+    hours: [['一二三四五', '10:00-19:10']], holidays: [] },
+
+  { name: '及水火鍋（善糖店）', type: '火鍋', rating: 4.7,
+    dishes: ['鴛鴦鍋', '酸筍豬肉鍋'], order: '酸筍豬肉鍋（建議訂位）',
+    price: '$400–600', priceMin: 400, priceMax: 600,
+    hoursText: '週二至日 11:00–20:00，週一休',
+    hours: [['二三四五六日', '11:00-20:00']], holidays: [] },
+
+  { name: '恬鑫四季溫體牛肉火鍋（善化店）', type: '火鍋', rating: 4.9,
+    dishes: ['水果湯頭溫體牛肉鍋', '麻油牛心湯', '涼拌牛肉'], order: '溫體牛肉鍋＋涼拌牛肉（需訂位）',
+    price: '$400–1000', priceMin: 400, priceMax: 1000,
+    hoursText: '週二至四 17:30–22:00；週五 11:30–13:30、17:30–22:00；週六 11:00–14:30、17:00–22:30；週日 11:00–14:30、17:00–22:00；週一休',
+    hours: [['二三四', '17:30-22:00'], ['五', '11:30-13:30,17:30-22:00'],
+            ['六', '11:00-14:30,17:00-22:30'], ['日', '11:00-14:30,17:00-22:00']], holidays: [] },
+
+  { name: '五鮮級 2.0（善化店）', type: '火鍋', rating: 4.6,
+    dishes: ['現切肉片個人鍋', '自助吧吃到飽'], order: '個人鍋＋自助吧，白飯飲料無限',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '每天 11:00–凌晨 2:00',
+    hours: [['一二三四五六日', '11:00-26:00']], holidays: [] },
+
+  { name: '藝鍋物（善化店）', type: '火鍋', rating: 4.6,
+    dishes: ['臭豆腐鍋', '麻辣牛奶鍋', '海鮮豆腐鍋'], order: '麻辣牛奶鍋，白飯吃到飽',
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週一、週三至五 11:00–14:00、17:00–21:30；週六日 11:00–14:30、17:00–21:30；週二休',
+    hours: [['一三四五', '11:00-14:00,17:00-21:30'], ['六日', '11:00-14:30,17:00-21:30']], holidays: [] },
+
+  { name: '百禾雞腿飯', type: '便當', rating: 4.4,
+    dishes: ['特製雞腿飯', '椒鹽雞排飯'], order: '特製雞腿飯盒',
+    price: '$100–150', priceMin: 100, priceMax: 150,
+    hoursText: '週一至六 8:00–13:15、16:15–19:30；週日 8:00–13:15',
+    hours: [['一二三四五六', '08:00-13:15,16:15-19:30'], ['日', '08:00-13:15']], holidays: [] },
+
+  { name: '弁棠', type: '便當', rating: 4.4,
+    dishes: ['炸蝦＋唐揚雞雙主菜便當', '炸豬排咖哩飯', '鹽烤雞腿便當'], order: '雙主菜便當（只能外帶）',
+    price: '$150–250', priceMin: 150, priceMax: 250,
+    hoursText: '週一至六 10:30–13:30、16:00–19:30，週日休',
+    hours: [['一二三四五六', '10:30-13:30,16:00-19:30']], holidays: [] },
+
+  { name: '百年老店鍋燒意麵（善化店）', type: '麵食小吃', rating: 4.1,
+    dishes: ['原味鍋燒意麵', '鍋燒烏龍', '滷香豬肝'], order: '鍋燒意麵＋滷香豬肝',
+    price: '$100 內', priceMin: 0, priceMax: 100,
+    hoursText: '每天 10:00–20:30',
+    hours: [['一二三四五六日', '10:00-20:30']], holidays: [] },
+];
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>善化午晚餐吃什麼</title>
+<meta name="description" content="台南善化午餐、晚餐美食轉盤，自動判斷今天哪些店有營業。">
+<meta name="theme-color" content="#FF6B35">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="善化吃什麼">
+<meta name="application-name" content="善化吃什麼">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAYAAAA9zQYyAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAB+eSURBVHhe7d0HtBTV/QdwzjEmf6MmUXwSVIKIoLFEUdBYooglauwaW0BFigJGUCkCCkvv5dE70kEEpIs+C4oaRJQuRTq8Xrb33d///Gb27s7emdky9c5jvud8z0ksePfth+HOnZk7dWDjWS1h41kOWJ/eGOla7NnpXS3TVdjfpXeFTJdjz0k2QrpMoktIz03vIqme74gskOg8Yf/oCJHOlels7AXizpTp9LrynUq3gO/kAkeA7kSp1nMECmU6jm59R2CMTEfVd/jSeinfERIdRrcB3yESHSTVhg7fgIYOj1T7C9uI7/sy7YttLG5vuk0cnl5NHHU4zBvOAtjwG77rfwNx0nXYsyG+VtA1pL+F+OrfQoz0Y+zv+K5KdCXp/0FshaAfYc/hu/wciJJ+iP0932WJLiU9F6JLBF2MPY/vovMgwvV8iCxMdAHpHyAyX9B5f4Qw6Qekf4LwXEHnYC/gO1vQWRcmG5op6Iy66Z1OehGEpgk6FVvAd0oBBEknYy+G4CRBJ5LWg+CEehAgLcT+me/4RMeR1ofAWEHHYC/hO/oS8JOOwl7Kd2SiI0gvA/9wQYdhG/Ad2gB8pEOwfwHfYEEHkTYE38CG4CUdgL2cryPR/thGfPsJ+v4Vqb53BXjea8y3r6B9ruTbm7QJeN7lW4c7ItuYbcy1AHM6aBuzjdnimD29CGgbs425FmD29GrKg7Yx25hrA2YONK5k2Jjzx3y4b13Y9HRd2PQU6UXpfVKmT2AL0vt4ej95vAD2d7vYxpwnZk9PAtrGnBdmbNWYutDvgougz3n69Ni7NuZ8Mbs50GsRtI05H8xkmrHm4boiiFp0XosCG7MCzAnQZztszPljxlaNFmPUosmjs405L8zuHjRoG3POmMkJ4Py/i0GqaWGTxNHZxpw3ZnePqwSgbcx5Y8Yef1+MUk13vH6xjVkhZnd3AtrGrAgzWZqbf2uBCKaSckdnG7NizDzo1QS0jVkJZlxj3vmGGKeSbnkxcXS2MSvCLABtY1aKmVw0mdBUDDSfDq1/EXhG2ZjVYHa/Q0DbmFVhxqt/O7qIkebTr5692MasEnMStI1ZHWZyORuPsjTUXIoXaFJHZxuzUszud64WgLYx54w5vPweiKx7DqLbRkL0lyUQO7UFIBqELZOmibDm0vW9+gImdvJbiO7/GCLfj4bw6rYQWvyIjTkPzO63CWgbszzmOY0h8slLEN05DeI1Bzl4cokEgjCs8TUisJna76JLwV1aRv9SaYm7TkB0zzIIbewGgSk32phlMLs40PjYlI05hXnuFRDZ9BJEd02DeOVu2lbWFA0ZIUKbqR937U7/ElkTrzoEkZ/nQ2hNZwhMutHGnMCcAP07HvQZjjmyqQ3Efl1J28k7eLTFoy4NV67FO/P/TUMneuRLCK3uDP7Rjc9ozK63COgzFHP4w79DbN9ciPsy/5Gfb3BOTMOV6sLnX6L/VVWJB10Q3fUhBBc9e0Zidr31VwHoMwXz7Esg8s07WefDauI+uVeEV6rHl6r/E0EucedJCH8zFvxjrz1jMKdAnwmY59SH6Hd9tTkaR70AgRMA7p8BarYAlC4FOD0L4NjIZBc+dpsIsLBjCxpA8W0PJFv2VBuo6tIDXOOngmf+Ught3wnR4lL6v5x34gEXhL+bDP7xN9d6zK5uCBr3yKjNmOc1guj2EQAhJ/1d556IE8CzG6ByA8Cp6Wlw5Vr8SXcRYmG3XHtLGmi5lj7yHNS8PxS8K9dC5NgJemS5JxKEyNZZ4B93c63FLABdCzGrhezdlxdgqcodpemjcz4lwH3rNkHM46FHnT0c7NngH9u81mF2dSWgaxnmyBftIe5XMLXAaQQiPlEowqmke+d0EGHGfnpVMxFUJS25+xEOt/+zL+lPkjU4FQltGlCrMItBWxxz5KNbIVa8hf7uMidcBVCzWdWROFMnNk+/0DLkT/Xh5K33i3Cqben9T4Fr5AQI7d5Hf8KMiZXsBf/sJ2sFZlfXawSgrYx5fiOI7RhHf1eZEzwNUL5KBFDr0kfpDU1uFGHUupUdukJg87f0J86YyM/LwTeqhaUxu94koC2MObLmAYB8phf+I/yqhAQ+vTrs8oYc5vf/UKDL0Vmu5c+34+bauQanIYElr1kWMw8adwG1KObotoH0dyIfPMkr/kCEzYhuGfQsB/rDy68RoTOiuCTozWPNO/zdbPAOvNpymJ086HN40FbCPL8RxE8W0d+DdHCOXLZchMzIRg4Mg5GNm8ChFveIsBlZPGLj+nYuiZ34CXxj7rIUZud/CWgLYcYpRtxznP75ixOP8Cd7x8eKgJnRsqVDRcDMqnPwaIhVVtM/MVG4Kci8VyyD2fnfa3nQVsEc/b4Pd99x1vgOApycLEJlZkNfTBHBMrO4KpLrNCS0eaolMHOgcdd8K2DOaRUjFgSoWCvCxEJZA02KKyLRHC6xh7d/BJ7+1zCN2fkGAc065oOL6Z+vOKEy0f0ULJVV0Fg8WueyzBc9sBk8/a5lFjMPehmCZhTzB3/O7eTPtY2ZubJcWQZNijdGxUMh+qeblljxPvAOuIlJzOmgWcO84HKIV+6if57pwSmGARdHtKgVQGNzmYLEyg+Db0RL5jA7uxDQVsSMd8DpdLlaj1oFNBanINkuoceqT/GoGcLs7HKdADQrmHGakQ0zzpcZW8XIViuBxuKNT9nm1YjaO/h2ZjCnQLOEOducGS9da3Q3nJG1GmjSbJfOY6f3gbd/cyYwOzsj6CUEtMmYc1nNwMvXjJ/8ydWqoLHuWfPpbyIt0cNbwd3netMx16RAM4A52zpz+S4REivVyqCx/sUT6G8kLZH9X5uOuaYTB/pch9mYuSuAmbJzC0DfZwAOzBFBsUqtDNrd7xWA+Y0BfhxGfzNpCX+3xFTMYtAmYOZu/8x0OfvgzwD9X+BBWxi1VUEnMc+9jO/emfQ3lJbA0ndNw1zT6XoBaBMwhxddnflGo+KjAINeTmG2MGorghZhJj2ymv6mUokEwTviIVMw17xOQJuBedaFEM/0uFR1OcCw9mLMFkVtNdCymLH410/JP8cYKzsM7p43GI6ZB70IQRuPOfbTCPrnkErACzC6sxgxXQuhthLojJhJF10D4DxEf3PJhH9YaTjmdNAGYo6sf5T+/OlZNFKMV64WQW0V0DlhJl3ZMuP5j39xb0Mx17xGQBuIGZ82yfgM4LfrxGiz1QKorQA6L8yk37xNf4OpRILgGXSfYZhrXvsbD9owzDjV2DOV/tipnDiQvqKRTxlHzTpoRZhJD31If5PJRHYVGYZZANoYzJFVd9OfN5Vc582ZyjBqlkGrwozFfzfDfNo36w1DMNd05ECf7zACM7eqUbaN/qyp5DNvzlRGUbMKWjVm0gzz6VjVKXB1b6Y7Zh70ggRonTFHNnehP2cq5EqgVmUQNYugNcNMmuFKYnDjZN0xp0DrjBk3TpTday4SzrzerLSMoWYNtOaYsZmmHuEguB3364q5pkMaaJ0wz7wQorsznAiunyvGqFUZQs0SaF0wk37ejv6GkwnvLNIVc02HGwho/TCHF14tO7fiLm0rXdXItYygZgW0rphJj39Cf9PJeIY/rRvmmvYEtE6Ysx6dZ/UXA9SjDKBmAbQhmLHLb5M9iHFHaZ0w86DnCUBrjBnnznIfTPMTwWw1C3XpEq6Rnz6Gyi7dueLjTTQ2vWsYZtIMd+W5+z2gC+bqNNBaY8aj83f8G1IlM6m7GJ3e1RM1wnX9yG+aju9gySG4Az/uNedbuQ6qezlECLWq4ZixS5vJHsyCX8zXBXN1OwJaB8z4tinZF/Ts3SrGZlS1Qo2PguEWCvjulRwBZwsCx934cVd+fPKahqmkpmAmlTtKh4Pg6t1Sc8wJ0H90aI55Rl32js7CqkGND+g6/8dvBqlz8MiN71ShkeZaUzFjsxyltcZc3e5GqBMioDXEjJV9DyA+gUIDM6NKUFd/zm9uY2DwqO2ZtSDvebfpmElljtJxvxucb96sKebqVwlojTGHP/4nPf5UtLrErUVzRY1TC9zYxsTg9rfOkYUiuFJlBjM2w1HaN7uHpph50HMJaG0wY/F1w5LBdWcaldnNhBqnF7gPCEMJ79mXcRrCFGZSmbvxwnu3aIpZAFo7zHgyKPtuQD2vCqqpFGrcyRR3/2cweLSuaN/VGpixG/9Nf4RkXD3v0QxzdVsCWivMM+pCpKg9PeZU9LhnQ6sKUeMrLAyeK+cb3CW0ZvBo9jGT+svpj8AlsGq8Zpir2zajQKvEHJpeF2InZLbyYuVkMFMRNZ74WSi4Cz/zmLEyJ4fRkiOaYU4HrQHm8IK/0uNNZdk4MSDWumkhPWpr5MAiMSDWuu4xetTJeIa31gRz9SsEtAaYsZEv36DHygdvEdX7JiS1/WAwPWprZatDjIi1ek7So+YSWDtVE8w86NkIWj3m0PSLILZ/CT1WPtu/FANiqeO78o+AWT2fthYjYqk/j6FHzCVyYJsmmBOgL+BBq8QcmnYRxN0n6LHyYWntmS7uzISb2tSGhFz8o1A0JFa6Wvr6RDwcBGfnFqoxV79MQGuAObyoGT3OVKS282KleLJam4J/rOMmMDQmVoq/6STiGd1ONebql2+iQCvEjJWdP7N4MYV04Uh6tLUjuKJAQ2KlMjf/B9ZMVY05HbQKzFjZ+bOSjWOMKJ6kemro0daO4KVmvORMY2KhePIqkcj+baoxV79EQKvEHJpqwfkzXrWszdk/X4yJhWaYR9e8fosqzFUc6Jkp0Eoxh+ZcSY8vFRbnz3jFsjasamQL4qFBsVCZebTL8awqzGmgFWOeWgDhlQ/SY+NTfkqMiYXiNMiE7Hj4GTjcbwjUbPme/lv6BOerNCYWKrMVr2fSW6owV7W5mQetBjM28mlHemx8zHwyRa74JwZe6DE4nh27YPOFDbkiasPC4jKezGVw/0eFqjCLQSvAHJpSANGfCumx8WHxhBAvwauMEKdc8Z8RZm+bjrJ/T9fgbkY0KLMrc2IY2vqJKszpoBViDk4pgNiRDfTY+KyeIQZldvFpc5XJF7Twn/+hecu0X0v3lG8XgzK7eEVTIpHDu1RhrmpNQKvAjI1X7KbHxmdaHzEoM4tLdRqcDOYLGhHTfz+XanYkZ20JD8cjkbjPrQozD3p63XTQeWIOTi6QfcSGufufNboBSQj69Kx5yb+O/5vGKPxr+VYz0N/1FqMyuzJmnN3uU4xZDFoB5tD8m+kx8cEjIQ3K7G7N/JrfXJMraP+vR0RI86lmoHFVgQZldqv20KPk4h7eQTHmqv80F4BWgDk4+WIIzZMBjTf80KDMLi4japBcQOPSnHCqceDNnmm/hqHBoyENyuyWfEePkksStALMKdAKMQcnXQyhpa3oMfHB10vQoMyuBvNnTC6gj4+dlPzfuP4c9Wrz31Yc1m5YknnXoWfC24oxU6Dzx4wNr3qCHhOfI3vEoMwsnhBqlFxAkykHLteZjhnD2nq0zJPg3pn9FWOuTIFWhpkDvdIioEd3okeoOLmCJhGuQedS4a+pWfDJaxqVmc0GWgHmyhcJaIWYgxMvhkjRm/SY+LD2lApu3atRLAn6m7fEqMyszNMrgVXTFWPmQU8VgM4Ts6VAa3CFkMSSoFm7YpgBtFLMlS+2EIBWgDk4sR5EvpA+e/cWbQTnwLeYqX/9cnqIipMvaLng3Brv6xBixtUQXebcpUUAO3qz0+Mr6RFy8RPQCjBXvkBAK8QcnFAPwp9JH6FLFi8XHXnM7P4u79BDVBwtQOMJI65+CMeo6114pWsBdnZkp6Vr6BFy4UArxCwArQxzwEKgdz76HD1ExVELGuEKx6bbUVmYEx+IUZlZOdArBaDzxJwAXcCDVoAZG/pYejmsqugrESozu+1WmfVyBVEDunLjp2njKlsm/Uev5jlSKEZlZiu/okfIxTt3qGLMlc8T0AoxBwrrQWjFU/SYuNBHIbP7baPr6SEqjlLQ9HxZ6p/RLQcHiVGZ2apv6RFy8c5wKMZc+fwtUCc0ucChFHOg8M8QWvYvekxcWAONjQWlb4jJN0pACzHjJXGcQxuavd3FqMysDGjPpN6KMXOgAwS0AszY4JwW9Ji4BI6fFIEyuzgmLSIELVchaJxWkL+e7TI4/qbAOTVOTTL9c3mHBmV2PQfoEXJxD+moGHPlcwS0QsyB8fKgQ2Xloi/Z7JavkD4RyTf5gBb+s9kwY4RH+VCpzEuX8o3vsBiU2cUxSYQDrRCzALQyzFwnNqTHlAzOW+kv2sxqtXSXD2jh0lwuQIVTE83C2pIdNuqjR8nF2eMZxZhToJViHsc3XiX9wvLtdz8k+qLNLP4G02Ienc8cmvx/nDdnOzoLf11NH9Xa308Myszu6UaPkEs8HFKFufJZBD1RAFoB5sC4+hA7+gU9Ni6/tH9DhMrsanHxQg60VOj/fq7V7MnwUKUYlNk9NJweJZfo6aOqMFc+e6sAtELMgbH1IbJ9Bj02LseGjxN9UWb34Dt96GHqGuF90flUs1WQso1iUGb35Af0KLmEfvxSFebKfxPQKjBjw0W96LFxKVuxRvRFmd2tN95BD1P34CpHLjco4XwbVzg0w4w5PFoMyuzibzKJ+NfMVYWZAq0MMzb04dP02Lh4du0VfWkstHK9Ns8WMh//CTEmFuqU3sLYM82hCnNFCrRyzIEx9SE47UZ6bFzwBOyb+k1FoMwunqyeETk6RYyJheK8XiLOfm1VYa54hgNdz6EGc2DMJVzjQekN+HY+9pwIFAs9NXU2PdTaFbxwQUNiob/0pkeaTFX7Vqow86AL6znUYg6MvgSih6TnRSyeGGK/v7q5Jkt4zIa1ezdIZU4II8cOqMZc8czfBaBVYPaPvgTCX0o/4sTiPR2kRwZKLx9ZPq6fxZBYqcw9HIENi1VjrniagFaJGRucdz89Ri6szqOxOC6t7u9gJvEwexdShJWZP7vHdFeNWQBaHWb/KOyllptHY/E+6Vo19WD1RBCbaf7crpVqzOmgVWLGRg9Kz6OPj5sigsRS97TuQA/ZmilZKUbEUk8tokfMhZs/a4C54ikCWgPM/pGXQvhz6Xk0i7eS0rX8fLrmBzEg1ipzyyg3f9YAc8VTt0GdwLgEaJWYsYFZd9NjTYblaQepZS+44K2Yu7qIAbFUfMBAJq5hXTXBnAKtAWb/CL6xMuldJU/PWSgCxFr3/PsJiJespYfOdKKH/gfhDd3EgFgrTockEquphKo2d2qCueLJNNDqMftHXAbhIunXDUScLmZXO7C7H38YYuvOA9h4FsDR8fTwmUzk+2Xgbns+uFufDeHVEohYqswN/YENSzTDLACtDWb/8MsgMLEZQER61WBv6w4iSCw0DTPprlcBYgH6IzCT4LK+HGRhmUWNy4gycfZqrRnmiic40PUdWmEmjR6Wfm1XxfpNIkxmVxIz6fe3A4QZe9tsOAD+cU+LMDONWmYPDrz/WUvMFU/cDnUCYwSgNcDsH3YZhD7uQo89GVz3pVGZ1YyYSb+4FOCU9OVaoxP5cTV4e14nQkyXKdR4shqRvj7hWzxZU8zpoDXC7B/WAPyjroR4QPpDnJw6WwTLjOaEWdhvbwKokH7xut7BEz/fkPtEcDOVGdTFy+iPk0z1aw9pirnicQJaS8zYoQ0g8sMsevxc8Koc3hhEAzOyeWMWdmsrgJr/0R9Ll8RO7884vchW01FnODqHfvhKc8wC0Npi9g1tAP7Cm2RPDs08SqvCTMPG1RD/UfrjqUrcWQLhz6ergiysqagzHJ2dPVtrjrk8DbSGmLkOaQCRndK7tONR2owtDjTDTPfrawEODQBw7aA/ak7BI3FoYyF4+zYXgdSipqEOltAflUt473ZdMJc/dkcCtA6YfUP+AoGZMi+1x0fd+gwQgdOzumGWKgLHIzgWoR8aAPED8yC0ciBX/8hHuDmxXoClajjqY1PorzwZ96ieumDmQY+q79ADs28w3+h+6RMpI+fShmKWaXTNvSJkRtcw1BnmzpGjB3TDzIH2EdA6YMYGZsgfpY14KpwFzFgWQGMNQS3zVDfGPZI/OuuBufxRAlonzL5BfKP75W/60fOmJVYwY1kBjdUVNd7zjA8ZSIQcnfXCXP7onQS0fph9gxpCYEor2RUP38FfdbnHgyXMWJZAY3VDLbNFAcbl6KQr5gToS3nQOmH2DWwI3oENIbxF/iTh6MDhIpBqyhpmLGugsZqjznAiGNzyqe6Yyx8hoHXGzHVIU4h7yunPyQVPEHFHIxqmkrKIGcsiaKxmqPFEUOZ5QW4Txg4P646ZBz0iAVpPzAOwl0NgWUf6sybj2vaT6qkHq5ixrILGaoJa5mlujPeDcYZgToE2ADNXx+UQPST9shiMmiuILGPGsgwaqwq1zF4bGO5E8IV/GIK5/F//EILWHzPWP/Fe2RNEjJJ7plnHjGUdNFYRarzXWWZVA+Ps38kwzGUp0MZg9vbHNoLQxkH0504Gn2zJZz5tBcxYK4DG5oUa580yl7cx/nVLDMVc9jABbSBmrv0aQfQX+bXpXOfTVsGMtQpobM6oM8ybIwd2J6YaxmHmQQ8TgDYIM9Y39AaI18jvWpTtKqKVMGOtBBqbFbXMUyiYuNcN1Z2eMBxz2cN3CUAbiJnr+1eAf8bTGefTcieJVsOMtRporCzqDCeBGNfInqZgLnuIgDYBM2lwRQ/655EW+qKLFTFjrQgaK0KNr1jOEH7ebA5mAWhzMHvfuwI87zWG8E8f0T+XtBzo8o6lMWOtChqbRI0v+8mwosHPm+8yDXMCdAMetEmYufa/BqIHN9M/n2TwSuIxR3fLYsZaGTQ2UvSe7LsFMdHyYqh8+T5TMZc9SECbibkvX++gZhAr3kf/nFLBPTJwrwwJLFaolUH7HHdC3Ce/nQNiru70pOmYyx68G+r4hjRwmI2Za58rwTvsNohVn6J/Xun55W0RFivUqqDx6RrcC0QuuKJR070NE5jTQZuMmWvvK8E38m7ZLRCSwYdTJdCwXCuCDsxoR//k04I3HdX0ac8M5rJ/EtCMYObbBHyFj2VHjZu/bDpXBIfVWg10cMVA+ieeFsTsGtyNKcwC0Oxg9rzLl0Ptz4K66it+ZyMJQKzVMqDbng/hrzO/7plVzCnQjGHm2qsJ+EY/mH1OjfcS4NPVEohYqhVA4zZjuKVCpnBzZsamGck+gKAHCUAzhNnTqylX37B7IFYuvRVrWg4PFyFiqayD5ubLGU7+MLiXM0sngDTmsgdaCkAziNnTsym4ezYFT//mEDudYUmPBLfoYnQKwizoHKYYGJaW5uQwl91PQDOMmWuPpuDu/TeI7P+a/jmLg9vfMrhezSJoXJLLNsXAcDfpM3DRJBtmCjTDmHtcBe7ufEOfTqR/3tLBozXu7yyBy4yyBNrTpQG3NW8uCWxaYfrl7Fwxl6ZAWwMz13euAt+UNhB3V9A/e+kcnwZQVFcEzOgyAbrt+fxyXJa5MgZP/tzj3jP1RqN8MZfex4Fu6LASZr5Xg6f/nRD5dSv9PUgHpyF7O5u6bm02aNzNNFZxjP7JSAanGNVdn7UcZh70gIYOq2F2v301uBINfjKJ/j7kg0t8eOncBNhmgcbVi1zmyST8FMP4J020wFx63z1Qx0NAWxCz6y3sX8E7/nmIHstjK1s8YuOuoAZORQwF3fZ8HnKOR2RM9NQxcA3uavgzgFpiLr2XgLYwZq7d+AY+dEDc76a/K/kgbFy/xu1vJRBqWSNAe9+6EkLL+nKbpucavOrnXTTZ0K0G9MIsAG19zK6ufN3v3gqhLUvp7y17vL/w05GvGoswalG9QHs6FkBwbheI7pPf70Qu+FoIo3Y0MgJzOuhagNnV9RpwvcnXM/YFiBz8gf4Ocwsu+eFJpIa4tQSNy244pch16Y0OnvS5hnQ1ZK85IzGXtiKgaxlmJ/a/2GvBO+EV5bAx+A4VvLMPL9aoAK4GNAd40n8gVDQ9rxM8OghZ7/2ZzcRc2qoV1PH0T4CuhZi5vsHXM/pFCO8sor/j/IPAi5fyJ5U7Xsz5xqhcQfv6Nueu4OF6MV6SVgOYJHJwt66vgWAFcwp0LcfMtQv2OvAMewbCP26gv3P1wSVBvJ0Viw8gJN6tQhr7qZBDShfnvth8ViRyDb6cx+V4XbcX9LCGufSeJOgzAzPXztdBTefrwNWrJfgXD4RoyRHagaUTKy8G//KZUP3G47q8B5BlzAnQjXjQZxDmmk6k10PN69eD2/EYBD9fADFXjpfTGUvc54bAZyvA+d6rmr8720qYS1sS0Gcw5mRfw/4NvFO7QbBoAURPqJ+76hl88Tsi9kzoC1Vt7kxBPoMx86DfF4A+wzFz7Ziqs+sd4J3cDYKfLTQdOE4lgpvXcoCrOz0Ilc+3gMrnb+FrY070XgFoG3Ma5poO2Bugpj3f6vY3gPPte8E9sh34lo6CwPo5ENm/DWIVp2l7qhJzVkJ4348Q2LgYfEsngWvQa1Dd9TGofKFFqjZmScyldxPQNuasmKvbkd4I1a8K2hbbDNyDXwL38A5cvbP6Q2DVNAismp6sn3Rlqt45Q8E9pCPfwa9B1X+ac63EvkgqgGxjzohZDNrGrAgz11cEfRl7E9+XboIq0jY3p9pa0ARkG7M6zCVpoG3MNmaLYy65i4C2MduYawHmkrvugzqevo0cNmYbc23AnADdmAdtY7YxWxxzyT8IaBuzjbkWYBaDtjHbmC2MOR20jdnGbHHMJXcS0DZmG3MtwFxy5/1Qx9M7AdrGbGO2OOYUaBuzjbkWYC65Iw20jdnGbG3MxSnQNmYbs/UxF9/OgW7isDHbmGsDZh50LwFoG7ON2cKYi29/AP4fd1GyGPYXef4AAAAASUVORK5CYII=">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+  :root {
+    --orange: #FF6B35; --red: #E63946; --deep: #C1121F; --yellow: #FFC93C;
+    --brown: #5A2E0E; --muted: #8A5A2B; --line: #FFD9B3;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; }
+  body { overflow-x: hidden; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
+    background: linear-gradient(180deg, #FFF3DF 0%, #FFE2BF 100%);
+    background-attachment: fixed;
+    color: var(--brown);
+    min-height: 100vh;
+    -webkit-text-size-adjust: 100%;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  .app { max-width: 560px; margin: 0 auto; padding: 12px 16px 40px; }
+  header { text-align: center; padding: 6px 0 2px; }
+  h1 { font-size: clamp(25px, 7.4vw, 34px); margin: 4px 0 2px; color: var(--red); letter-spacing: 1px; font-weight: 900; }
+  h1 .emoji { font-size: .9em; }
+  .clock { font-size: 14px; color: var(--muted); }
+
+  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: #fff; border-radius: 18px; padding: 4px; margin: 12px 0 4px; box-shadow: 0 4px 14px rgba(230, 100, 30, .15); }
+  .seg button { min-height: 54px; border: 0; border-radius: 14px; background: transparent; font-size: 18px; font-weight: 800; color: #B5652A; line-height: 1.2; transition: background .2s, color .2s; }
+  .seg button small { display: block; font-size: 12px; font-weight: 500; opacity: .85; }
+  .seg button.on { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 3px 10px rgba(230, 57, 70, .35); }
+
+  .wheel-area { position: relative; width: min(100%, 440px); margin: 22px auto 0; aspect-ratio: 1 / 1; }
+  .wheel-ring { position: absolute; inset: 0; border-radius: 50%; background: #fff; box-shadow: 0 12px 30px rgba(193, 18, 31, .28), 0 0 0 6px #FFB703 inset; padding: 9px; overflow: hidden; }
+  .wheel-ring > div { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; }
+  #wheel { width: 100%; height: 100%; display: block; border-radius: 50%; touch-action: none; user-select: none; -webkit-user-select: none; will-change: transform; }
+  .pointer { position: absolute; left: 50%; top: -14px; width: 36px; height: 46px; margin-left: -18px; z-index: 3; transform-origin: 50% 20%; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); pointer-events: none; }
+  .hub { position: absolute; left: 50%; top: 50%; width: 21%; height: 21%; min-width: 56px; min-height: 56px; transform: translate(-50%, -50%); border-radius: 50%; border: 4px solid #fff; background: radial-gradient(circle at 35% 30%, #FF9A5A, var(--red)); color: #fff; font-size: clamp(18px, 5.5vw, 24px); font-weight: 900; box-shadow: 0 4px 12px rgba(0,0,0,.3); z-index: 2; }
+  .hub:disabled { background: #ccc; }
+
+  .spin-btn { display: block; width: 100%; min-height: 58px; margin: 22px 0 8px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #FFB703, #FF6B35 55%, var(--red)); color: #fff; font-size: 21px; font-weight: 900; letter-spacing: 2px; box-shadow: 0 6px 18px rgba(230, 57, 70, .4); transition: transform .1s; }
+  .spin-btn:active:not(:disabled) { transform: scale(.97); }
+  .spin-btn:disabled { background: #d9c7b5; box-shadow: none; color: #fff8ef; }
+  .count { text-align: center; font-size: 15px; color: var(--muted); margin: 0 0 6px; }
+  .count b { color: var(--red); font-size: 18px; }
+  .notice { display: none; background: #FFF8D6; border: 2px dashed #F4A261; border-radius: 16px; padding: 12px 14px; margin: 10px 0; font-size: 15px; line-height: 1.6; text-align: center; }
+  .notice.show { display: block; }
+  .notice button { margin-top: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--orange); color: #fff; font-weight: 700; }
+
+  .panel { background: #fff; border-radius: 20px; padding: 14px 14px 6px; margin: 14px 0; box-shadow: 0 4px 14px rgba(230, 100, 30, .12); }
+  .panel h3 { margin: 0 0 8px; font-size: 16px; color: var(--deep); }
+  .group { margin-bottom: 12px; }
+  .group-title { font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip { min-height: 44px; padding: 0 15px; border-radius: 999px; border: 2px solid var(--line); background: #FFFAF3; font-size: 15px; font-weight: 700; color: #A0522D; }
+  .chip.on { background: var(--orange); border-color: var(--orange); color: #fff; }
+  .toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; border-top: 1px solid #FFEBD6; font-size: 16px; font-weight: 700; cursor: pointer; }
+  .toggle small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
+  .toggle input { appearance: none; -webkit-appearance: none; flex: none; width: 54px; height: 32px; border-radius: 999px; background: #E8D6C3; position: relative; transition: background .2s; cursor: pointer; margin: 0; }
+  .toggle input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.25); transition: left .2s; }
+  .toggle input:checked { background: var(--orange); }
+  .toggle input:checked::after { left: 25px; }
+  .recent-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 12px; font-size: 14px; }
+  .recent-list span { background: #FFF1E0; border-radius: 999px; padding: 6px 12px; }
+  .recent-list .empty { background: none; padding: 6px 0; color: var(--muted); }
+  .link-btn { min-height: 44px; border: 0; background: none; color: var(--red); font-size: 14px; font-weight: 700; padding: 0 4px; text-decoration: underline; }
+
+  details.panel summary { min-height: 44px; display: flex; align-items: center; font-size: 16px; font-weight: 800; color: var(--deep); cursor: pointer; list-style: none; }
+  details.panel summary::-webkit-details-marker { display: none; }
+  details.panel summary::after { content: "▾"; margin-left: auto; transition: transform .2s; }
+  details[open].panel summary::after { transform: rotate(180deg); }
+  .status-list { list-style: none; margin: 0; padding: 0 0 8px; }
+  .status-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid #FFEBD6; font-size: 14px; }
+  .status-list .nm { font-weight: 700; font-size: 15px; }
+  .status-list .hr { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .badge { flex: none; display: inline-block; min-width: 64px; text-align: center; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 800; color: #fff; }
+  .badge.open { background: #2A9D8F; }
+  .badge.rest { background: #F4A261; }
+  .badge.off { background: #9B9B9B; }
+  .foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 18px; line-height: 1.6; }
+
+  /* 結果卡片 */
+  .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(70, 25, 0, .55); display: none; align-items: center; justify-content: center; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+  .overlay.show { display: flex; animation: fade .25s ease; }
+  .card { position: relative; width: 100%; max-width: 460px; max-height: calc(100vh - 32px); overflow-y: auto; background: #fff; border-radius: 26px; padding: 22px 18px 18px; box-shadow: 0 20px 50px rgba(0,0,0,.35); border-top: 8px solid var(--orange); }
+  .overlay.show .card { animation: pop .6s cubic-bezier(.2, 1.5, .4, 1); }
+  .close-x { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; border: 0; background: none; font-size: 24px; color: #b08060; }
+  .r-label { text-align: center; font-size: 14px; font-weight: 700; color: var(--muted); }
+  .r-name { text-align: center; font-size: clamp(24px, 7vw, 30px); margin: 4px 0 8px; color: var(--red); line-height: 1.25; font-weight: 900; }
+  .r-meta { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  .r-meta span { border-radius: 999px; padding: 5px 12px; font-size: 14px; font-weight: 800; }
+  .r-rate { background: #FFF3C4; color: #B7791F; }
+  .r-type { background: #FFE3D3; color: #C0461B; }
+  .r-status { color: #fff; }
+  .r-status.open { background: #2A9D8F; } .r-status.rest { background: #F4A261; } .r-status.off { background: #9B9B9B; }
+  .r-rows { margin: 0; }
+  .r-rows > div { display: grid; grid-template-columns: 5.2em 1fr; gap: 8px; padding: 9px 0; border-top: 1px dashed #FFD3A8; font-size: 15px; line-height: 1.55; }
+  .r-rows dt { font-weight: 800; color: var(--muted); }
+  .r-rows dd { margin: 0; }
+  .dish { display: inline-block; background: #FFF1E0; border-radius: 8px; padding: 1px 8px; margin: 2px 4px 2px 0; }
+  .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; border-radius: 16px; border: 0; font-size: 17px; font-weight: 800; text-decoration: none; margin-top: 10px; }
+  .btn-map { background: #fff; color: #1A73E8; border: 2px solid #1A73E8; }
+  .btn-go { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 4px 12px rgba(230, 57, 70, .35); }
+  .btn-again { background: #FFF1E0; color: #A0522D; }
+  .btn-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
+  .r-note { margin: 10px 0 2px; font-size: 13px; color: #B5452B; background: #FFF4EE; border-radius: 10px; padding: 8px 10px; line-height: 1.5; }
+
+  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(30px); background: rgba(90, 46, 14, .92); color: #fff; padding: 12px 20px; border-radius: 999px; font-size: 15px; font-weight: 700; opacity: 0; transition: .3s; z-index: 70; pointer-events: none; white-space: nowrap; }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  #confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+
+  @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.06); opacity: 1; } 80% { transform: scale(.97); } 100% { transform: scale(1); } }
+  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes wiggle { 0% { transform: rotate(0); } 40% { transform: rotate(-14deg); } 100% { transform: rotate(0); } }
+  .pointer.tick { animation: wiggle .12s ease-out; }
+  @media (prefers-reduced-motion: reduce) { .overlay.show .card { animation: none; } }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <h1><span class="emoji">🍜</span> 善化午晚餐吃什麼 <span class="emoji">🎡</span></h1>
+    <div class="clock" id="clock">讀取時間中…</div>
+  </header>
+
+  <div class="seg" role="tablist" aria-label="餐別">
+    <button type="button" data-meal="lunch" role="tab">☀️ 午餐<small>11:00–14:00</small></button>
+    <button type="button" data-meal="dinner" role="tab">🌙 晚餐<small>17:00–20:30</small></button>
+  </div>
+
+  <div class="wheel-area" id="wheelArea">
+    <svg class="pointer" id="pointer" viewBox="0 0 36 46" aria-hidden="true">
+      <path d="M18 44 L3 12 A15 15 0 1 1 33 12 Z" fill="#C1121F" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="18" cy="14" r="5" fill="#FFC93C"/>
+    </svg>
+    <div class="wheel-ring"><div><canvas id="wheel" aria-label="美食轉盤"></canvas></div></div>
+    <button type="button" class="hub" id="hubBtn" aria-label="開始轉">轉</button>
+  </div>
+
+  <button type="button" class="spin-btn" id="spinBtn">🎯 開始轉</button>
+  <p class="count" id="count"></p>
+  <div class="notice" id="notice"></div>
+
+  <section class="panel" aria-label="篩選">
+    <h3>🔍 篩選條件</h3>
+    <div class="group">
+      <div class="group-title">每人價位</div>
+      <div class="chips" id="priceChips">
+        <button type="button" class="chip on" data-price="all">全部</button>
+        <button type="button" class="chip" data-price="low">$150 以下</button>
+        <button type="button" class="chip" data-price="mid">$150–300</button>
+        <button type="button" class="chip" data-price="high">$300 以上</button>
+      </div>
+    </div>
+    <div class="group">
+      <div class="group-title">類型（可複選）</div>
+      <div class="chips" id="typeChips">
+        <button type="button" class="chip on" data-type="all">全部</button>
+        <button type="button" class="chip" data-type="牛肉湯">🐮 牛肉湯</button>
+        <button type="button" class="chip" data-type="麵食小吃">🍜 麵食小吃</button>
+        <button type="button" class="chip" data-type="便當">🍱 便當</button>
+        <button type="button" class="chip" data-type="火鍋">🍲 火鍋</button>
+        <button type="button" class="chip" data-type="餐廳">🍽️ 餐廳</button>
+      </div>
+    </div>
+    <label class="toggle">
+      <span>只顯示現在營業中<small>依台灣現在時間判斷</small></span>
+      <input type="checkbox" id="openNowChk">
+    </label>
+    <label class="toggle">
+      <span>排除最近吃過<small>最近選定的 3 間店不放進轉盤</small></span>
+      <input type="checkbox" id="excludeRecentChk">
+    </label>
+    <div class="group-title" style="margin-top:6px">最近吃過</div>
+    <div class="recent-list" id="recentList"></div>
+  </section>
+
+  <details class="panel" id="statusPanel">
+    <summary>📋 今天各店營業狀態</summary>
+    <ul class="status-list" id="statusList"></ul>
+  </details>
+
+  <p class="foot">店家資料為 Google 地圖資料，2026/12/22 查詢<br>臨時公休以 Google 地圖為準</p>
+</div>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="rName">
+  <div class="card" id="card">
+    <button type="button" class="close-x" id="closeX" aria-label="關閉">✕</button>
+    <div class="r-label">🎉 今天就決定是你了！</div>
+    <h2 class="r-name" id="rName"></h2>
+    <div class="r-meta">
+      <span class="r-rate" id="rRate"></span>
+      <span class="r-type" id="rType"></span>
+      <span class="r-status" id="rStatus"></span>
+    </div>
+    <dl class="r-rows">
+      <div><dt>主打菜</dt><dd id="rDishes"></dd></div>
+      <div><dt>推薦點法</dt><dd id="rOrder"></dd></div>
+      <div><dt>每人價位</dt><dd id="rPrice"></dd></div>
+      <div><dt>今天營業</dt><dd id="rHours"></dd></div>
+    </dl>
+    <a class="btn btn-map" id="rMap" href="#" target="_blank" rel="noopener">📍 Google 地圖確認營業</a>
+    <p class="r-note">⚠️ 臨時公休以 Google 地圖為準，出發前請點上方按鈕確認</p>
+    <div class="btn-row">
+      <button type="button" class="btn btn-go" id="goBtn">就吃這間！</button>
+      <button type="button" class="btn btn-again" id="againBtn">再抽一次</button>
+    </div>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function () {
+  'use strict';
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+  const TAU = Math.PI * 2;
+  const DAY_CH = '日一二三四五六';
+  const MEALS = {
+    lunch:  { label: '午餐', start: 11 * 60, end: 14 * 60 },
+    dinner: { label: '晚餐', start: 17 * 60, end: 20 * 60 + 30 },
+  };
+  const MIN_OVERLAP = 30; // 店家營業時段與餐別時段至少重疊 30 分鐘才放進轉盤
+  const COLORS = [
+    ['#E63946', '#fff'], ['#FF9F1C', '#fff'], ['#FFD166', '#6B2E00'], ['#F25C05', '#fff'],
+    ['#FFB703', '#6B2E00'], ['#C1121F', '#fff'], ['#FF7B54', '#fff'], ['#FFE08A', '#6B2E00'],
+  ];
+  const RECENT_KEY = 'shanhuaFoodRecent';
+
+  // ---------- 解析店家營業時間 ----------
+  const toMin = t => { const [h, m] = t.trim().split(':').map(Number); return h * 60 + (m || 0); };
+  const pad = n => String(n).padStart(2, '0');
+  const fmtMin = m => (m >= 1440 ? '凌晨 ' : '') + pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60);
+
+  STORES.forEach(s => {
+    s.week = [[], [], [], [], [], [], []];
+    (s.hours || []).forEach(([days, ranges]) => {
+      for (const ch of days) {
+        const d = DAY_CH.indexOf(ch);
+        if (d < 0) continue;
+        ranges.split(',').forEach(r => {
+          const [a, b] = r.split('-');
+          s.week[d].push([toMin(a), toMin(b)]);
+        });
+      }
+    });
+    s.week.forEach(list => list.sort((x, y) => x[0] - y[0]));
+    s.offRanges = (s.holidays || []).map(h => {
+      const [a, b] = h.split('~').map(x => x.trim());
+      return [a, b || a];
+    });
+    s.short = s.name.replace(/（[^）]*）|\([^)]*\)/g, '').trim();
+  });
+
+  // ---------- 台灣時間 ----------
+  // 測試用：網址加 ?t=2026-12-23T12:00 可模擬指定的台灣時間
+  let timeOffset = 0;
+  try {
+    const t = new URLSearchParams(location.search).get('t');
+    if (t) { const ms = Date.parse(t + (t.length <= 16 ? ':00' : '') + '+08:00'); if (!isNaN(ms)) timeOffset = ms - Date.now(); }
+  } catch (e) { /* ignore */ }
+
+  function twParts(ms) {
+    const t = new Date(ms + 8 * 3600e3); // 台灣 UTC+8，無日光節約
+    const y = t.getUTCFullYear(), mo = t.getUTCMonth() + 1, d = t.getUTCDate();
+    return { y, mo, d, dow: t.getUTCDay(), min: t.getUTCHours() * 60 + t.getUTCMinutes(), date: `${y}-${pad(mo)}-${pad(d)}` };
+  }
+  function getNow() {
+    const ms = Date.now() + timeOffset;
+    const now = twParts(ms);
+    now.prev = twParts(ms - 864e5);
+    return now;
+  }
+
+  const isOff = (s, date) => s.offRanges.some(([a, b]) => date >= a && date <= b);
+
+  function dayInfo(s, now) {
+    const holiday = isOff(s, now.date);
+    const fixedOff = s.week[now.dow].length === 0;
+    const ranges = holiday || fixedOff ? [] : s.week[now.dow];
+    // 前一天跨夜營業（例如營業到凌晨 2:00）
+    const carry = !isOff(s, now.prev.date) && s.week[now.prev.dow].some(r => r[1] > 1440 && now.min + 1440 < r[1]);
+    const openNow = carry || ranges.some(r => now.min >= r[0] && now.min < r[1]);
+    let status, cls, detail = '';
+    if (openNow) {
+      status = '營業中'; cls = 'open';
+      const cur = ranges.find(r => now.min >= r[0] && now.min < r[1]);
+      if (cur) detail = `營業到 ${fmtMin(cur[1])}`;
+    } else if (!ranges.length) {
+      status = '今日公休'; cls = 'off';
+      detail = holiday ? '臨時公休' : '固定公休日';
+    } else {
+      status = '休息中'; cls = 'rest';
+      const next = ranges.find(r => r[0] > now.min);
+      detail = next ? `${fmtMin(next[0])} 開始營業` : '今日已打烊';
+    }
+    const hoursStr = ranges.length ? ranges.map(r => `${fmtMin(r[0])}–${fmtMin(r[1])}`).join('、') : (holiday ? '今日臨時公休' : '今日固定公休');
+    return { ranges, holiday, fixedOff, openNow, status, cls, detail, hoursStr };
+  }
+
+  function overlapMeal(ranges, meal) {
+    const m = MEALS[meal];
+    return ranges.reduce((sum, [a, b]) => sum + Math.max(0, Math.min(b, m.end) - Math.max(a, m.start)), 0);
+  }
+
+  function priceMatch(s, p) {
+    if (p === 'low') return s.priceMin < 150;
+    if (p === 'mid') return s.priceMin < 300 && s.priceMax > 150;
+    if (p === 'high') return s.priceMax > 300;
+    return true;
+  }
+
+  // ---------- 最近吃過 ----------
+  function loadRecent() {
+    try { const a = JSON.parse(localStorage.getItem(RECENT_KEY) || '[]'); return Array.isArray(a) ? a.slice(0, 3) : []; }
+    catch (e) { return []; }
+  }
+  function saveRecent(name) {
+    const list = [name, ...loadRecent().filter(n => n !== name)].slice(0, 3);
+    try { localStorage.setItem(RECENT_KEY, JSON.stringify(list)); } catch (e) { /* ignore */ }
+  }
+
+  // ---------- 狀態 ----------
+  const state = {
+    meal: null, manualMeal: false, price: 'all', types: new Set(),
+    openNow: false, excludeRecent: false,
+  };
+  let cands = [];
+  let wheelKey = '';
+  let rot = 0;
+  let spinning = false;
+  let dragging = null;
+  let lastIdx = -1;
+  let current = null;
+
+  function autoMeal(now) { return now.min < 15 * 60 + 30 ? 'lunch' : 'dinner'; }
+
+  function computeCandidates(now) {
+    const recent = loadRecent();
+    return STORES.filter(s => {
+      const info = dayInfo(s, now);
+      if (!info.ranges.length) return false;                       // 固定公休／臨時公休
+      if (state.meal === 'dinner' && s.lunchOnly) return false;     // 只排午餐
+      if (overlapMeal(info.ranges, state.meal) < MIN_OVERLAP) return false; // 該餐別沒營業
+      if (state.openNow && !info.openNow) return false;
+      if (!priceMatch(s, state.price)) return false;
+      if (state.types.size && !state.types.has(s.type)) return false;
+      if (state.excludeRecent && recent.includes(s.name)) return false;
+      return true;
+    });
+  }
+
+  function render() {
+    const now = getNow();
+    if (!state.meal) state.meal = autoMeal(now);
+    $('#clock').textContent = `台灣時間 ${now.mo}/${now.d}（${DAY_CH[now.dow]}）${pad(Math.floor(now.min / 60))}:${pad(now.min % 60)}`;
+    $$('.seg button').forEach(b => {
+      const on = b.dataset.meal === state.meal;
+      b.classList.toggle('on', on);
+      b.setAttribute('aria-selected', on);
+    });
+
+    if (!spinning) {
+      cands = computeCandidates(now);
+      const key = cands.map(s => s.name).join('|');
+      if (key !== wheelKey) { wheelKey = key; drawWheel(); }
+    }
+
+    const n = cands.length;
+    const enough = n >= 2;
+    $('#spinBtn').disabled = !enough || spinning;
+    $('#hubBtn').disabled = !enough || spinning;
+    $('#count').innerHTML = `${MEALS[state.meal].label}轉盤上有 <b>${n}</b> 間店`;
+    const notice = $('#notice');
+    if (!enough) {
+      notice.classList.add('show');
+      if (n === 1) {
+        notice.innerHTML = `符合條件的店只有 1 間：<b>${esc(cands[0].name)}</b><br>放寬篩選條件就能轉囉！<br><button type="button" id="onlyOneBtn">直接看這間</button>`;
+        $('#onlyOneBtn').onclick = () => showResult(cands[0]);
+      } else {
+        notice.innerHTML = '😢 目前沒有符合條件的店家<br>試試切換餐別、關掉「只顯示現在營業中」或放寬篩選條件';
+      }
+    } else {
+      notice.classList.remove('show');
+    }
+
+    // 最近吃過
+    const recent = loadRecent();
+    $('#recentList').innerHTML = recent.length
+      ? recent.map(r => `<span>${esc(r)}</span>`).join('') + '<button type="button" class="link-btn" id="clearRecent">清除</button>'
+      : '<span class="empty">還沒有紀錄，抽中後按「就吃這間！」就會記住</span>';
+    const cr = $('#clearRecent');
+    if (cr) cr.onclick = () => { try { localStorage.removeItem(RECENT_KEY); } catch (e) {} render(); toast('已清除最近吃過'); };
+
+    // 營業狀態清單
+    const order = { open: 0, rest: 1, off: 2 };
+    const rows = STORES.map(s => ({ s, info: dayInfo(s, now) }))
+      .sort((a, b) => order[a.info.cls] - order[b.info.cls]);
+    $('#statusList').innerHTML = rows.map(({ s, info }) =>
+      `<li><span class="badge ${info.cls}">${info.status}</span><div><div class="nm">${esc(s.name)}</div><div class="hr">${esc(info.hoursStr)}${info.detail ? '｜' + esc(info.detail) : ''}</div></div></li>`
+    ).join('');
+  }
+
+  function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+  // ---------- 轉盤繪製 ----------
+  const canvas = $('#wheel');
+  const ctx = canvas.getContext('2d');
+
+  function drawWheel() {
+    const size = Math.max(200, Math.round(canvas.clientWidth || 300));
+    const dpr = Math.min(window.devicePixelRatio || 1, 3);
+    canvas.width = size * dpr; canvas.height = size * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const r = size / 2, cx = r, cy = r;
+    ctx.clearRect(0, 0, size, size);
+    const n = cands.length;
+
+    if (n < 2) {
+      ctx.fillStyle = '#F1E3D3';
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.fill();
+      ctx.fillStyle = '#B79A7D';
+      ctx.font = `700 ${Math.round(r / 9)}px ${getComputedStyle(document.body).fontFamily}`;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      ctx.fillText(n === 1 ? '只有 1 間店' : '沒有符合的店', cx, cy - r * 0.42);
+      return;
+    }
+
+    const seg = TAU / n;
+    const font = getComputedStyle(document.body).fontFamily;
+    const hubR = Math.max(28, size * 0.105) + 6;
+    for (let i = 0; i < n; i++) {
+      let ci = i % COLORS.length;
+      if (i === n - 1 && ci === 0 && n > 1) ci = 3; // 避免頭尾同色相鄰
+      const [bg, fg] = COLORS[ci];
+      const a0 = -Math.PI / 2 + i * seg, a1 = a0 + seg;
+      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, a0, a1); ctx.closePath();
+      ctx.fillStyle = bg; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 1.5; ctx.stroke();
+
+      // 文字（沿半徑方向）
+      ctx.save();
+      ctx.translate(cx, cy);
+      ctx.rotate(a0 + seg / 2);
+      ctx.fillStyle = fg; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+      const label = cands[i].short;
+      const outer = r - 12;
+      let fs = Math.min(19, r / 8.5, r * seg * 0.42);
+      let maxLen = 0;
+      const fit = () => {
+        maxLen = Math.min(outer - hubR, outer - (fs * 1.1) / Math.sin(Math.min(seg, Math.PI / 2)));
+        ctx.font = `800 ${fs}px ${font}`;
+        return ctx.measureText(label).width <= maxLen;
+      };
+      while (!fit() && fs > 10) fs -= 0.5;
+      let text = label;
+      if (ctx.measureText(text).width > maxLen) {
+        while (text.length > 1 && ctx.measureText(text + '…').width > maxLen) text = text.slice(0, -1);
+        text += '…';
+      }
+      ctx.fillText(text, outer, 0);
+      ctx.restore();
+    }
+    // 外圈小燈
+    const dots = Math.max(12, Math.min(24, n));
+    for (let i = 0; i < dots; i++) {
+      const a = i * TAU / dots;
+      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * (r - 4), cy + Math.sin(a) * (r - 4), 2.2, 0, TAU);
+      ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.fill();
+    }
+  }
+
+  function applyRot() { canvas.style.transform = `rotate(${rot}rad)`; }
+  function indexAtPointer() {
+    const n = cands.length; if (n < 2) return -1;
+    const off = ((-rot % TAU) + TAU) % TAU;
+    return Math.min(n - 1, Math.floor(off / (TAU / n)));
+  }
+  function tickPointer() {
+    const idx = indexAtPointer();
+    if (idx !== lastIdx) {
+      lastIdx = idx;
+      const p = $('#pointer');
+      p.classList.remove('tick'); void p.getBoundingClientRect(); p.classList.add('tick');
+    }
+  }
+
+  // ---------- 轉動 ----------
+  function spin(dir) {
+    if (spinning || cands.length < 2) return;
+    dir = dir < 0 ? -1 : 1;
+    spinning = true;
+    render();
+    const duration = 3000 + Math.random() * 2000;              // 3～5 秒
+    const delta = dir * (TAU * (5 + Math.random() * 3) + Math.random() * TAU);
+    const start = rot;
+    const t0 = performance.now();
+    const ease = p => 1 - Math.pow(1 - p, 4);                   // 由快到慢
+    function frame(t) {
+      const p = Math.min(1, (t - t0) / duration);
+      rot = start + delta * ease(p);
+      applyRot(); tickPointer();
+      if (p < 1) requestAnimationFrame(frame);
+      else finish();
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function finish() {
+    rot = ((rot % TAU) + TAU) % TAU; applyRot();
+    const store = cands[indexAtPointer()];
+    spinning = false;
+    const ua = navigator.userActivation;
+    if (navigator.vibrate && (!ua || ua.hasBeenActive)) { try { navigator.vibrate(200); } catch (e) { /* ignore */ } }
+    showResult(store);
+    render();
+  }
+
+  // ---------- 手指滑動轉盤 ----------
+  function angleOf(e) {
+    const b = canvas.getBoundingClientRect();
+    return Math.atan2(e.clientY - (b.top + b.height / 2), e.clientX - (b.left + b.width / 2));
+  }
+  canvas.addEventListener('pointerdown', e => {
+    if (spinning || cands.length < 2) return;
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+    const a = angleOf(e);
+    dragging = { last: a, samples: [{ t: performance.now(), rot }], moved: 0 };
+    e.preventDefault();
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!dragging) return;
+    const a = angleOf(e);
+    let d = a - dragging.last;
+    if (d > Math.PI) d -= TAU; else if (d < -Math.PI) d += TAU;
+    dragging.last = a;
+    dragging.moved += Math.abs(d);
+    rot += d; applyRot(); tickPointer();
+    const now = performance.now();
+    dragging.samples.push({ t: now, rot });
+    while (dragging.samples.length > 2 && now - dragging.samples[0].t > 120) dragging.samples.shift();
+  });
+  function endDrag() {
+    if (!dragging) return;
+    const s = dragging.samples, now = performance.now();
+    const first = s[0], last = s[s.length - 1];
+    const dt = Math.max(1, last.t - first.t);
+    const v = (last.rot - first.rot) / dt;   // rad/ms
+    const fresh = now - last.t < 100;
+    const moved = dragging.moved;
+    dragging = null;
+    if (fresh && Math.abs(v) > 0.002 && moved > 0.15) spin(Math.sign(v));
+  }
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+
+  // ---------- 結果卡片 ----------
+  function showResult(s) {
+    current = s;
+    const info = dayInfo(s, getNow());
+    $('#rName').textContent = s.name;
+    $('#rRate').textContent = `★ ${s.rating.toFixed(1)}`;
+    $('#rType').textContent = s.type;
+    const st = $('#rStatus');
+    st.textContent = info.status; st.className = 'r-status ' + info.cls;
+    $('#rDishes').innerHTML = s.dishes.map(d => `<span class="dish">${esc(d)}</span>`).join('');
+    $('#rOrder').textContent = s.order;
+    $('#rPrice').textContent = s.price;
+    $('#rHours').textContent = info.hoursStr + (info.detail ? `（${info.detail}）` : '');
+    $('#rMap').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' 台南善化');
+    const ov = $('#overlay');
+    ov.classList.remove('show'); void ov.offsetWidth; ov.classList.add('show');
+    $('#card').scrollTop = 0;
+    confetti();
+  }
+  function closeResult() { $('#overlay').classList.remove('show'); }
+
+  $('#goBtn').addEventListener('click', () => {
+    if (current) saveRecent(current.name);
+    closeResult(); render();
+    toast(`就決定吃 ${current ? current.short : ''}，祝用餐愉快！`);
+  });
+  $('#againBtn').addEventListener('click', () => { closeResult(); setTimeout(() => spin(1), 250); });
+  $('#closeX').addEventListener('click', closeResult);
+  $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeResult(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeResult(); });
+
+  // ---------- 彩帶 ----------
+  function confetti() {
+    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const c = $('#confetti'), g = c.getContext('2d');
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const W = c.width = innerWidth * dpr, H = c.height = innerHeight * dpr;
+    const cols = ['#E63946', '#FF9F1C', '#FFD166', '#F25C05', '#FFB703', '#2A9D8F', '#fff'];
+    const parts = Array.from({ length: 150 }, () => ({
+      x: W / 2 + (Math.random() - 0.5) * W * 0.4, y: H * 0.42,
+      vx: (Math.random() - 0.5) * 16 * dpr, vy: (-Math.random() * 15 - 5) * dpr,
+      w: (6 + Math.random() * 6) * dpr, h: (9 + Math.random() * 9) * dpr,
+      r: Math.random() * TAU, vr: (Math.random() - 0.5) * 0.35, c: cols[(Math.random() * cols.length) | 0],
+    }));
+    const t0 = performance.now(), life = 2800;
+    function f(t) {
+      const el = t - t0;
+      g.clearRect(0, 0, W, H);
+      g.globalAlpha = Math.max(0, 1 - Math.max(0, el - 1800) / 1000);
+      parts.forEach(p => {
+        p.vy += 0.38 * dpr; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+        g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c;
+        g.fillRect(-p.w / 2, -p.h / 2 * Math.abs(Math.cos(p.r * 2)), p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1);
+        g.restore();
+      });
+      if (el < life) requestAnimationFrame(f); else g.clearRect(0, 0, W, H);
+    }
+    requestAnimationFrame(f);
+  }
+
+  let toastTimer;
+  function toast(msg) {
+    const t = $('#toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  // ---------- 控制項 ----------
+  $$('.seg button').forEach(b => b.addEventListener('click', () => {
+    if (spinning) return;
+    state.meal = b.dataset.meal; state.manualMeal = true; render();
+  }));
+  $('#priceChips').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b || spinning) return;
+    state.price = b.dataset.price;
+    $$('#priceChips .chip').forEach(c => c.classList.toggle('on', c === b));
+    render();
+  });
+  $('#typeChips').addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b || spinning) return;
+    const t = b.dataset.type;
+    if (t === 'all') state.types.clear();
+    else if (state.types.has(t)) state.types.delete(t);
+    else state.types.add(t);
+    if (state.types.size === 5) state.types.clear();
+    $$('#typeChips .chip').forEach(c => c.classList.toggle('on',
+      c.dataset.type === 'all' ? state.types.size === 0 : state.types.has(c.dataset.type)));
+    render();
+  });
+  $('#openNowChk').addEventListener('change', e => { state.openNow = e.target.checked; render(); });
+  $('#excludeRecentChk').addEventListener('change', e => { state.excludeRecent = e.target.checked; render(); });
+  $('#spinBtn').addEventListener('click', () => spin(1));
+  $('#hubBtn').addEventListener('click', () => spin(1));
+
+  let resizeTimer;
+  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawWheel, 120); });
+
+  // 每分鐘更新一次營業狀態；從背景回來時重新判斷
+  let hiddenAt = 0;
+  setInterval(() => { if (!spinning && !$('#overlay').classList.contains('show')) render(); }, 60000);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (hiddenAt && Date.now() - hiddenAt > 30 * 60000 && !state.manualMeal) state.meal = null;
+    if (hiddenAt && Date.now() - hiddenAt > 3 * 3600000) { state.meal = null; state.manualMeal = false; }
+    if (!spinning) render();
+  });
+
+  // ---------- 加入主畫面（Android manifest） ----------
+  try {
+    const icon = document.querySelector('link[rel="apple-touch-icon"]').href;
+    const start = location.href.split('#')[0].split('?')[0];
+    const manifest = {
+      name: '善化午晚餐吃什麼', short_name: '善化吃什麼', start_url: start, scope: start,
+      display: 'standalone', background_color: '#FFF3DF', theme_color: '#FF6B35',
+      icons: [{ src: icon, sizes: '180x180', type: 'image/png', purpose: 'any' }],
+    };
+    const link = document.createElement('link');
+    link.rel = 'manifest';
+    link.href = 'data:application/manifest+json;charset=utf-8,' + encodeURIComponent(JSON.stringify(manifest));
+    document.head.appendChild(link);
+  } catch (e) { /* ignore */ }
+
+  render();
+  drawWheel();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawWheel);
+})();
+</script>
+</body>
+</html>
