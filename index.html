@@ -4,15 +4,20 @@
 <meta charset="UTF-8">
 <script>
 /* =====================================================================
-   店家資料（Google 地圖資料，2026/12/22 查詢）
-   ─ 之後要新增或刪除店家，只要改這個 STORES 陣列 ─
+   店家資料
+   ─ 原有店家：Google 地圖資料，2026/12/22 查詢，直接改這個 STORES 陣列 ─
+   ─ 新增店家：BUILD 標記之間，由 scripts/build_stores.py 產生，請勿手改 ─
    欄位：
      name      店名
-     type      類型：牛肉湯／麵食小吃／便當／火鍋／餐廳
-     rating    Google 評分
+     type      類型：早餐／牛肉湯／麵食小吃／便當自助餐／火鍋／燒烤炸物滷味／
+               日韓異國料理／素食／咖啡甜點冰品／餐廳
+     meals     選填，只出現在列出的餐別：breakfast／lunch／tea／dinner／late
+               沒填就依營業時間自動判斷（不會自動歸到下午茶）；甜點冰品類一定要填
+     address   選填，有填時地圖用「店名＋地址」搜尋
+     rating    Google 評分（沒有填 null）
      dishes    主打菜（2～3 道）
      order     推薦點法
-     price     每人價位（顯示用文字）
+     price     每人價位（顯示用文字；沒有填 null，只在價位選「全部」時出現）
      priceMin / priceMax  每人價位數字（價位篩選用）
      hoursText 營業時間原文（顯示用）
      hours     每週營業時間：[星期, 時段]
@@ -177,13 +182,13 @@ const STORES = [
     hoursText: '週一、週三至五 11:00–14:00、17:00–21:30；週六日 11:00–14:30、17:00–21:30；週二休',
     hours: [['一三四五', '11:00-14:00,17:00-21:30'], ['六日', '11:00-14:30,17:00-21:30']], holidays: [] },
 
-  { name: '百禾雞腿飯', type: '便當', rating: 4.4,
+  { name: '百禾雞腿飯', type: '便當自助餐', rating: 4.4,
     dishes: ['特製雞腿飯', '椒鹽雞排飯'], order: '特製雞腿飯盒',
     price: '$100–150', priceMin: 100, priceMax: 150,
     hoursText: '週一至六 8:00–13:15、16:15–19:30；週日 8:00–13:15',
     hours: [['一二三四五六', '08:00-13:15,16:15-19:30'], ['日', '08:00-13:15']], holidays: [] },
 
-  { name: '弁棠', type: '便當', rating: 4.4,
+  { name: '弁棠', type: '便當自助餐', rating: 4.4,
     dishes: ['炸蝦＋唐揚雞雙主菜便當', '炸豬排咖哩飯', '鹽烤雞腿便當'], order: '雙主菜便當（只能外帶）',
     price: '$150–250', priceMin: 150, priceMax: 250,
     hoursText: '週一至六 10:30–13:30、16:00–19:30，週日休',
@@ -194,11 +199,412 @@ const STORES = [
     price: '$100 內', priceMin: 0, priceMax: 100,
     hoursText: '每天 10:00–20:30',
     hours: [['一二三四五六日', '10:00-20:30']], holidays: [] },
+
+  /* ==== BUILD:START 新增店家（由 scripts/build_stores.py 產生，請勿手改） ==== */
+  { name: '晨間廚房（中山店）', type: '早餐', rating: null,
+    address: '台南市善化區中山路191號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 06:00–13:00',
+    hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '麥味登（善化中山店）', type: '早餐', rating: null,
+    address: '台南市善化區中山路247號',
+    dishes: ['蘑菇鐵板麵', '卡滋雞腿漢堡'], order: null,
+    price: '$70–95', priceMin: 70, priceMax: 95,
+    hoursText: '週一至三、五至日 06:00–14:00，週四休',
+    hours: [['一二三五六日', '06:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '苜見（手工苜蓿芽捲）', type: '早餐', rating: null,
+    address: '台南市善化區中山路334號（後方）',
+    dishes: ['原味綜合卷', '菠菜綜合卷', '火龍果綜合卷'], order: null,
+    price: '$75–85', priceMin: 75, priceMax: 85,
+    hoursText: '週二至日 06:00–11:00，週一休',
+    hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '麥町吐司工坊', type: '早餐', rating: null,
+    address: '台南市善化區中興路192號',
+    dishes: ['吐司'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 06:00–13:00',
+    hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '春天手作包子', type: '早餐', rating: null,
+    address: '台南市善化區光明路17號',
+    dishes: ['手作包子'], order: null,
+    price: '約 $40', priceMin: 40, priceMax: 40,
+    hoursText: '週二至日 06:00–12:00、15:00–18:30，週一休',
+    hours: [['二三四五六日', '06:00-12:00,15:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '早安山丘（善化忠孝店）', type: '早餐', rating: null,
+    address: '台南市善化區忠孝路38號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二、四至日 05:30–12:00；週三 05:30–11:00，週一休',
+    hours: [['二四五六日', '05:30-12:00'], ['三', '05:30-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '富田炭烤饅頭•吐司', type: '早餐', rating: null,
+    address: '台南市善化區文昌路3之2號',
+    dishes: ['香煎雞腿蛋饅頭', '蒜辣里肌蛋饅頭'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 06:30–12:30，週一、日休',
+    hours: [['二三四五六', '06:30-12:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '餉弄早午餐', type: '早餐', rating: null,
+    address: '台南市善化區自強路67號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 06:00–13:00',
+    hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '香埕筒仔米糕', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路229之3號',
+    dishes: ['筒仔米糕', '香菇雞米糕'], order: null,
+    price: '$35–60', priceMin: 35, priceMax: 60,
+    hoursText: '週二至六 11:00–21:00；週日 11:00–14:00、17:00–21:00，週一休',
+    hours: [['二三四五六', '11:00-21:00'], ['日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八方雲集（善化中山店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路351之3號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–20:30',
+    hours: [['一二三四五六日', '10:30-20:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '桐國虱目魚', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路340號',
+    dishes: ['虱目魚料理', '蒜頭飯', '肉燥飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 17:00–23:00，週日休',
+    hours: [['一二三四五六', '17:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '鮮喫粥', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路382之1號',
+    dishes: ['粥'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–14:00、17:00–21:00',
+    hours: [['一二三四五六日', '10:30-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '康情涼麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區大信路38號',
+    dishes: ['涼麵'], order: null,
+    price: '約 $55', priceMin: 55, priceMax: 55,
+    hoursText: '週一至五 07:00–20:30；週六 07:00–21:00，週日休',
+    hours: [['一二三四五', '07:00-20:30'], ['六', '07:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八方雲集（善化大成店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路332號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–14:30、16:30–21:00',
+    hours: [['一二三四五六日', '10:30-14:30,16:30-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '狀元李虱目魚（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路410號',
+    dishes: ['虱目魚料理'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:00',
+    hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '福慧臭豆腐', type: '麵食小吃', meals: ['tea', 'dinner'], rating: null,
+    address: '台南市善化區忠孝路16號對面',
+    dishes: ['中藥臭豆腐（加醬油）', '鹽酥臭豆腐'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 15:00–20:00，週一休',
+    hours: [['二三四五六日', '15:00-20:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '喬月', type: '便當自助餐', rating: null,
+    address: '台南市善化區三民路43之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四至日 11:00–13:30、17:00–19:30；週三 11:30–13:30、17:00–19:30',
+    hours: [['一二四五六日', '11:00-13:30,17:00-19:30'], ['三', '11:30-13:30,17:00-19:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '迦犇溫體牛肉火鍋', type: '火鍋', rating: null,
+    address: '台南市善化區中正路477號',
+    dishes: ['溫體牛肉盤', '牛肉爐', '麻油牛心'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至五 17:00–24:00；週六、日 11:30–20:00，週一休',
+    hours: [['二三四五', '17:00-24:00'], ['六日', '11:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '正老林羊肉爐（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區忠孝路1之2號',
+    dishes: ['羊肋排', '羊大骨', '羊角筋'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 17:00–22:30；週六、日 12:00–22:30',
+    hours: [['一二三四五', '17:00-22:30'], ['六日', '12:00-22:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八方緣櫻桃烤鴨庄', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路312號',
+    dishes: ['櫻桃烤鴨潛艇堡', '波克烤豬潛艇堡', '櫻桃鴨切盤'], order: null,
+    price: '$149–390', priceMin: 149, priceMax: 390,
+    hoursText: '週一至五 10:30–21:00；週六、日 10:00–21:00',
+    hours: [['一二三四五', '10:30-21:00'], ['六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '美女與野獸雞排（善化總店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路377號',
+    dishes: ['野獸雞排', '美女雞排（檸檬）', '雞貢丸'], order: null,
+    price: '$40–99', priceMin: 40, priceMax: 99,
+    hoursText: '週一至四 14:30–22:30；週五 14:30–22:00；週六 15:30–22:00，週日休',
+    hours: [['一二三四', '14:30-22:30'], ['五', '14:30-22:00'], ['六', '15:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '焱炸雞（善化店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路409號',
+    dishes: ['脆皮雞排', '香雞排', '咔拉雞腿'], order: null,
+    price: '$55–90', priceMin: 55, priceMax: 90,
+    hoursText: '週一至三、五、日 12:00–20:00；週四 12:00–21:00；週六 12:00–20:30',
+    hours: [['一二三五日', '12:00-20:00'], ['四', '12:00-21:00'], ['六', '12:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '呷知味', type: '燒烤炸物滷味', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路429號',
+    dishes: ['特醬黑輪', '米血', '甜不辣'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–18:30',
+    hours: [['一二三四五六日', '11:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '鬍鬚碳烤（善化店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中華路173號',
+    dishes: ['雞肉捲', '雞屁股', '雞腿'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四 17:00–22:45；週五、六 17:00–23:30，週日休',
+    hours: [['一二三四', '17:00-22:45'], ['五六', '17:00-23:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '台灣第一家鹽酥雞', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區大同路373號',
+    dishes: ['無骨鹽酥雞', '招牌三角骨', '雞排'], order: null,
+    price: '$50–85', priceMin: 50, priceMax: 85,
+    hoursText: '週一至六 15:30–23:30，週日休',
+    hours: [['一二三四五六', '15:30-23:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '麥基香雞排', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區建國路145號',
+    dishes: ['炸雞肉丸', '甜不辣'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 14:00–22:00，週一、日休',
+    hours: [['二三四五六', '14:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '健達炸雞鹹酥雞', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區民權路142號',
+    dishes: ['炸雞', '鹹酥雞'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 16:15–21:45',
+    hours: [['一二三四五六日', '16:15-21:45']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '善成魯味', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區民生路366號',
+    dishes: ['麻辣鴨血'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–13:30、17:00–21:30',
+    hours: [['一二三四五六日', '11:00-13:30,17:00-21:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '爆Q美式炸雞（善化民生店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區民生路390號',
+    dishes: ['煉乳玉米肋排'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 12:30–22:30',
+    hours: [['一二三四五六日', '12:30-22:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '蘇-東山鴨頭', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區進學路1號',
+    dishes: ['東山鴨頭'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 15:30–21:00；週六 15:00–21:00，週日休',
+    hours: [['一二三四五', '15:30-21:00'], ['六', '15:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '大韓名鍋韓式料理（善化信義店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區信義路166號',
+    dishes: ['部隊鍋', '起司辣雞石鍋拌飯', '泡菜海鮮豆腐煲'], order: null,
+    price: '$120–300', priceMin: 120, priceMax: 300,
+    hoursText: '週一、三至五 11:30–14:30、17:30–20:30；週六、日 11:30–14:30、17:00–20:30，週二休',
+    hours: [['一三四五', '11:30-14:30,17:30-20:30'], ['六日', '11:30-14:30,17:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'Casa e Casa 大窩與小宅（大窩店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區光復路208號',
+    dishes: ['帕瑪森起司焗烤雞排', '紅酒牛肉燉飯'], order: null,
+    price: '$250–400', priceMin: 248, priceMax: 388,
+    hoursText: '每天 11:00–21:00',
+    hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '雪森菓堂（日式刨冰）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路138號',
+    dishes: ['日式刨冰', '白玉紅豆湯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 12:00–17:00，週二休',
+    hours: [['一三四五六日', '12:00-17:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '珍芋軒3Q凍圓', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路199號',
+    dishes: ['招牌凍圓', '仙草凍圓', '芋圓／地瓜圓'], order: null,
+    price: '$55–65', priceMin: 55, priceMax: 65,
+    hoursText: '每天 10:00–22:00',
+    hours: [['一二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '烘豆匠咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路283之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一 09:00–17:00；週二至六 10:00–19:00，週日休',
+    hours: [['一', '09:00-17:00'], ['二三四五六', '10:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '福興號蘇家百年冰店', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路377號（善化市場店11，入口近中和街）',
+    dishes: ['六種配料剉冰', '麵茶冰', '粉粿'], order: null,
+    price: '$50–60', priceMin: 50, priceMax: 60,
+    hoursText: '每天 08:30–17:00（售完為止）',
+    hours: [['一二三四五六日', '08:30-17:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '烏妲咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路389號',
+    dishes: ['草莓塔', '草莓千層酥', '熱拿鐵'], order: null,
+    price: '$115–125', priceMin: 115, priceMax: 125,
+    hoursText: '週一至五 09:00–18:00；週六 09:00–17:00，週日休',
+    hours: [['一二三四五', '09:00-18:00'], ['六', '09:00-17:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '咖啡平方', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
+    address: '台南市善化區中山路463號',
+    dishes: ['德式香腸鬆餅', '藍莓鬆餅', '豆漿咖啡'], order: null,
+    price: '$65–95', priceMin: 65, priceMax: 95,
+    hoursText: '每天 07:00–19:00',
+    hours: [['一二三四五六日', '07:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '豆先生傳統豆花', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路67號',
+    dishes: ['綠豆湯', '手工豆花'], order: null,
+    price: '約 $40', priceMin: 40, priceMax: 40,
+    hoursText: '每天 10:00–21:00',
+    hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '路易莎咖啡（台南善化門市）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
+    address: '台南市善化區中正路365號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 07:00–19:00',
+    hours: [['一二三四五六日', '07:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '張家剉冰&湯圓（善化市場）', type: '咖啡甜點冰品', meals: ['breakfast', 'lunch'], rating: null,
+    address: '台南市善化區中興路74號',
+    dishes: ['剉冰', '湯圓'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 07:00–14:00',
+    hours: [['一二三四五六日', '07:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '92度半咖啡（善化號）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
+    address: '台南市善化區中華路118號',
+    dishes: ['咖啡'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 07:15–15:00，週日休',
+    hours: [['一二三四五六', '07:15-15:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '92度半咖啡（仁愛號）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
+    address: '台南市善化區仁愛路18號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 06:30–17:00；週六 06:30–14:30，週日休',
+    hours: [['一二三四五', '06:30-17:00'], ['六', '06:30-14:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '虎爺雞蛋糕（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區仁愛路51之1號',
+    dishes: ['雞蛋糕'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 14:00–17:30，週一、日休（售完為止）',
+    hours: [['二三四五六', '14:00-17:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '娃芙鬆餅', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區大成路370號',
+    dishes: ['手工鬆餅', '草莓鬆餅（冬季限定）'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:30–18:30，週日休',
+    hours: [['一二三四五六', '11:30-18:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '手握幸福烘焙坊', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區忠孝路28號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、日 09:30–22:00，週五、六休',
+    hours: [['一二三四日', '09:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '光文茶園', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區民權路267號',
+    dishes: ['光文茶'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 14:00–23:00；週六、日 11:00–23:00',
+    hours: [['一二三四五', '14:00-23:00'], ['六日', '11:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '守夏留晴豆花城', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區民生路301號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:00–22:00，週日休',
+    hours: [['一二三四五六', '11:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '宸上熱炒', type: '餐廳', rating: null,
+    address: '台南市善化區中正路393號',
+    dishes: ['海鮮熱炒', '炒飯', '炒麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 16:00–23:00，週一、日休',
+    hours: [['二三四五六', '16:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '肯德基', type: '餐廳', rating: null,
+    address: '台南市善化區光復路51號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 09:30–23:00',
+    hours: [['一二三四五六日', '09:30-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '麥當勞', type: '餐廳', rating: null,
+    address: '台南市善化區光復路55號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 05:00–隔天 04:00',
+    hours: [['一二三四五六日', '05:00-28:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '立緹餐廳', type: '餐廳', rating: null,
+    address: '台南市善化區光復路596號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 11:00–14:30、17:00–21:00；週六、日 11:00–15:00、17:00–21:00',
+    hours: [['一二三四五', '11:00-14:30,17:00-21:00'], ['六日', '11:00-15:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'MEGOPUN Hamburger', type: '餐廳', rating: null,
+    address: '台南市善化區大同路130號',
+    dishes: ['手作美式漢堡', '和牛吐司套餐', '豬肉瑪芬蛋堡'], order: null,
+    price: '$70–250', priceMin: 70, priceMax: 250,
+    hoursText: '週一、三至五 10:00–17:30；週六、日 09:00–15:30，週二休',
+    hours: [['一三四五', '10:00-17:30'], ['六日', '09:00-15:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '小猴子複合式餐飲（善化南科店）', type: '餐廳', rating: null,
+    address: '台南市善化區大成路166號',
+    dishes: ['便當（平日中午供應）', '飲料'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 07:00–23:00；週六 09:00–23:00，週日休',
+    hours: [['一二三四五', '07:00-23:00'], ['六', '09:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'MD Cafe生活館', type: '餐廳', rating: null,
+    address: '台南市善化區大成路230號',
+    dishes: ['熔岩咖哩炸豬', '櫻桃鴨定食', '檸檬香茅鍋'], order: null,
+    price: '$180–200', priceMin: 180, priceMax: 200,
+    hoursText: '週一至六 11:00–14:00、17:00–21:00，週日休',
+    hours: [['一二三四五六', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'Collage咖樂聚（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區建國路339號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–15:00、17:00–21:00',
+    hours: [['一二三四五六日', '10:30-15:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'Richard\'s Circus', type: '餐廳', rating: null,
+    address: '台南市善化區文昌路31號',
+    dishes: ['非裔飛天豬早午餐盤', '經典法式油封鴨'], order: null,
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '週二至日 10:00–22:00，週一休',
+    hours: [['二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+  /* ==== BUILD:END ==== */
 ];
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>善化午晚餐吃什麼</title>
-<meta name="description" content="台南善化午餐、晚餐美食轉盤，自動判斷今天哪些店有營業。">
+<title>善化今天吃什麼</title>
+<meta name="description" content="台南善化美食轉盤，早餐、午餐、下午茶、晚餐、宵夜都能抽，自動判斷今天哪些店有營業。">
 <meta name="theme-color" content="#FF6B35">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -215,6 +621,7 @@ const STORES = [
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; }
+  [hidden] { display: none !important; }
   body { overflow-x: hidden; }
   body {
     font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
@@ -232,9 +639,10 @@ const STORES = [
   h1 .emoji { font-size: .9em; }
   .clock { font-size: 14px; color: var(--muted); }
 
-  .seg { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: #fff; border-radius: 18px; padding: 4px; margin: 12px 0 4px; box-shadow: 0 4px 14px rgba(230, 100, 30, .15); }
-  .seg button { min-height: 54px; border: 0; border-radius: 14px; background: transparent; font-size: 18px; font-weight: 800; color: #B5652A; line-height: 1.2; transition: background .2s, color .2s; }
-  .seg button small { display: block; font-size: 12px; font-weight: 500; opacity: .85; }
+  .seg { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; background: #fff; border-radius: 18px; padding: 4px; margin: 12px 0 4px; box-shadow: 0 4px 14px rgba(230, 100, 30, .15); }
+  .seg button { min-height: 68px; min-width: 0; padding: 4px 0; border: 0; border-radius: 14px; background: transparent; font-size: 16px; white-space: nowrap; font-weight: 800; color: #B5652A; line-height: 1.2; transition: background .2s, color .2s; }
+  .seg button i { display: block; font-style: normal; font-size: 17px; }
+  .seg button small { display: block; font-size: 11px; font-weight: 500; opacity: .85; }
   .seg button.on { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 3px 10px rgba(230, 57, 70, .35); }
 
   .wheel-area { position: relative; width: min(100%, 440px); margin: 22px auto 0; aspect-ratio: 1 / 1; }
@@ -250,6 +658,9 @@ const STORES = [
   .spin-btn:disabled { background: #d9c7b5; box-shadow: none; color: #fff8ef; }
   .count { text-align: center; font-size: 15px; color: var(--muted); margin: 0 0 6px; }
   .count b { color: var(--red); font-size: 18px; }
+  .shuffle-btn { display: none; min-height: 44px; margin: 0 auto 6px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--orange); background: #fff; color: var(--orange); font-size: 15px; font-weight: 800; }
+  .shuffle-btn.show { display: block; }
+  .shuffle-btn:disabled { opacity: .5; }
   .notice { display: none; background: #FFF8D6; border: 2px dashed #F4A261; border-radius: 16px; padding: 12px 14px; margin: 10px 0; font-size: 15px; line-height: 1.6; text-align: center; }
   .notice.show { display: block; }
   .notice button { margin-top: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--orange); color: #fff; font-weight: 700; }
@@ -276,6 +687,8 @@ const STORES = [
   details.panel summary::-webkit-details-marker { display: none; }
   details.panel summary::after { content: "▾"; margin-left: auto; transition: transform .2s; }
   details[open].panel summary::after { transform: rotate(180deg); }
+  .status-search { width: 100%; min-height: 44px; margin-bottom: 8px; padding: 0 14px; border: 2px solid var(--line); border-radius: 999px; background: #FFFAF3; color: inherit; font: inherit; font-size: 16px; }
+  .status-hint { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
   .status-list { list-style: none; margin: 0; padding: 0 0 8px; }
   .status-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid #FFEBD6; font-size: 14px; }
   .status-list .nm { font-weight: 700; font-size: 15px; }
@@ -285,6 +698,9 @@ const STORES = [
   .badge.rest { background: #F4A261; }
   .badge.off { background: #9B9B9B; }
   .foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 18px; line-height: 1.6; }
+  .foot a { color: var(--red); font-weight: 700; }
+  .foot-report { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
+  .r-report { display: block; text-align: center; padding: 14px 0 2px; font-size: 13px; color: var(--muted); }
 
   /* 結果卡片 */
   .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(70, 25, 0, .55); display: none; align-items: center; justify-content: center; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
@@ -326,13 +742,16 @@ const STORES = [
 <body>
 <div class="app">
   <header>
-    <h1><span class="emoji">🍜</span> 善化午晚餐吃什麼 <span class="emoji">🎡</span></h1>
+    <h1><span class="emoji">🍜</span> 善化今天吃什麼 <span class="emoji">🎡</span></h1>
     <div class="clock" id="clock">讀取時間中…</div>
   </header>
 
   <div class="seg" role="tablist" aria-label="餐別">
-    <button type="button" data-meal="lunch" role="tab">☀️ 午餐<small>11:00–14:00</small></button>
-    <button type="button" data-meal="dinner" role="tab">🌙 晚餐<small>17:00–20:30</small></button>
+    <button type="button" data-meal="breakfast" role="tab"><i>🍳</i>早餐<small>5–10點半</small></button>
+    <button type="button" data-meal="lunch" role="tab"><i>☀️</i>午餐<small>11–14點</small></button>
+    <button type="button" data-meal="tea" role="tab"><i>🍰</i>下午茶<small>14–17點</small></button>
+    <button type="button" data-meal="dinner" role="tab"><i>🌆</i>晚餐<small>17–20點半</small></button>
+    <button type="button" data-meal="late" role="tab"><i>🌙</i>宵夜<small>21–2點</small></button>
   </div>
 
   <div class="wheel-area" id="wheelArea">
@@ -346,6 +765,7 @@ const STORES = [
 
   <button type="button" class="spin-btn" id="spinBtn">🎯 開始轉</button>
   <p class="count" id="count"></p>
+  <button type="button" class="shuffle-btn" id="shuffleBtn">🔀 換一批</button>
   <div class="notice" id="notice"></div>
 
   <section class="panel" aria-label="篩選">
@@ -363,10 +783,15 @@ const STORES = [
       <div class="group-title">類型（可複選）</div>
       <div class="chips" id="typeChips">
         <button type="button" class="chip on" data-type="all">全部</button>
+        <button type="button" class="chip" data-type="早餐">🍳 早餐</button>
         <button type="button" class="chip" data-type="牛肉湯">🐮 牛肉湯</button>
         <button type="button" class="chip" data-type="麵食小吃">🍜 麵食小吃</button>
-        <button type="button" class="chip" data-type="便當">🍱 便當</button>
+        <button type="button" class="chip" data-type="便當自助餐">🍱 便當自助餐</button>
         <button type="button" class="chip" data-type="火鍋">🍲 火鍋</button>
+        <button type="button" class="chip" data-type="燒烤炸物滷味">🍗 燒烤炸物滷味</button>
+        <button type="button" class="chip" data-type="日韓異國料理">🍣 日韓異國料理</button>
+        <button type="button" class="chip" data-type="素食">🥬 素食</button>
+        <button type="button" class="chip" data-type="咖啡甜點冰品">🍧 咖啡甜點冰品</button>
         <button type="button" class="chip" data-type="餐廳">🍽️ 餐廳</button>
       </div>
     </div>
@@ -384,10 +809,16 @@ const STORES = [
 
   <details class="panel" id="statusPanel">
     <summary>📋 今天各店營業狀態</summary>
+    <input type="search" class="status-search" id="statusSearch" placeholder="搜尋全部店名、類型或路名" aria-label="搜尋店家">
+    <p class="status-hint" id="statusHint"></p>
     <ul class="status-list" id="statusList"></ul>
   </details>
 
-  <p class="foot">店家資料為 Google 地圖資料，2026/12/22 查詢<br>臨時公休以 Google 地圖為準</p>
+  <p class="foot"><a class="foot-report" id="footReport" href="#" target="_blank" rel="noopener" hidden>📝 回報新店／歇業／時間有誤</a><br>
+    原有 28 間：Google 地圖資料，2026/12/22 查詢<br>
+    新增店家：店家粉專、品牌官網、食記等公開資料，2026/12/23 查證<br>
+    找店來源：財政部稅籍登記、食藥署食品業者登錄（政府資料開放授權條款）、<a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a>、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><br>
+    臨時公休以 Google 地圖為準</p>
 </div>
 
 <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="rName">
@@ -412,6 +843,7 @@ const STORES = [
       <button type="button" class="btn btn-go" id="goBtn">就吃這間！</button>
       <button type="button" class="btn btn-again" id="againBtn">再抽一次</button>
     </div>
+    <a class="r-report" id="rReport" href="#" target="_blank" rel="noopener" hidden>資料有誤？</a>
   </div>
 </div>
 <canvas id="confetti" aria-hidden="true"></canvas>
@@ -425,9 +857,15 @@ const STORES = [
   const TAU = Math.PI * 2;
   const DAY_CH = '日一二三四五六';
   const MEALS = {
-    lunch:  { label: '午餐', start: 11 * 60, end: 14 * 60 },
-    dinner: { label: '晚餐', start: 17 * 60, end: 20 * 60 + 30 },
+    breakfast: { label: '早餐', start: 5 * 60, end: 10 * 60 + 30, openBy: 9 * 60 },          // 09:00（含）以前開門才算
+    lunch:     { label: '午餐', start: 11 * 60, end: 14 * 60 },
+    tea:       { label: '下午茶', start: 14 * 60, end: 17 * 60, tagOnly: true },             // 只看店家的 meals 標記
+    dinner:    { label: '晚餐', start: 17 * 60, end: 20 * 60 + 30 },
+    late:      { label: '宵夜', start: 21 * 60, end: 26 * 60, openUntil: 22 * 60 + 30 },     // 營業到 22:30（含）以後才算
   };
+  const DAY_START = 5 * 60;  // 05:00 前看宵夜，算前一天的營業日
+  const WHEEL_MAX = 24;      // 轉盤最多放幾間，超過就每輪隨機抽
+  const REPORT_URL = '';     // 回報表單網址，留空就不顯示回報按鈕
   const MIN_OVERLAP = 30; // 店家營業時段與餐別時段至少重疊 30 分鐘才放進轉盤
   const COLORS = [
     ['#E63946', '#fff'], ['#FF9F1C', '#fff'], ['#FFD166', '#6B2E00'], ['#F25C05', '#fff'],
@@ -438,7 +876,7 @@ const STORES = [
   // ---------- 解析店家營業時間 ----------
   const toMin = t => { const [h, m] = t.trim().split(':').map(Number); return h * 60 + (m || 0); };
   const pad = n => String(n).padStart(2, '0');
-  const fmtMin = m => (m >= 1440 ? '凌晨 ' : '') + pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60);
+  const fmtMin = m => m === 1440 ? '24:00' : (m >= 1440 + DAY_START ? '隔天 ' : m > 1440 ? '凌晨 ' : '') + pad(Math.floor(m / 60) % 24) + ':' + pad(m % 60);
 
   STORES.forEach(s => {
     s.week = [[], [], [], [], [], [], []];
@@ -458,6 +896,14 @@ const STORES = [
       return [a, b || a];
     });
     s.short = s.name.replace(/（[^）]*）|\([^)]*\)/g, '').trim();
+  });
+
+  // 同品牌有多間時，轉盤上加分店名才分得出來（八方雲集·中山）
+  const shortCount = {};
+  STORES.forEach(s => { shortCount[s.short] = (shortCount[s.short] || 0) + 1; });
+  STORES.forEach(s => {
+    const branch = (s.name.match(/（([^）]*)）/) || [])[1];
+    if (shortCount[s.short] > 1 && branch) s.short += '·' + branch.replace(/^善化(?=.{2})|店$/g, '');
   });
 
   // ---------- 台灣時間 ----------
@@ -487,13 +933,14 @@ const STORES = [
     const fixedOff = s.week[now.dow].length === 0;
     const ranges = holiday || fixedOff ? [] : s.week[now.dow];
     // 前一天跨夜營業（例如營業到凌晨 2:00）
-    const carry = !isOff(s, now.prev.date) && s.week[now.prev.dow].some(r => r[1] > 1440 && now.min + 1440 < r[1]);
-    const openNow = carry || ranges.some(r => now.min >= r[0] && now.min < r[1]);
+    const carry = carryRanges(s, now).find(r => now.min < r[1]);
+    const openNow = !!carry || ranges.some(r => now.min >= r[0] && now.min < r[1]);
     let status, cls, detail = '';
     if (openNow) {
       status = '營業中'; cls = 'open';
       const cur = ranges.find(r => now.min >= r[0] && now.min < r[1]);
       if (cur) detail = `營業到 ${fmtMin(cur[1])}`;
+      else if (carry) detail = `昨晚開到今天 ${fmtMin(carry[1])}`;
     } else if (!ranges.length) {
       status = '今日公休'; cls = 'off';
       detail = holiday ? '臨時公休' : '固定公休日';
@@ -506,12 +953,31 @@ const STORES = [
     return { ranges, holiday, fixedOff, openNow, status, cls, detail, hoursStr };
   }
 
-  function overlapMeal(ranges, meal) {
+  // 前一天開到今天的時段，換算成今天的時間（22:00–33:00 → 0:00–9:00）
+  function carryRanges(s, now) {
+    if (isOff(s, now.prev.date)) return [];
+    return s.week[now.prev.dow].filter(r => r[1] > 1440).map(r => [Math.max(0, r[0] - 1440), r[1] - 1440]);
+  }
+
+  // 判斷某餐別時要看的營業時段
+  function mealRanges(s, now, meal) {
+    const day = meal === 'late' && now.min < DAY_START ? now.prev : now;
+    const own = isOff(s, day.date) ? [] : s.week[day.dow];
+    return meal === 'late' ? own : [...carryRanges(s, now), ...own];
+  }
+
+  function servesMeal(s, now, meal) {
+    if (s.lunchOnly && meal !== 'lunch') return false;            // 只排午餐
     const m = MEALS[meal];
-    return ranges.reduce((sum, [a, b]) => sum + Math.max(0, Math.min(b, m.end) - Math.max(a, m.start)), 0);
+    if (s.meals ? !s.meals.includes(meal) : m.tagOnly) return false;
+    const minutes = mealRanges(s, now, meal)
+      .filter(([a, b]) => (m.openBy == null || a <= m.openBy) && (m.openUntil == null || b >= m.openUntil))
+      .reduce((sum, [a, b]) => sum + Math.max(0, Math.min(b, m.end) - Math.max(a, m.start)), 0);
+    return minutes >= MIN_OVERLAP;
   }
 
   function priceMatch(s, p) {
+    if (p !== 'all' && s.priceMin == null) return false;          // 沒有價位的店只在「全部」出現
     if (p === 'low') return s.priceMin < 150;
     if (p === 'mid') return s.priceMin < 300 && s.priceMax > 150;
     if (p === 'high') return s.priceMax > 300;
@@ -533,7 +999,8 @@ const STORES = [
     meal: null, manualMeal: false, price: 'all', types: new Set(),
     openNow: false, excludeRecent: false,
   };
-  let cands = [];
+  let matched = [];       // 符合條件的店
+  let cands = [];         // 這輪放上轉盤的店
   let wheelKey = '';
   let rot = 0;
   let spinning = false;
@@ -541,21 +1008,40 @@ const STORES = [
   let lastIdx = -1;
   let current = null;
 
-  function autoMeal(now) { return now.min < 15 * 60 + 30 ? 'lunch' : 'dinner'; }
+  function autoMeal(now) {
+    const m = now.min;
+    if (m < DAY_START) return 'late';
+    if (m < 10 * 60 + 30) return 'breakfast';
+    if (m < 14 * 60) return 'lunch';
+    if (m < 17 * 60) return 'tea';
+    if (m < 20 * 60 + 30) return 'dinner';
+    return 'late';
+  }
 
   function computeCandidates(now) {
     const recent = loadRecent();
     return STORES.filter(s => {
-      const info = dayInfo(s, now);
-      if (!info.ranges.length) return false;                       // 固定公休／臨時公休
-      if (state.meal === 'dinner' && s.lunchOnly) return false;     // 只排午餐
-      if (overlapMeal(info.ranges, state.meal) < MIN_OVERLAP) return false; // 該餐別沒營業
-      if (state.openNow && !info.openNow) return false;
+      if (!servesMeal(s, now, state.meal)) return false;            // 公休或該餐別沒營業
+      if (state.openNow && !dayInfo(s, now).openNow) return false;
       if (!priceMatch(s, state.price)) return false;
       if (state.types.size && !state.types.has(s.type)) return false;
       if (state.excludeRecent && recent.includes(s.name)) return false;
       return true;
     });
+  }
+
+  // 超過上限時隨機抽一批上轉盤；每間店被抽到的機率相同
+  function pickBatch() {
+    cands = matched;
+    if (matched.length > WHEEL_MAX) {
+      const pool = matched.slice();
+      for (let i = 0; i < WHEEL_MAX; i++) {
+        const j = i + Math.floor(Math.random() * (pool.length - i));
+        [pool[i], pool[j]] = [pool[j], pool[i]];
+      }
+      cands = pool.slice(0, WHEEL_MAX);
+    }
+    drawWheel();
   }
 
   function render() {
@@ -569,16 +1055,19 @@ const STORES = [
     });
 
     if (!spinning) {
-      cands = computeCandidates(now);
-      const key = cands.map(s => s.name).join('|');
-      if (key !== wheelKey) { wheelKey = key; drawWheel(); }
+      matched = computeCandidates(now);
+      const key = state.meal + matched.map(s => s.name).join('|');
+      if (key !== wheelKey) { wheelKey = key; pickBatch(); }
     }
 
     const n = cands.length;
     const enough = n >= 2;
     $('#spinBtn').disabled = !enough || spinning;
     $('#hubBtn').disabled = !enough || spinning;
-    $('#count').innerHTML = `${MEALS[state.meal].label}轉盤上有 <b>${n}</b> 間店`;
+    const total = matched.length;
+    $('#count').innerHTML = `${MEALS[state.meal].label}符合條件共 <b>${total}</b> 間` + (total > n ? `，這輪隨機放 ${n} 間` : '');
+    $('#shuffleBtn').classList.toggle('show', total > WHEEL_MAX);
+    $('#shuffleBtn').disabled = spinning;
     const notice = $('#notice');
     if (!enough) {
       notice.classList.add('show');
@@ -602,7 +1091,12 @@ const STORES = [
 
     // 營業狀態清單
     const order = { open: 0, rest: 1, off: 2 };
-    const rows = STORES.map(s => ({ s, info: dayInfo(s, now) }))
+    const kw = $('#statusSearch').value.trim().toLowerCase();
+    const listed = STORES.filter(s => kw
+      ? [s.name, s.type, s.address].some(t => t && t.toLowerCase().includes(kw))
+      : servesMeal(s, now, state.meal));
+    $('#statusHint').textContent = kw ? `找到 ${listed.length} 間` : `目前列出${MEALS[state.meal].label}有營業的 ${listed.length} 間，搜尋可查全部 ${STORES.length} 間`;
+    const rows = listed.map(s => ({ s, info: dayInfo(s, now) }))
       .sort((a, b) => order[a.info.cls] - order[b.info.cls]);
     $('#statusList').innerHTML = rows.map(({ s, info }) =>
       `<li><span class="badge ${info.cls}">${info.status}</span><div><div class="nm">${esc(s.name)}</div><div class="hr">${esc(info.hoursStr)}${info.detail ? '｜' + esc(info.detail) : ''}</div></div></li>`
@@ -763,25 +1257,37 @@ const STORES = [
   canvas.addEventListener('pointercancel', endDrag);
 
   // ---------- 結果卡片 ----------
+  // 沒有資料的欄位整列隱藏
+  function setRow(id, html) {
+    const dd = $(id);
+    dd.innerHTML = html || '';
+    dd.parentElement.style.display = html ? '' : 'none';
+  }
   function showResult(s) {
     current = s;
     const info = dayInfo(s, getNow());
     $('#rName').textContent = s.name;
-    $('#rRate').textContent = `★ ${s.rating.toFixed(1)}`;
+    $('#rRate').textContent = s.rating == null ? '' : `★ ${s.rating.toFixed(1)}`;
+    $('#rRate').style.display = s.rating == null ? 'none' : '';
     $('#rType').textContent = s.type;
     const st = $('#rStatus');
     st.textContent = info.status; st.className = 'r-status ' + info.cls;
-    $('#rDishes').innerHTML = s.dishes.map(d => `<span class="dish">${esc(d)}</span>`).join('');
-    $('#rOrder').textContent = s.order;
-    $('#rPrice').textContent = s.price;
+    setRow('#rDishes', (s.dishes || []).map(d => `<span class="dish">${esc(d)}</span>`).join(''));
+    setRow('#rOrder', s.order && esc(s.order));
+    setRow('#rPrice', s.price && esc(s.price));
     $('#rHours').textContent = info.hoursStr + (info.detail ? `（${info.detail}）` : '');
-    $('#rMap').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' 台南善化');
+    $('#rMap').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' ' + (s.address || '台南善化'));
     const ov = $('#overlay');
     ov.classList.remove('show'); void ov.offsetWidth; ov.classList.add('show');
     $('#card').scrollTop = 0;
     confetti();
   }
-  function closeResult() { $('#overlay').classList.remove('show'); }
+  function closeResult() {
+    const ov = $('#overlay');
+    if (!ov.classList.contains('show')) return;
+    ov.classList.remove('show');
+    if (matched.length > WHEEL_MAX) pickBatch();                   // 每輪重抽一批
+  }
 
   $('#goBtn').addEventListener('click', () => {
     if (current) saveRecent(current.name);
@@ -829,6 +1335,10 @@ const STORES = [
   }
 
   // ---------- 控制項 ----------
+  // 還沒有任何店家的類型先隱藏
+  const typeBtns = $$('#typeChips .chip').filter(c => c.dataset.type !== 'all' && STORES.some(s => s.type === c.dataset.type));
+  $$('#typeChips .chip').forEach(c => { c.hidden = c.dataset.type !== 'all' && !typeBtns.includes(c); });
+
   $$('.seg button').forEach(b => b.addEventListener('click', () => {
     if (spinning) return;
     state.meal = b.dataset.meal; state.manualMeal = true; render();
@@ -845,13 +1355,16 @@ const STORES = [
     if (t === 'all') state.types.clear();
     else if (state.types.has(t)) state.types.delete(t);
     else state.types.add(t);
-    if (state.types.size === 5) state.types.clear();
+    if (state.types.size === typeBtns.length) state.types.clear(); // 全選等於全部
     $$('#typeChips .chip').forEach(c => c.classList.toggle('on',
       c.dataset.type === 'all' ? state.types.size === 0 : state.types.has(c.dataset.type)));
     render();
   });
   $('#openNowChk').addEventListener('change', e => { state.openNow = e.target.checked; render(); });
   $('#excludeRecentChk').addEventListener('change', e => { state.excludeRecent = e.target.checked; render(); });
+  $('#shuffleBtn').addEventListener('click', () => { if (!spinning) { pickBatch(); render(); } });
+  $('#statusSearch').addEventListener('input', () => { if (!spinning) render(); });
+  if (REPORT_URL) ['#footReport', '#rReport'].forEach(id => { $(id).href = REPORT_URL; $(id).hidden = false; });
   $('#spinBtn').addEventListener('click', () => spin(1));
   $('#hubBtn').addEventListener('click', () => spin(1));
 
@@ -873,7 +1386,7 @@ const STORES = [
     const icon = document.querySelector('link[rel="apple-touch-icon"]').href;
     const start = location.href.split('#')[0].split('?')[0];
     const manifest = {
-      name: '善化午晚餐吃什麼', short_name: '善化吃什麼', start_url: start, scope: start,
+      name: '善化今天吃什麼', short_name: '善化吃什麼', start_url: start, scope: start,
       display: 'standalone', background_color: '#FFF3DF', theme_color: '#FF6B35',
       icons: [{ src: icon, sizes: '180x180', type: 'image/png', purpose: 'any' }],
     };
