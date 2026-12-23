@@ -1,0 +1,884 @@
+[
+ {
+  "name": "阿婆臭豆腐",
+  "address": "台南市善化區中山路482號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5817728",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/683542305177125",
+    "date": null,
+    "note": "粉專存在但沒有可顯示的貼文，無有日期的活動證據"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/683542305177125",
+    "date": null,
+    "note": "粉專簡介的地址與電話"
+   }
+  ],
+  "issues": [
+   "B：無稅籍、無有日期的活動證據",
+   "粉專沒有營業時間；搜尋 2 次查無營業時間、價位、菜色",
+   "同門牌另有「台南善化無名臭豆腐」(+886983883689)，疑似同一家；ifoodie 善化中山路清單列的「無名臭豆腐」地址是中山路94號，需主對話判斷"
+  ]
+ },
+ {
+  "name": "度之夜",
+  "address": "台南市善化區中山路495號",
+  "village": "頂街里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一",
+    "00:00-01:00,11:30-23:30"
+   ],
+   [
+    "二三",
+    "11:30-23:30"
+   ],
+   [
+    "四",
+    "11:30-23:00"
+   ],
+   [
+    "五",
+    "00:00-01:00,11:30-23:00"
+   ],
+   [
+    "六日",
+    "11:30-23:30"
+   ]
+  ],
+  "hoursText": "週一至三、六、日 11:30–23:30；週四、五 11:30–23:00；週一、五另列 00:00–01:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5812992",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/708083642541455",
+    "date": "2024-04-16",
+    "note": "粉專「善化度之夜」可見的最新貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/708083642541455",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/708083642541455",
+    "date": null,
+    "note": "粉專簡介寫中山路493-1號，非495號"
+   }
+  ],
+  "issues": [
+   "B：無稅籍、最新可見貼文 2024-04-16",
+   "地址衝突：清單為中山路495號，粉專為中山路493-1號；清單另有「度之夜＠中山路493之1號」，疑似同一家，請合併（合併時建議採 493-1）",
+   "粉專營業時間照原樣記錄；週一、週五另列 00:00–01:00，可能是前一晚跨午夜，與週四 23:00 打烊不一致",
+   "查無價位與菜色"
+  ]
+ },
+ {
+  "name": "清雅黑砂糖刨冰",
+  "address": "台南市善化區中山路55號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "週一至五 10:30–20:00，週六、日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "古早味選料刨冰"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0976-538164",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/106466199130350",
+    "date": "2026-01-13",
+    "note": "粉專可見的最新貼文（超過 180 天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/106466199130350",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 4 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/106466199130350",
+    "date": null,
+    "note": "粉專簡介；菜色「古早味選料刨冰」同頁"
+   }
+  ],
+  "issues": [
+   "B：無稅籍，最新貼文 2026-01-13",
+   "粉專週二寫「上午10:30 - 上午8:00」，推測為下午 8:00 的誤植，hours 以 20:00 記錄，請確認",
+   "營業時間約 4 年未更新",
+   "查無價位",
+   "主對話：粉專週二寫「上午10:30–上午8:00」疑似誤植，不自行更正，待確認"
+  ]
+ },
+ {
+  "name": "新營ㄟ豆菜麵(善化店)",
+  "address": "台南市善化區中山路596號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六日",
+    "06:00-13:30"
+   ]
+  ],
+  "hoursText": "週二至日 06:00–13:30，週一休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "豆菜麵",
+   "豬血湯",
+   "苦瓜湯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0939-488202",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/101112736692383",
+    "date": "2020-09-21",
+    "note": "粉專可見的最新貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/101112736692383",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/101112736692383",
+    "date": null,
+    "note": "粉專簡介；菜色同頁"
+   }
+  ],
+  "issues": [
+   "B：無稅籍，最新可見貼文 2020-09-21",
+   "地圖分類為攤車",
+   "查無價位"
+  ]
+ },
+ {
+  "name": "集可吉早餐 善化店",
+  "address": "台南市善化區中山路599之10號",
+  "village": "頂街里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "手工饅頭",
+   "包子",
+   "筒仔米糕"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5810874",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/144322492398680",
+    "date": "2023-12-26",
+    "note": "粉專可見的最新貼文（元旦公休公告）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "稅籍門牌；地址沿用清單，粉專可見文字未列地址"
+   }
+  ],
+  "issues": [
+   "B：有稅籍但無 180 天內活動證據",
+   "粉專可見文字沒有地址與營業時間",
+   "查無營業時間與價位"
+  ]
+ },
+ {
+  "name": "豆先生傳統豆花",
+  "address": "台南市善化區中山路67號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:00-21:00"
+   ]
+  ],
+  "hoursText": "每日 10:00–21:00",
+  "holidays": [],
+  "price": "均消約 $40",
+  "priceMin": 40,
+  "priceMax": 40,
+  "dishes": [
+   "綠豆湯",
+   "手工豆花"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5850951",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/531475033623394",
+    "date": "2026-12-21",
+    "note": "粉專「豆先生Mr.Bean」冬至貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/531475033623394",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://ifoodie.tw/explore/%E5%8F%B0%E5%8D%97%E5%B8%82/list/%E5%96%84%E5%8C%96%E4%B8%AD%E5%B1%B1%E8%B7%AF%E7%BE%8E%E9%A3%9F",
+    "date": null,
+    "note": "ifoodie 列中山路67號、10:00–21:00、均消$40"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/531475033623394",
+    "date": null,
+    "note": "粉專簡介寫中山路65號"
+   }
+  ],
+  "issues": [
+   "地址衝突：清單與 ifoodie 為中山路67號，粉專為65號",
+   "與65號豆先生綠豆湯應為同一家，請合併",
+   "價位為 ifoodie 均消，非菜單價",
+   "主對話：甜點不排午晚餐；與中山路65號「豆先生綠豆湯」為同一家"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "晨間廚房-善化中正店",
+  "address": "台南市善化區中正路180號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "04:00-14:00"
+   ]
+  ],
+  "hoursText": "每日 04:00–14:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5831357",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/120942132632583",
+    "date": "2023-03-08",
+    "note": "粉專可見的最新貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/120942132632583",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "稅籍門牌；粉專可見文字未列地址"
+   }
+  ],
+  "issues": [
+   "B：有稅籍但無 180 天內活動證據",
+   "fonfood/store/851062（清單 sourceUrl）實際是「晨間廚房(善化中山店)」中山路191號、06-5835669，是另一家分店，未採用其價位與菜色",
+   "併入同門牌：晨間廚房",
+   "查無價位與菜色"
+  ]
+ },
+ {
+  "name": "桐國虱目魚",
+  "address": "台南市善化區中正路340號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "17:00-23:00"
+   ]
+  ],
+  "hoursText": "週一至六 17:00–23:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "虱目魚料理",
+   "蒜頭飯",
+   "肉燥飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5856195",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/660475001065981",
+    "date": "2026-11-28",
+    "note": "粉專貼文（選舉日提醒）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/660475001065981",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 5 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/660475001065981",
+    "date": null,
+    "note": "粉專簡介；菜色同頁"
+   }
+  ],
+  "issues": [
+   "營業時間約 5 年未更新，且只有晚間時段（清單推測含早午餐），建議電話確認",
+   "同門牌不同店：桐國薑母鴨＠中正路340號",
+   "查無價位"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "崛日餐廳 鄉村手作料理",
+  "address": "台南市善化區中正路352號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五",
+    "11:00-14:00,17:00-20:00"
+   ],
+   [
+    "日",
+    "10:30-14:30,17:00-20:00"
+   ]
+  ],
+  "hoursText": "週一至五 11:00–14:00、17:00–20:00；週日 10:30–14:30、17:00–20:00；週六休",
+  "holidays": [],
+  "price": "均消約 $300",
+  "priceMin": 300,
+  "priceMax": 300,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0937-018106",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/231507351013912",
+    "date": "2024-05-23",
+    "note": "粉專（現名「崛日初食」）更新封面相片"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/231507351013912",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 5 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/231507351013912",
+    "date": null,
+    "note": "粉專簡介"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/explore/%E5%8F%B0%E5%8D%97%E5%B8%82/%E5%96%84%E5%8C%96%E5%8D%80/list?page=9",
+    "date": null,
+    "note": "ifoodie 均消$300"
+   }
+  ],
+  "issues": [
+   "B：有稅籍但無 180 天內活動證據",
+   "清單給的粉專現名「崛日初食」，清單另有「崛日初食＠中正路352號」；推測同一家改名，需主對話判斷是否合併與用哪個名稱",
+   "ifoodie 列的地址是善化區陽明新村125號，與粉專不同（可能為舊址）",
+   "營業時間約 5 年未更新",
+   "查無菜色"
+  ]
+ },
+ {
+  "name": "DavidYang大衛洋咖啡-善化店",
+  "address": "台南市善化區中正路358號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "breakfast",
+   "lunch",
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "08:00-16:30"
+   ],
+   [
+    "六",
+    "07:30-14:00"
+   ]
+  ],
+  "hoursText": "週一至五 08:00–16:30；週六 07:30–14:00；週日休",
+  "holidays": [],
+  "price": "均消約 $200",
+  "priceMin": 200,
+  "priceMax": 200,
+  "dishes": [
+   "咖啡"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5831253",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/107011475838659",
+    "date": "2025-08-16",
+    "note": "粉專可見的最新貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/107011475838659",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 2 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/107011475838659",
+    "date": null,
+    "note": "粉專簡介"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/explore/%E5%8F%B0%E5%8D%97%E5%B8%82/list/%E5%8F%B0%E5%8D%97%E4%B8%AD%E6%AD%A3%E8%B7%AF%E7%BE%8E%E9%A3%9F",
+    "date": null,
+    "note": "ifoodie 均消$200"
+   }
+  ],
+  "issues": [
+   "B：有稅籍但無 180 天內活動證據",
+   "併入同門牌：Davidyang大衛洋咖啡 善化店",
+   "價位為 ifoodie 均消，非菜單價"
+  ]
+ },
+ {
+  "name": "鮮喫粥",
+  "address": "台南市善化區中正路382之1號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:30-14:00,17:00-21:00"
+   ]
+  ],
+  "hoursText": "每日 10:30–14:00、17:00–21:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "粥"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5838083",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/163668973506854",
+    "date": "2026-10-22",
+    "note": "粉專「鮮喫粥 善化總店」公告貼文（內文未能展開）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/163668973506854",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 2 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/163668973506854",
+    "date": null,
+    "note": "粉專簡介"
+   }
+  ],
+  "issues": [
+   "2026-10-22 有一則「公告」貼文內文未讀到，可能涉及營業時間異動，建議人工查看",
+   "營業時間約 2 年未更新",
+   "查無價位與具體招牌品項"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "比爾樂仕",
+  "address": "台南市善化區中正路382之3號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "均消約 $300",
+  "priceMin": 300,
+  "priceMax": 300,
+  "dishes": [
+   "美式豬肋排",
+   "牛小排",
+   "起司牛肉堡"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5852555",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "status",
+    "url": "https://today.line.me/tw/v2/article/kL3YK1",
+    "date": "2018-09-14",
+    "note": "食記：地址、電話、營業時間、菜色"
+   },
+   {
+    "field": "address",
+    "url": "https://today.line.me/tw/v2/article/kL3YK1",
+    "date": "2018-09-14",
+    "note": "中正路382-3號"
+   },
+   {
+    "field": "hours",
+    "url": "https://today.line.me/tw/v2/article/kL3YK1",
+    "date": "2018-09-14",
+    "note": "寫 12:00–14:30、17:30–23:00，未寫公休日，故 hours 留空"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/explore/%E5%8F%B0%E5%8D%97%E5%B8%82/%E5%96%84%E5%8C%96%E5%8D%80/list?page=5",
+    "date": null,
+    "note": "ifoodie 均消$300；顯示今日 18:00–23:00"
+   }
+  ],
+  "issues": [
+   "B：有稅籍，無 180 天內活動證據",
+   "粉專顯示需登入才能看的 18+ 內容限制，未讀取也未繞過",
+   "營業時間不完整且衝突：2018 食記 12:00–14:30、17:30–23:00（無公休資訊）；ifoodie 單日顯示 18:00–23:00",
+   "菜色來自 2018 年食記，可能過時"
+  ]
+ },
+ {
+  "name": "好口味廣東粥",
+  "address": "台南市善化區中正路382之8號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "廣東粥"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5838666",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/192921724088034",
+    "date": "2026-10-29",
+    "note": "非官方粉絲專頁上有日期的顧客打卡"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/192921724088034",
+    "date": null,
+    "note": "非官方粉專所列地址與電話"
+   }
+  ],
+  "issues": [
+   "A 依據為稅籍加一則非官方專頁打卡（2026-10-29），證據偏弱",
+   "查無營業時間與價位",
+   "菜色僅由店名得知"
+  ]
+ },
+ {
+  "name": "艋舺雞排 台南善化店",
+  "address": "台南市善化區中正路386之2號",
+  "village": "坐駕里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "14:00-22:00"
+   ]
+  ],
+  "hoursText": "每日 14:00–22:00",
+  "holidays": [],
+  "price": "$45–70",
+  "priceMin": 45,
+  "priceMax": 70,
+  "dishes": [
+   "爆汁嫩雞",
+   "脆皮薯條"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5833330",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1736808549881713",
+    "date": "2016-09-13",
+    "note": "粉專可見的最新貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1736808549881713",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1736808549881713",
+    "date": null,
+    "note": "粉專簡介"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/1736808549881713",
+    "date": null,
+    "note": "粉專封面照片上的價目，拍攝日期不明"
+   }
+  ],
+  "issues": [
+   "B：有稅籍但無 180 天內活動證據（最新可見貼文 2016）",
+   "價位與菜色取自封面照片，日期不明，僅看到部分價目"
+  ]
+ },
+ {
+  "name": "宸上熱炒",
+  "address": "台南市善化區中正路393號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六",
+    "16:00-23:00"
+   ]
+  ],
+  "hoursText": "週二至六 16:00–23:00，週日、一休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "海鮮熱炒",
+   "炒飯",
+   "炒麵"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5814988",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/101040016166509",
+    "date": "2026-11-30",
+    "note": "粉專貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/101040016166509",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 3 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/101040016166509",
+    "date": null,
+    "note": "粉專簡介；菜色見簡介與封面"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/101040016166509",
+    "date": "2026-11-30",
+    "note": "重查：周日為固定公休日"
+   }
+  ],
+  "issues": [
+   "營業時間約 3 年未更新",
+   "查無價位"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "partial"
+  }
+ }
+]

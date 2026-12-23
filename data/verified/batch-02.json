@@ -1,0 +1,814 @@
+[
+ {
+  "name": "善化美食飽包刈包專賣店",
+  "address": "台南市善化區三民路六合巷28號",
+  "village": "南關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0932-719-041",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/227979304427911",
+    "date": "2025-02-05",
+    "note": "粉專最新可見貼文（調漲公告）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/227979304427911",
+    "date": null,
+    "note": "粉專簡介：三民路六合巷28號"
+   }
+  ],
+  "issues": [
+   "地圖地址為「三民路六合巷28號」，與門牌 key「三民路28號」可能不同",
+   "粉專名稱為「善化美食 飽包掛包」，清單名稱為「刈包專賣店」",
+   "地址採粉專的三民路六合巷28號",
+   "超過180天未見活動證據；粉專無營業時間；價位與菜色查無具體來源（粉專僅標價格範圍 $）"
+  ]
+ },
+ {
+  "name": "喬月",
+  "address": "台南市善化區三民路43之1號",
+  "village": "南關里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": [
+   [
+    "一二四五六日",
+    "11:00-13:30,17:00-19:30"
+   ],
+   [
+    "三",
+    "11:30-13:30,17:00-19:30"
+   ]
+  ],
+  "hoursText": "週三 11:30–13:30、17:00–19:30；其餘每日 11:00–13:30、17:00–19:30",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/107773805698444",
+    "date": "2026-12-13",
+    "note": "粉專貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/107773805698444",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 8 個月前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/107773805698444",
+    "date": null,
+    "note": "粉專簡介：三民路43之1號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "清單名稱「喬 and Moon」、類別早午餐；粉專名稱「喬月」（帳號 joemoon431，標誌為「喬月手作食堂」），營業時段為午晚餐，封面為便當菜色，type 暫填便當自助餐，請確認",
+   "價位、菜色查無文字來源（粉專僅標 $$）；粉專未列電話"
+  ]
+ },
+ {
+  "name": "呷尚寶 善化店",
+  "address": "台南市善化區三民路76號",
+  "village": "頂街里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/630178680793327",
+    "date": "2022-11-11",
+    "note": "非官方粉專的顧客打卡"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/630178680793327",
+    "date": null,
+    "note": "非官方粉專：三民路76號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "只有非官方粉專，最新可見打卡 2022-11-11；搜尋兩次內查無近期活動、營業時間、價位、菜色"
+  ]
+ },
+ {
+  "name": "1955阿義-台南善化店",
+  "address": "台南市善化區中山路108之1號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "10:00-20:00"
+   ],
+   [
+    "六日",
+    "11:00-20:00"
+   ]
+  ],
+  "hoursText": "週一至五 10:00–20:00，週六日 11:00–20:00",
+  "holidays": [],
+  "price": "$30–55（2022年食記）",
+  "priceMin": 30,
+  "priceMax": 55,
+  "dishes": [
+   "經典鳳梨冰",
+   "非洲紅茶拿鐵"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-3786",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/profile.php?id=100083334131483",
+    "date": "2025-06-13",
+    "note": "粉專最新可見貼文（全台門市活動）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/profile.php?id=100083334131483",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 3 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/profile.php?id=100083334131483",
+    "date": null,
+    "note": "粉專簡介：中山路108-1號"
+   },
+   {
+    "field": "price",
+    "url": "https://travel.yam.com/article/127906",
+    "date": "2022-05-17",
+    "note": "食記價目"
+   },
+   {
+    "field": "dishes",
+    "url": "https://travel.yam.com/article/127906",
+    "date": "2022-05-17",
+    "note": "食記"
+   }
+  ],
+  "issues": [
+   "招牌為鳳梨冰，也賣手搖飲，需判斷是否算純飲料店",
+   "營業時間衝突：2022-05-17 食記寫 10:00–22:00，粉專（約3年前更新）寫平日10:00–20:00、假日11:00起；採粉專",
+   "超過180天未見活動證據且該門牌無稅籍",
+   "otherFbUrls 的 102619692385588 轉到同一粉專"
+  ]
+ },
+ {
+  "name": "Mixogg善化店",
+  "address": "台南市善化區中山路117號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/106296411175784",
+    "date": "2022-03-24",
+    "note": "非官方粉專的顧客打卡"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/106296411175784",
+    "date": null,
+    "note": "非官方粉專：中山路117號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "與花茶大師同門牌；品項未查證",
+   "只有非官方粉專，最新可見打卡 2022-03-24；搜尋未見該分店資料，營業時間、價位、菜色皆無；type 依清單暫填早餐"
+  ]
+ },
+ {
+  "name": "50年鍋燒意麵",
+  "address": "台南市善化區中山路121號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0555",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/212165659409605",
+    "date": null,
+    "note": "粉專存在但無任何貼文，不算活動證據"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/212165659409605",
+    "date": null,
+    "note": "粉專寫中山路119號，與清單121號不同"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "稅籍為友福小吃部",
+   "粉專名稱「50年代鍋燒麵店-善化店」，地址119號，清單為121號，請確認",
+   "無活動日期；營業時間、價位、菜色查無"
+  ]
+ },
+ {
+  "name": "二姐炸雞 台南善化店",
+  "address": "台南市善化區中山路124號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:00-21:00"
+   ]
+  ],
+  "hoursText": "每日 10:00–21:00",
+  "holidays": [],
+  "price": "單品 $30–55（粉專封面價目，未標日期）",
+  "priceMin": 30,
+  "priceMax": 55,
+  "dishes": [
+   "台式香雞排",
+   "卡滋雞腿"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0906-800-532",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/105749060959923",
+    "date": "2026-08-26",
+    "note": "粉專更新大頭貼（超過90天、180天內）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/105749060959923",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/105749060959923",
+    "date": null,
+    "note": "粉專簡介：中山路124號"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/105749060959923",
+    "date": null,
+    "note": "粉專封面價目"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/105749060959923",
+    "date": null,
+    "note": "粉專封面價目"
+   }
+  ],
+  "issues": [
+   "僅地圖資料，無登記佐證",
+   "最近活動 2026-08-26 超過90天，且無稅籍，故列 B；可考慮電話或現場確認"
+  ]
+ },
+ {
+  "name": "一品香滷味亭",
+  "address": "台南市善化區中山路126號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "17:30-23:00"
+   ]
+  ],
+  "hoursText": "週一至六 17:30–23:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0982-667-287",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1096219033738410",
+    "date": "2021-07-26",
+    "note": "粉專最新可見貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1096219033738410",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1096219033738410",
+    "date": null,
+    "note": "粉專簡介：中山路126號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "稅籍為阿丞滷味亭，招牌以何者為準待確認",
+   "最新可見貼文 2021-07-26；價位、單一招牌菜查無可靠來源（僅知中藥藥膳滷汁）"
+  ]
+ },
+ {
+  "name": "易百分肉蛋吐司早餐店",
+  "address": "台南市善化區中山路127號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-0101",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/108635882102464",
+    "date": "2026-01-01",
+    "note": "粉專貼文：1/2 臨時店休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/108635882102464",
+    "date": null,
+    "note": "粉專簡介：中山路127號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "稅籍為漂漂飽飽商行",
+   "最新可見貼文 2026-01-01，超過180天；營業時間、價位、菜色查無",
+   "清單標示同門牌另有台灣鯛魚燒"
+  ]
+ },
+ {
+  "name": "2829好食光",
+  "address": "台南市善化區中山路134號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "主食約 $45–160（粉專封面菜單，未標日期）",
+  "priceMin": 45,
+  "priceMax": 160,
+  "dishes": [
+   "牛肉堡",
+   "韓式年糕蛋餅"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0983-437-366",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": "2026-12-20",
+    "note": "粉專貼文：12/22 店休一天"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 3 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": null,
+    "note": "粉專簡介：中山路134號"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": null,
+    "note": "粉專封面菜單"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": null,
+    "note": "粉專封面菜單"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/110278735450755",
+    "date": "2026-12-20",
+    "note": "重查：05:30-17:00（週一～週五）"
+   }
+  ],
+  "issues": [
+   "稅籍為伊食姍樺工作坊",
+   "清單名稱「2829 Good Food」，粉專名稱「2829好食光」",
+   "營業時間為約3年前更新且週日較晚收，查無較新來源，建議確認",
+   "主對話：2026-12-20 貼文寫週一至五 05:30–17:00、週末延長營業（沒寫時間），舊粉專時間不再採用，待確認週末時間"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "partial"
+  }
+ },
+ {
+  "name": "早安美芝城-善化中山概念店",
+  "address": "台南市善化區中山路138號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-2892",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.macc.com.tw/stores.php?act=list&cid=0&city_id=22&dist_id=280",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/521582978036084",
+    "date": "2022-07-21",
+    "note": "粉專最新可見貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/521582978036084",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 5 年前更新"
+   },
+   {
+    "field": "hours",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "舊懶人包，僅作衝突參考"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/521582978036084",
+    "date": null,
+    "note": "粉專簡介：中山路138號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "稅籍為郁盛早餐店",
+   "與仙玉甜食同門牌",
+   "2020年來源",
+   "併入同門牌：早安美芝城 善化活力中山店",
+   "查不到門牌（座標120.2871,23.1281）",
+   "併入同門牌：早安美芝城",
+   "查不到門牌（座標120.2887,23.1274）",
+   "併入同門牌：早安美芝城",
+   "查不到門牌（座標120.2985,23.1299）",
+   "併入同門牌：早安美芝城",
+   "營業時間衝突：2020-11-21 部落格寫 05:30–11:30（週末至12:00）、隔週休週二；粉專寫至12:45、週二休；採粉專但已很舊",
+   "同門牌雪森菓堂近期仍營業，本店是否仍在138號需確認",
+   "價位、菜色查無",
+   "主對話：以品牌官網門市頁查證",
+   "主對話：Opus 抽查：官網訂餐頁週三顯示 06:00–12:30，和約 5 年前的粉專時間不同，待電話確認時間與週二是否公休"
+  ]
+ },
+ {
+  "name": "雪森菓堂·日式かき氷屋",
+  "address": "台南市善化區中山路138號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一三四五六日",
+    "12:00-17:00"
+   ]
+  ],
+  "hoursText": "週一、三至日 12:00–17:00，週二休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "日式刨冰",
+   "白玉紅豆湯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0983-860-720",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1654512858152688",
+    "date": "2026-12-21",
+    "note": "粉專貼文（冬至白玉紅豆湯）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1654512858152688",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 2 週前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1654512858152688",
+    "date": null,
+    "note": "粉專簡介：中山路138號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/1654512858152688",
+    "date": "2026-12-21",
+    "note": "簡介與貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "同門牌網頁另有仙玉甜食（仙玉かき氷屋），兩者可能為改名或承接關係",
+   "價位查無來源（粉專僅標 $$）；白玉紅豆湯可能為季節品項",
+   "仙玉甜食是否為改名或承接，本次未查到資料"
+  ]
+ },
+ {
+  "name": "元泰綜合焿",
+  "address": "台南市善化區中山路144號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/231296996929989",
+    "date": "2026-04-19",
+    "note": "非官方粉專的顧客打卡（超過180天）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/231296996929989",
+    "date": null,
+    "note": "非官方粉專：中山路144號"
+   }
+  ],
+  "issues": [
+   "僅地圖資料；與142號阿福綜合焿可能為同一家或改名",
+   "非官方粉專名稱為「元泰第三代土魠魚羹」，清單名稱「元泰綜合焿」",
+   "無稅籍、超過180天無活動；B 或 C 請主對話判斷；營業時間、價位、菜色查無",
+   "2020-11-21 部落格列中山路142號為便當店「灶腳」，未見阿福綜合焿資料"
+  ]
+ },
+ {
+  "name": "楊氏鹹酥雞",
+  "address": "台南市善化區中山路185號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-6828",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/296436090381241",
+    "date": "2026-05-16",
+    "note": "非官方粉專的顧客打卡（超過180天）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/296436090381241",
+    "date": null,
+    "note": "非官方粉專：中山路185號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "營業時間、價位、菜色查無；打卡日期距基準日超過180天"
+  ]
+ },
+ {
+  "name": "善化晨間廚房中山店",
+  "address": "台南市善化區中山路191號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "06:00-13:00"
+   ]
+  ],
+  "hoursText": "每日 06:00–13:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-5669",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/180569429159107",
+    "date": "2026-10-22",
+    "note": "粉專颱風天營業公告"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/180569429159107",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/180569429159107",
+    "date": null,
+    "note": "粉專簡介：中山路191號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（依派工清單，未另行打開資料集；名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "價位、菜色查無本店來源（粉專僅標 $）"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ }
+]

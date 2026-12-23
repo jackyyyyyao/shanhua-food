@@ -1,0 +1,1012 @@
+[
+ {
+  "name": "呷知味",
+  "address": "台南市善化區中山路429號",
+  "village": "東關里",
+  "type": "燒烤炸物滷味",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-18:30"
+   ]
+  ],
+  "hoursText": "每日 11:00–18:30（來源未分星期、未提公休日）",
+  "holidays": [],
+  "price": "黑輪、米血、甜不辣每支 $12（2022年價）",
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "特醬黑輪",
+   "米血",
+   "甜不辣"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0981-161-987",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "",
+    "date": "2026-12-23",
+    "note": "使用者確認"
+   },
+   {
+    "field": "hours",
+    "url": "https://decing.tw/tainan-blackrice/",
+    "date": "2023-03",
+    "note": "食記：11:00–18:30"
+   },
+   {
+    "field": "hours",
+    "url": "https://ifoodie.tw/restaurant/5c2cd8cb22613964ba9ea18e-%E5%91%B7%E7%9F%A5%E5%91%B3",
+    "date": "",
+    "note": "11:00–18:30，頁面未分星期；有日期的食記最新為2023-09-24"
+   },
+   {
+    "field": "address",
+    "url": "https://decing.tw/tainan-blackrice/",
+    "date": "2023-03",
+    "note": "中山路429號，京城銀行對面"
+   },
+   {
+    "field": "price",
+    "url": "https://decing.tw/tainan-blackrice/",
+    "date": "2023-03",
+    "note": "每支 $12"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（2023-03）",
+   "清單 hoursHint 為週六、日 11:00–18:00，查到的來源只寫 11:00–18:30，需確認假日收攤時間與公休日",
+   "舊食記地址為中山路357號、電話相同，依清單以429號為準",
+   "稅籍名「呷知味特醬黑輪」",
+   "清單地圖資料另有台灣珍豬麵線攤-善化店同門牌",
+   "價格為每支單價，未填每人 priceMin／priceMax"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "台東牛肉麵",
+  "address": "台南市善化區永福路157號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "查無網路來源",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "",
+    "date": "2026-12-23",
+    "note": "使用者確認"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "清單標示該門牌有餐飲稅籍（財政部資料）；不代表一定是同一家，未在網路上看到店名與此門牌的對照"
+   }
+  ],
+  "issues": [
+   "網路搜尋查不到此店任何頁面，營業時間、價位、菜色皆無來源",
+   "清單 hoursHint「週二至週六 11:00–14:00，週日、週一休」沒有可引用來源，未填入 hours，請主對話決定是否採使用者資料",
+   "清單另有同名不同址：中山路318號"
+  ]
+ },
+ {
+  "name": "善化無名豆菜麵",
+  "address": "台南市善化區大同路216號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "22:00-33:00"
+   ]
+  ],
+  "hoursText": "週一至六 22:00–隔天 09:00，週日公休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "豆菜麵",
+   "香菇肉羹",
+   "炒米粉"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0912-194-910",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/unnamednoodle/",
+    "date": "2025-08-09",
+    "note": "店家最新貼文，超過 180 天"
+   },
+   {
+    "field": "status",
+    "url": "https://www.threads.com/@isky528/post/DQT2KAujyp2",
+    "date": "2025-10-27",
+    "note": "網友貼文；已超過180天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料），不能單獨當營業證據"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.threads.com/@isky528/post/DQT2KAujyp2",
+    "date": "2025-10-27",
+    "note": "22:00–09:00，週日公休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.threads.com/@isky528/post/DQT2KAujyp2",
+    "date": "2025-10-27",
+    "note": "大同路216號，附電話"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.iwans.tw/post/20189.html",
+    "date": "",
+    "note": "僅搜尋摘要（頁面憑證錯誤打不開）：炒米粉、香菇肉羹"
+   }
+  ],
+  "issues": [
+   "最新有日期的活動證據為2025-10-27，未達180天門檻，故列 B",
+   "愛玩記摘要的時段不同（週一 22:00–23:30、週二起 00:00–10:00，未標週日休）",
+   "貼文寫週日公休，但跨夜營業的公休日指哪一晚需確認",
+   "清單另有同名不同址：大同路222號；另有「善化豆菜麵」（大同路218號或中正路口早市攤）為不同店，勿混淆",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "李家肉粽",
+  "address": "台南市善化區建國路110號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "查無（無日期資料寫 24 小時營業，未採用）",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "肉粽",
+   "碗粿"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-3875",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/694524730891301",
+    "date": "2026-06-19",
+    "note": "非官方頁面的顧客打卡，187 天前，略超過 180 天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "status",
+    "url": "https://ihungrybear.com/restaurants/pOn3l4D/",
+    "date": "",
+    "note": "僅搜尋摘要；無日期"
+   },
+   {
+    "field": "address",
+    "url": "https://spot.line.me/detail/484201294383306317",
+    "date": "",
+    "note": "僅搜尋摘要；建國路110號、06-5853875"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（無日期），24小時營業需確認",
+   "查無180天內活動證據",
+   "搜尋到的價格出自未確認為善化店的食記，不採用",
+   "善化另有「善化廟口肉粽」為不同店",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "92度半咖啡（善化仁愛號）",
+  "address": "台南市善化區仁愛路18號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "breakfast",
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "06:30-17:00"
+   ],
+   [
+    "六",
+    "06:30-14:30"
+   ]
+  ],
+  "hoursText": "週一至五 06:30–17:00，週六 06:30–14:30，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0926-582-195",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/944172595447822",
+    "date": "2026-12-15",
+    "note": "店家貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/944172595447822",
+    "date": "",
+    "note": "只讀到頁面標題（店名善化仁愛號、訂購專線），看不到貼文日期"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "僅稅籍門牌與清單；網路上未看到此分店與仁愛路18號的對照"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/944172595447822",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 2 個月前更新"
+   }
+  ],
+  "issues": [
+   "另有「92度半咖啡（台南善化號）」在中華路118號、電話0986-681-391，IG 2026-10-22 仍有貼文（https://www.instagram.com/coffee92.5_shanhuaa/）；是否為仁愛號搬遷改名或另一分店需主對話判斷",
+   "稅籍為上品仁企業社（其他飲料店），名稱對不上",
+   "疑似純外帶飲料攤，是否收錄需判斷",
+   "meals 依店家類別填 tea，無營業時間來源",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "阿呆海鮮粥",
+  "address": "台南市善化區中山路283之1號",
+  "village": "坐駕里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "21:30-26:00"
+   ]
+  ],
+  "hoursText": "週一至六 21:30–隔天 02:00，週日休",
+  "holidays": [],
+  "price": "海鮮粥約 $100（舊資料）",
+  "priceMin": 100,
+  "priceMax": 100,
+  "dishes": [
+   "海鮮粥",
+   "麻辣海鮮粥"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0919-112-331",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/770969049691133",
+    "date": "2024-05-25",
+    "note": "店家最新貼文，超過 180 天"
+   },
+   {
+    "field": "status",
+    "url": "https://footinder.app/places/646e9dcfec15d1821042c807",
+    "date": "2022-03-19",
+    "note": "僅見一則有日期評論"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "hours",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "21:30–02:00，週日公休；日期為懶人包更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "中山路283-1號、0919-112331"
+   },
+   {
+    "field": "price",
+    "url": "https://www.iwans.tw/post/20292.html",
+    "date": "",
+    "note": "僅搜尋摘要；約一百元"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊",
+   "另有摘要寫週一至四 21:30–02:30、週五六提早開始（無確切時間與日期）",
+   "電話另有 0919-631-729（舊 PTT，僅搜尋摘要）",
+   "與烘豆匠咖啡同門牌",
+   "查無180天內活動證據",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "心裡麵yakitori",
+  "address": "台南市善化區進學路8號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "查無固定時間；IG 有「不定休公告」",
+  "holidays": [
+   "不定休"
+  ],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "中華拉麵",
+   "丼飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0977-300-900",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/956814734374681",
+    "date": "2026-11-17",
+    "note": "店家貼文（11 月休假公告）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.instagram.com/xinlinmian/",
+    "date": "2026-12-03",
+    "note": "店家 IG 最新貼文；簡介寫中華拉麵｜丼飯｜小料理，外帶電話 0977300900"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "清單標示該門牌有餐飲稅籍；IG 頁面未列地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.instagram.com/xinlinmian/",
+    "date": "2026-12-03",
+    "note": "僅類別名稱，非指定招牌"
+   }
+  ],
+  "issues": [
+   "缺營業時間",
+   "地址只有稅籍與清單，網路頁面未見門牌",
+   "與小時光麵包屋同門牌",
+   "IG 簡介未提串燒，店名 yakitori 與現行品項是否一致需確認",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "小仁泉極品豆漿善化店",
+  "address": "台南市善化區中山路380號",
+  "village": "東關里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "09:00-21:00"
+   ]
+  ],
+  "hoursText": "每日 09:00–21:00",
+  "holidays": [],
+  "price": "杯裝飲料約 $30–55（2018年資料）",
+  "priceMin": 30,
+  "priceMax": 55,
+  "dishes": [
+   "豆漿",
+   "豆花"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-6001",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/DOJASHANHUA/",
+    "date": "2026-12-09",
+    "note": "店家貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://www.ubereats.com/tw-en/store/%E5%B0%8F%E4%BB%81%E6%B3%89%E8%B1%86%E6%BC%BF%E5%BA%97-%E5%96%84%E5%8C%96%E5%BA%97/j9hd_IUJTMCcrZrFemLlvA",
+    "date": "",
+    "note": "僅搜尋摘要；外送平台有善化店頁面，未確認可點餐"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "address",
+    "url": "https://julieslifelog.blogspot.com/2018/11/DOJA5816001.html",
+    "date": "2018-11-27",
+    "note": "中山路380號、06-5816001"
+   },
+   {
+    "field": "price",
+    "url": "https://julieslifelog.blogspot.com/2018/11/DOJA5816001.html",
+    "date": "2018-11-27",
+    "note": ""
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/DOJASHANHUA/",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新日期"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（2018年），清單 mealsGuess 含宵夜，可能已改時段",
+   "查無180天內活動證據",
+   "type／meals 暫歸甜點飲品，若視為早餐店請改",
+   "2018 年資料寫週六休，粉專為每日營業；稅籍為手搖飲，是否收錄待使用者決定",
+   "主對話以未登入瀏覽器開啟店家粉專複查",
+   "使用者同意不收：純飲料店"
+  ]
+ },
+ {
+  "name": "福興號蘇家百年冰店",
+  "address": "台南市善化區中山路377號（善化市場店11，入口近中和街）",
+  "village": "東關里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "08:30-17:00"
+   ]
+  ],
+  "hoursText": "08:30–17:00（下雨天或配料售完可能提早收或休息）",
+  "holidays": [
+   "下雨天可能休息"
+  ],
+  "price": "剉冰一碗 $50（加麵茶 +$10）",
+  "priceMin": 50,
+  "priceMax": 60,
+  "dishes": [
+   "六種配料剉冰",
+   "麵茶冰",
+   "粉粿"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-8504",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/ShanHuaFuXingHaoCuoBing/",
+    "date": "2026-12-18",
+    "note": "店家貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://decing.tw/tainan-suice/",
+    "date": "2024-06-05",
+    "note": "食記；超過180天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料），同門牌店家多"
+   },
+   {
+    "field": "hours",
+    "url": "https://decing.tw/tainan-suice/",
+    "date": "2024-06-05",
+    "note": "08:30–17:00"
+   },
+   {
+    "field": "address",
+    "url": "https://decing.tw/tainan-suice/",
+    "date": "2024-06-05",
+    "note": "中山路377號店11"
+   },
+   {
+    "field": "price",
+    "url": "https://decing.tw/tainan-suice/",
+    "date": "2024-06-05",
+    "note": ""
+   },
+   {
+    "field": "phone",
+    "url": "https://travel.yam.com/article/128541",
+    "date": "2022-07-25",
+    "note": ""
+   },
+   {
+    "field": "dishes",
+    "url": "https://supertaste.tvbs.com.tw/food/337040",
+    "date": "",
+    "note": "黑糖水、粉粿；下雨天休、售完提早收；頁面無發布日期"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（超過兩年）",
+   "各來源時間不一：2022 寫 06:00–16:00，食尚玩家寫 08:00–17:00，搜尋摘要另有 06:30–15:00；採日期最新者",
+   "另有電話 06-5817365（僅搜尋摘要）",
+   "查無180天內活動證據",
+   "粉專時間為約 5 年前更新（週一至四 07:00–16:00、五至日 07:30–16:00），採較新的 2024-06 食記 08:30–17:00",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "阿尼基雞蛋糕",
+  "address": "台南市善化區中山路414號（善化圖書館斜對面）",
+  "village": "東關里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "平日 12:00、六日 13:00 起，售完為止（僅搜尋摘要，無結束時間）",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "雞蛋糕",
+   "雞蛋燒"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0985-884-514",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/289004054302145",
+    "date": "2026-04-30",
+    "note": "粉專簡介：於 2026.4.30 已結束營業"
+   },
+   {
+    "field": "status",
+    "url": "https://www.ubereats.com/tw/store/%E9%98%BF%E5%B0%BC%E5%9F%BA%E9%9B%9E%E8%9B%8B%E7%B3%95/pwmtI2XHWF2AydPb62YqjQ",
+    "date": "",
+    "note": "僅搜尋摘要；顯示目前無法外送，無日期"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/p/%E9%98%BF%E5%B0%BC%E5%9F%BA%E9%9B%9E%E8%9B%8B%E7%B3%95-61559089961096/",
+    "date": "",
+    "note": "僅搜尋摘要；打開頁面讀不到內容"
+   }
+  ],
+  "issues": [
+   "查無任何有日期的活動證據",
+   "缺結束時間，hours 填 null",
+   "地圖分類為餐車，可能是騎樓攤位",
+   "電話取自清單，未另查證",
+   "已歇業",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "漢堡王（台南善化門市）",
+  "address": "台南市善化區中正路397號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:00-22:00"
+   ]
+  ],
+  "hoursText": "每日 10:00–22:00（僅搜尋摘要）",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-0260",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.chickpt.com.tw/job-QJlmX2dVa5XZ",
+    "date": "",
+    "note": "善化店徵兼職，頁面未顯示日期"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.gomaji.com/store/18277/pid/371674",
+    "date": "",
+    "note": "僅搜尋摘要；10:00–22:00，無日期"
+   },
+   {
+    "field": "address",
+    "url": "https://www.chickpt.com.tw/job-QJlmX2dVa5XZ",
+    "date": "",
+    "note": "中正路397號，台鋼漢堡王"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（無日期）",
+   "Uber Eats 摘要為 10:00–21:45（外送時段）",
+   "看到的活動資料為2025年徵才或無日期（Uber Eats 回 403），未達180天證據，故列 B；連鎖門市實際很可能營業中",
+   "缺價位與菜色來源"
+  ]
+ },
+ {
+  "name": "MEGOPUN Hamburger",
+  "address": "台南市善化區大同路130號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一三四五",
+    "10:00-17:30"
+   ],
+   [
+    "六日",
+    "09:00-15:30"
+   ]
+  ],
+  "hoursText": "週一、三至五 10:00–17:30，週六日 09:00–15:30，週二休",
+  "holidays": [],
+  "price": "$70–250",
+  "priceMin": 70,
+  "priceMax": 250,
+  "dishes": [
+   "手作美式漢堡",
+   "和牛吐司套餐",
+   "豬肉瑪芬蛋堡"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-5119",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/megopun2021/",
+    "date": "2026-12-22",
+    "note": "店家貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://kellylife.tw/megopun-hamburger/",
+    "date": "2025-01-25",
+    "note": "食記；超過180天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "address",
+    "url": "https://kellylife.tw/megopun-hamburger/",
+    "date": "2025-01-25",
+    "note": "大同路130號、06-5815119"
+   },
+   {
+    "field": "price",
+    "url": "https://kellylife.tw/megopun-hamburger/",
+    "date": "2025-01-25",
+    "note": "品項價"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/megopun2021/",
+    "date": "2026-12-23",
+    "note": "店家粉專簡介"
+   }
+  ],
+  "issues": [
+   "假日時間查無，故 hours 填 null（避免被當成假日公休）",
+   "舊食記時段不同（06:30–13:30／07:00–14:00 週一休；或 10:00–14:00、16:30–20:00 週一休），僅搜尋摘要",
+   "IG 打開讀不到文字",
+   "查無180天內活動證據",
+   "2025-01 食記寫平日 07:00–18:00，與店家簡介不同，採店家簡介",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "饗翻天平價小火鍋【善化店】",
+  "address": "台南市善化區文昌路80號",
+  "village": "南關里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "查無",
+  "holidays": [],
+  "price": "鍋物約 $170–190（外帶主鍋，無日期）",
+  "priceMin": 170,
+  "priceMax": 190,
+  "dishes": [
+   "龍骨原味鍋",
+   "大腸臭臭鍋"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-0026",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/xiangfantian20/",
+    "date": "2026-10-15",
+    "note": "店家貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
+    "date": "",
+    "note": "僅搜尋摘要；線上點餐頁「饗翻天臭臭鍋-善化店」，無日期"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "address",
+    "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
+    "date": "",
+    "note": "僅搜尋摘要；文昌路80號"
+   },
+   {
+    "field": "price",
+    "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
+    "date": "",
+    "note": "僅搜尋摘要"
+   }
+  ],
+  "issues": [
+   "缺營業時間",
+   "線上店名為「饗翻天臭臭鍋」，與清單名稱「平價小火鍋」不同",
+   "電話取自清單，未另查證",
+   "查無180天內活動證據",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ },
+ {
+  "name": "大韓名鍋韓式料理 善化信義店",
+  "address": "台南市善化區信義路166號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": [
+   [
+    "一三四五",
+    "11:30-14:30,17:30-20:30"
+   ],
+   [
+    "六日",
+    "11:30-14:30,17:00-20:30"
+   ]
+  ],
+  "hoursText": "週一、三至五 11:30–14:30、17:30–20:30；週六日 11:30–14:30、17:00–20:30；週二休",
+  "holidays": [],
+  "price": "均消約 $300（單品 $120–180）",
+  "priceMin": 120,
+  "priceMax": 300,
+  "dishes": [
+   "部隊鍋",
+   "起司辣雞石鍋拌飯",
+   "泡菜海鮮豆腐煲"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-8720",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/Kpot5858720/",
+    "date": "2026-10-20",
+    "note": "店家貼文（臨時店休公告）"
+   },
+   {
+    "field": "status",
+    "url": "https://ifoodie.tw/restaurant/5e74d17a2756dd355c272547-%E5%A4%A7%E9%9F%93%E5%90%8D%E9%8D%8B%E9%9F%93%E5%BC%8F%E6%96%99%E7%90%86-%E5%96%84%E5%8C%96%E4%BF%A1%E7%BE%A9%E5%BA%97",
+    "date": "2020-03-20",
+    "note": "最新食記2020年；頁面顯示今日時段但無法確認更新時間"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍（清單資料）"
+   },
+   {
+    "field": "address",
+    "url": "https://hululu.tw/kpot-2/",
+    "date": "2020-03-20",
+    "note": "信義路166號、06-5858720"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/restaurant/5e74d17a2756dd355c272547-%E5%A4%A7%E9%9F%93%E5%90%8D%E9%8D%8B%E9%9F%93%E5%BC%8F%E6%96%99%E7%90%86-%E5%96%84%E5%8C%96%E4%BF%A1%E7%BE%A9%E5%BA%97",
+    "date": "",
+    "note": "均消約$300"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/Kpot5858720/",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，約 2 年前更新"
+   },
+   {
+    "field": "hours",
+    "url": "https://shop.ichefpos.com/store/IoiDE-EJ/information",
+    "date": "2026-12-23",
+    "note": "重查：11:30–14:30 17:30–20:30"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（2020年）",
+   "價格為2020年資料",
+   "同門牌地圖另有韓國館，可能是舊店",
+   "查無180天內活動證據",
+   "2020 年食記寫週二有營業，粉專為週二休",
+   "主對話以未登入瀏覽器開啟店家粉專複查",
+   "主對話：重查：店家線上點餐頁晚餐到 20:30，採較早的打烊時間"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "changed"
+  }
+ },
+ {
+  "name": "南方櫃咖啡簡餐調酒",
+  "address": "台南市善化區光復路423號",
+  "village": "南關里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一三四五",
+    "15:00-21:00"
+   ],
+   [
+    "六日",
+    "11:00-21:00"
+   ]
+  ],
+  "hoursText": "週一、三至五 15:00–21:00，六日 11:00–21:00，週二休（2021年資料）",
+  "holidays": [],
+  "price": "餐點約 $120、飲品 $55–60（2021年原價）",
+  "priceMin": 55,
+  "priceMax": 120,
+  "dishes": [
+   "蔥油海南雞",
+   "泰式紅咖哩雞",
+   "泰式奶茶"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-2833",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/Tainansouthcoffee/",
+    "date": "2024-04-10",
+    "note": "店家最新貼文，超過 180 天"
+   },
+   {
+    "field": "status",
+    "url": "https://kwytlife2019.net/%E3%80%90%E5%96%84%E5%8C%96%E7%BE%8E%E9%A3%9F%E3%80%91%E5%8D%97%E6%96%B9%E6%AB%83%E5%92%96%E5%95%A1%E9%A2%A8%E5%91%B3%E9%A3%B2%E5%93%81%E7%89%B9%E8%89%B2%E9%A4%90%E9%BB%9E%E3%80%82%E7%A5%9E%E5%A5%BD/",
+    "date": "2021-06-01",
+    "note": "只有舊食記"
+   },
+   {
+    "field": "hours",
+    "url": "https://kwytlife2019.net/%E3%80%90%E5%96%84%E5%8C%96%E7%BE%8E%E9%A3%9F%E3%80%91%E5%8D%97%E6%96%B9%E6%AB%83%E5%92%96%E5%95%A1%E9%A2%A8%E5%91%B3%E9%A3%B2%E5%93%81%E7%89%B9%E8%89%B2%E9%A4%90%E9%BB%9E%E3%80%82%E7%A5%9E%E5%A5%BD/",
+    "date": "2021-06-01",
+    "note": ""
+   },
+   {
+    "field": "address",
+    "url": "https://kwytlife2019.net/%E3%80%90%E5%96%84%E5%8C%96%E7%BE%8E%E9%A3%9F%E3%80%91%E5%8D%97%E6%96%B9%E6%AB%83%E5%92%96%E5%95%A1%E9%A2%A8%E5%91%B3%E9%A3%B2%E5%93%81%E7%89%B9%E8%89%B2%E9%A4%90%E9%BB%9E%E3%80%82%E7%A5%9E%E5%A5%BD/",
+    "date": "2021-06-01",
+    "note": "光復路423號三色貨櫃屋、06-581-2833"
+   }
+  ],
+  "issues": [
+   "營業時間來源較舊（2021年）",
+   "該門牌無餐飲稅籍且查無近年活動，存續存疑；是否收錄或改列 C 需主對話判斷",
+   "FooTinder 摘要寫地址為「423號隔壁」",
+   "FB 粉專只讀到標題，看不到貼文日期",
+   "主對話以未登入瀏覽器開啟店家粉專複查"
+  ]
+ }
+]
