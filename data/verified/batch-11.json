@@ -1,0 +1,838 @@
+[
+ {
+  "name": "真味素食",
+  "address": "台南市善化區民權路93號",
+  "village": "光文里",
+  "type": "素食",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0793",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1768327586560831",
+    "date": "2022-03-19",
+    "note": "非官方粉絲專頁，最近可見的是顧客打卡"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1768327586560831",
+    "date": "2026-12-23",
+    "note": "非官方專頁只顯示當天 11:00–14:00，無完整一週"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1768327586560831",
+    "date": null,
+    "note": "非官方粉絲專頁：民權路93號"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據，只有稅籍與舊打卡",
+   "非官方專頁顯示當天營業 11:00–14:00，推不出一週，hours 填 null",
+   "專頁電話 06-585-0793 與清單 06-5850793 相同"
+  ]
+ },
+ {
+  "name": "八仙茶莊",
+  "address": "台南市善化區民生路141號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:00-22:00"
+   ]
+  ],
+  "hoursText": "每日 10:00–22:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0783",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/goodteagood/",
+    "date": "2026-09-16",
+    "note": "粉專貼文提到今年禮盒銷售（距今 98 天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/goodteagood/",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/goodteagood/",
+    "date": null,
+    "note": "粉專簡介：民生路141號"
+   }
+  ],
+  "issues": [
+   "最新貼文距今 98 天，超過 90 天且門牌無餐飲稅籍，依規則列 B",
+   "看起來是茶葉行（貼文談禮盒、自述茶葉把關），未見手搖飲證據，是否排除請判斷",
+   "粉專電話為 0933-297-680，與清單 06-585-0783 不同；phone 暫用清單值（未在本次頁面看到）"
+  ]
+ },
+ {
+  "name": "守夏留晴豆花城",
+  "address": "台南市善化區民生路301號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六",
+    "11:00-22:00"
+   ]
+  ],
+  "hoursText": "週一至六 11:00–22:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-8177",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/209954375795357",
+    "date": "2026-12-20",
+    "note": "粉專貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/209954375795357",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 1 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/209954375795357",
+    "date": null,
+    "note": "粉專簡介：民生路301號"
+   }
+  ],
+  "issues": [
+   "價位與招牌菜查無來源（粉專只標價格範圍 $）"
+  ]
+ },
+ {
+  "name": "立大冰城",
+  "address": "台南市善化區民生路304號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$15–45",
+  "priceMin": 15,
+  "priceMax": 45,
+  "dishes": [
+   "花生雪片冰",
+   "古早味枝仔冰"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-8538",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/189125937773995",
+    "date": null,
+    "note": "粉專目前標示「暫時歇業」（未顯示標示日期）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/189125937773995",
+    "date": "2026-03-05",
+    "note": "店家在留言回覆預計 4 月初左右開店"
+   },
+   {
+    "field": "hours",
+    "url": "https://travel.yam.com/article/131931",
+    "date": "2023-09-28",
+    "note": "食記寫每日 10:00–21:00，舊資料未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/189125937773995",
+    "date": null,
+    "note": "粉專簡介：民生路304號"
+   },
+   {
+    "field": "price",
+    "url": "https://travel.yam.com/article/131931",
+    "date": "2023-09-28",
+    "note": "枝仔冰 15 元、花生雪片冰 45 元"
+   }
+  ],
+  "issues": [
+   "粉專標示暫時歇業，依停業證據列 C；可能是冬季休息，請主對話判斷是否改列 B",
+   "2026 年 4 月後是否重開查無資料",
+   "另一篇舊食記地址寫 308 號（僅搜尋摘要）",
+   "hours 填 null；2023 年食記為每日 10:00–21:00",
+   "主對話：粉專標示暫時歇業，店家曾說約 4 月開店，可能是季節性營業，改列 B 待查"
+  ]
+ },
+ {
+  "name": "善成魯味",
+  "address": "台南市善化區民生路366號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-13:30,17:00-21:30"
+   ]
+  ],
+  "hoursText": "每日 11:00–13:30、17:00–21:30",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "麻辣鴨血"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0878",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/196489577062114",
+    "date": "2026-10-03",
+    "note": "粉專貼文（評價送麻辣鴨血活動）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/196489577062114",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 9 個月前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/196489577062114",
+    "date": null,
+    "note": "粉專簡介：民生路366號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/196489577062114",
+    "date": "2026-10-03",
+    "note": "貼文提到麻辣鴨血"
+   }
+  ],
+  "issues": [
+   "價位查無來源",
+   "同門牌另有鼎中寶家常小館，本筆依粉專名稱與地址確認為善成魯味"
+  ]
+ },
+ {
+  "name": "五鮮級平價鍋物 善化民生店",
+  "address": "台南市善化區民生路389號",
+  "village": "坐駕里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-26:00"
+   ]
+  ],
+  "hoursText": "每日 11:00–02:00（最後收客 01:00）",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-7915",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://5starlimitpot.com.tw/store",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/109220337509170",
+    "date": "2026-12-23",
+    "note": "粉專簡介：每日營業 11:00–02:00；粉專營業時間欄相同，顯示約 5 年前更新"
+   },
+   {
+    "field": "hours",
+    "url": "https://5starlimitpot.com.tw/store",
+    "date": null,
+    "note": "官網門市頁：11:00～02:00"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/109220337509170",
+    "date": null,
+    "note": "粉專與官網：民生路389號"
+   }
+  ],
+  "issues": [
+   "很可能仍營業，但找不到本店有日期的 180 天內活動，依規則列 B，請主對話判斷",
+   "粉專頁面上 2026-12-22 的貼文是品牌總部發文（內容為水上店），不算本店活動",
+   "現名為「五鮮級2.0自助吧吃到飽-善化白金店」，與清單的「五鮮級鍋物專賣 善化民生店」疑為同一家",
+   "價位查無來源",
+   "主對話：品牌官網門市頁目前列有善化店 2.0，與其他連鎖店同標準列 A；即原有店「五鮮級 2.0（善化店）」，不重複收錄"
+  ]
+ },
+ {
+  "name": "爆Q美式炸雞-善化民生店",
+  "address": "台南市善化區民生路390號",
+  "village": "坐駕里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "12:30-22:30"
+   ]
+  ],
+  "hoursText": "每日 12:30–22:30",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "煉乳玉米肋排"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0901-116-390",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/415720111620150",
+    "date": "2026-12-23",
+    "note": "粉專新品上市貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/415720111620150",
+    "date": "2026-12-23",
+    "note": "粉專簡介與營業時間欄 12:30–22:30，營業時間欄顯示約 2 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/415720111620150",
+    "date": null,
+    "note": "粉專簡介：民生路390號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/415720111620150",
+    "date": "2026-12-23",
+    "note": "新品煉乳玉米肋排，嚐鮮價 49 元（原價 60）"
+   }
+  ],
+  "issues": [
+   "整體價位查無來源（只有單一新品價格）",
+   "dishes 目前只有一道新品"
+  ]
+ },
+ {
+  "name": "踩到貓兒",
+  "address": "台南市善化區民生路416號",
+  "village": "坐駕里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/104325031161856",
+    "date": "2026-04-18",
+    "note": "非官方粉絲專頁的顧客打卡（超過 180 天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/104325031161856",
+    "date": null,
+    "note": "專頁無營業時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/104325031161856",
+    "date": null,
+    "note": "非官方粉絲專頁：民生路416號"
+   }
+  ],
+  "issues": [
+   "只有非官方專頁打卡與 2020 年懶人包，門牌無餐飲稅籍",
+   "營業時間、價位、招牌菜查無來源（打卡標籤提到嫩煎雞腿排，未採為招牌）"
+  ]
+ },
+ {
+  "name": "天下珍囍餅蛋糕麵包",
+  "address": "台南市善化區民生路462號",
+  "village": "坐駕里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-1949",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/235672823221172",
+    "date": "2026-04-24",
+    "note": "非官方粉絲專頁的顧客打卡（超過 180 天）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/235672823221172",
+    "date": null,
+    "note": "專頁無營業時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/235672823221172",
+    "date": null,
+    "note": "非官方粉絲專頁：民生路462號"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據",
+   "非官方專頁名稱為「天下珍麵包店」",
+   "囍餅禮盒兼售麵包，是否排除請判斷",
+   "電話僅來自清單"
+  ]
+ },
+ {
+  "name": "餉弄早午餐",
+  "address": "台南市善化區自強路67號",
+  "village": "坐駕里",
+  "type": "早餐",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "06:00-13:00"
+   ]
+  ],
+  "hoursText": "每日 06:00–13:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-2705",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/shiangnung2019/",
+    "date": "2026-07-02",
+    "note": "粉專貼文（油品公告），距今 174 天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/shiangnung2019/",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/shiangnung2019/",
+    "date": null,
+    "note": "粉專簡介：自強路67號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.deer-point.com/storeOutside/productList/140",
+    "date": "2026-12-23",
+    "note": "重查：星期一至日 06:00~13:00"
+   }
+  ],
+  "issues": [
+   "活動證據 2026-07-02 接近 180 天界線",
+   "價位與招牌菜查無來源（粉專所列訂購連結重新導向過多，打不開）"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "confirmed"
+  }
+ },
+ {
+  "name": "金咖啡",
+  "address": "台南市善化區興農路10號",
+  "village": "文正里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-5257",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/217084418872831",
+    "date": "2023-12-20",
+    "note": "非官方粉絲專頁的顧客打卡"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/217084418872831",
+    "date": null,
+    "note": "非官方專頁標示 24 小時營業，不可靠未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/217084418872831",
+    "date": null,
+    "note": "非官方專頁：興農路10號-1"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據",
+   "非官方專頁標「24 小時營業」，可疑，hours 填 null",
+   "專頁地址為 10號-1，清單為 10號",
+   "清單註記疑似與洋食堂同一家（同門牌同電話），是否合併請判斷"
+  ]
+ },
+ {
+  "name": "金沙時尚會館",
+  "address": "台南市善化區興農路64號",
+  "village": "文正里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "16:00-30:00"
+   ]
+  ],
+  "hoursText": "每日 16:00–翌日 06:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-6566",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/a0925037207/",
+    "date": "2022-12-13",
+    "note": "粉專最新可見貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/a0925037207/",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 4 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/a0925037207/",
+    "date": null,
+    "note": "粉專簡介：興農路64號"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據",
+   "粉專自述唱歌喝酒、有小姐服務，屬有女陪侍性質場所，建議評估不收錄",
+   "營業時間為約 4 年前資料",
+   "主對話：粉專自述為唱歌喝酒、有小姐服務的場所，不收"
+  ]
+ },
+ {
+  "name": "蘇-東山鴨頭",
+  "address": "台南市善化區進學路1號",
+  "village": "東關里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五",
+    "15:30-21:00"
+   ],
+   [
+    "六",
+    "15:00-21:00"
+   ]
+  ],
+  "hoursText": "週一至五 15:30–21:00，週六 15:00–21:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "東山鴨頭"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0966-803-977",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/294022284518731",
+    "date": "2026-12-07",
+    "note": "粉專 12 月店休公告：12/17–12/19 店休，12/31 正常營業"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/294022284518731",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 3 年前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/294022284518731",
+    "date": null,
+    "note": "粉專簡介：進學路1號"
+   }
+  ],
+  "issues": [
+   "營業時間為約 3 年前資料",
+   "價位查無來源",
+   "同門牌另有阿國牛肉店、和喫，本筆依粉專名稱確認"
+  ]
+ },
+ {
+  "name": "宇宙光咖啡",
+  "address": "台南市善化區進學路2號",
+  "village": "東關里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "Espresso"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-8018",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/120122864361929",
+    "date": "2026-12-23",
+    "note": "粉專當天貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/120122864361929",
+    "date": null,
+    "note": "粉專無營業時間欄"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/120122864361929",
+    "date": null,
+    "note": "粉專簡介：進學路2號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/120122864361929",
+    "date": null,
+    "note": "粉專簡介提到 Espresso"
+   }
+  ],
+  "issues": [
+   "搜尋摘要稱某部落格寫 9:30–17:00、週一休，但無法確認是哪個網址，hours 填 null",
+   "價位查無來源"
+  ]
+ },
+ {
+  "name": "87 Baking Studio",
+  "address": "台南市善化區進學路87號",
+  "village": "文正里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0911-885-275",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/87BakingStudio/",
+    "date": "2025-06-15",
+    "note": "粉專最新可見貼文：工作室調整，接單暫停約一到兩個月"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/87BakingStudio/",
+    "date": null,
+    "note": "粉專無營業時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/87BakingStudio/",
+    "date": null,
+    "note": "粉專簡介：進學路87號"
+   }
+  ],
+  "issues": [
+   "2025-06 公告暫停接單後未見新貼文，門牌無餐飲稅籍，可能已停止營業，是否改列 C 請判斷",
+   "工作室接單型態，是否收錄請判斷",
+   "電話僅來自清單",
+   "營業時間、價位、招牌菜查無來源"
+  ]
+ }
+]

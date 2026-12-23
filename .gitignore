@@ -1,0 +1,4 @@
+data/candidates/
+data/known-stores.json
+reports/
+__pycache__/

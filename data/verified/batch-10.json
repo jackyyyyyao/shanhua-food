@@ -1,0 +1,901 @@
+[
+ {
+  "name": "Richard's Circus",
+  "address": "台南市善化區文昌路31號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六日",
+    "10:00-22:00"
+   ]
+  ],
+  "hoursText": "週二至日 10:00–22:00，週一休（舊食記資料）",
+  "holidays": [],
+  "price": "$200–400",
+  "priceMin": 200,
+  "priceMax": 400,
+  "dishes": [
+   "非裔飛天豬早午餐盤",
+   "經典法式油封鴨"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0909-311450",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/109554520951479",
+    "date": "2026-11-28",
+    "note": "粉專貼文：選舉日早午餐時光，標記全日早午餐"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/109554520951479",
+    "date": "2026-12-23",
+    "note": "粉專簡介：台南市善化區文昌路31號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.walkerland.com.tw/article/view/356865",
+    "date": "2023-04-22",
+    "note": "窩客島食記；註明原發於 2021-10-10 IG"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.walkerland.com.tw/article/view/356865",
+    "date": "2023-04-22",
+    "note": "食記菜色；內用收 10% 服務費"
+   },
+   {
+    "field": "price",
+    "url": "https://www.iwans.tw/post/64185.html",
+    "date": null,
+    "note": "僅搜尋摘要（網頁憑證錯誤未開啟），評論估每人 $200–400"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "粉專名稱為「理恰變猴弄Richard’s Circus（善化店）」",
+   "營業時間只有 2021 年來源（2023 轉載），粉專無營業時間，需複核",
+   "價格僅搜尋摘要",
+   "食記地址寫「文昌路31號-對面白色貨櫃屋」，實際位置是否為門牌對面需確認",
+   "同門牌另有姐妹麵店、釜山崔炸雞-善化店"
+  ],
+  "hoursRecheck": {
+   "date": "2026-12-23",
+   "result": "none"
+  }
+ },
+ {
+  "name": "富田炭烤饅頭•吐司",
+  "address": "台南市善化區文昌路3之2號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六",
+    "06:30-12:30"
+   ]
+  ],
+  "hoursText": "週二至六 06:30–12:30，週日、一休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "香煎雞腿蛋饅頭",
+   "蒜辣里肌蛋饅頭"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0979-381280",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/111661774526160",
+    "date": "2026-12-21",
+    "note": "粉專貼文：客製餐盒公告"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/111661774526160",
+    "date": "2026-12-23",
+    "note": "粉專：文昌路3-2號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/111661774526160",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 5 個月前更新"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.ubereats.com/tw/store/%E5%AF%8C%E7%94%B0%E7%82%AD%E7%83%A4%E9%A5%85%E9%A0%AD%E5%90%90%E5%8F%B8/4ex0aheUUa675fO9n7KU6Q",
+    "date": null,
+    "note": "僅搜尋摘要（Uber Eats 回 403，未開啟）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "Footinder（2023-09-19，https://blog.footinder.app/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80-2/%E5%8F%B0%E5%8D%97%E5%B8%82-%E5%96%84%E5%8C%96%E5%8D%80-%E5%AF%8C%E7%94%B0fu-tian%E7%82%AD%E7%83%A4%E9%A5%85%E9%A0%AD%E5%90%90%E5%8F%B8/）寫週一至五 06:30–12:30、六日休，與粉專衝突，採粉專",
+   "價位查不到",
+   "搜尋摘要稱 Uber Eats 某頁面自 2024-07-23 停止營業（未開啟頁面）",
+   "同門牌另有慢生活 Cafe（已結束）"
+  ]
+ },
+ {
+  "name": "慢生活 Cafe",
+  "address": "台南市善化區文昌路3之2號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5813377",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/606759656196458",
+    "date": "2024-02-13",
+    "note": "粉專最後貼文「結束 是另一個開始」，稱器材不賣"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/606759656196458",
+    "date": "2026-12-23",
+    "note": "粉專：善化區文昌路3-2號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "C：粉專 2024-02-13 結束公告，之後未見貼文",
+   "粉專營業時間約 5 年前更新，不採用",
+   "同門牌稅籍應屬富田"
+  ]
+ },
+ {
+  "name": "古早亭 善化店",
+  "address": "台南市善化區文昌路7號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "08:30-20:00"
+   ],
+   [
+    "六",
+    "09:00-14:00"
+   ]
+  ],
+  "hoursText": "週一至五 08:30–20:00，週六 09:00–14:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "仙草凍系列",
+   "鮮奶茶"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5815363",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/389946958447856",
+    "date": "2024-03-30",
+    "note": "非官方粉專顧客打卡"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/389946958447856",
+    "date": "2026-12-23",
+    "note": "非官方粉專：臺南市善化區文昌路7號"
+   },
+   {
+    "field": "hours",
+    "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/21716/",
+    "date": "2023-09-21",
+    "note": "Footinder 頁面刊登日"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.ubereats.com/tw-en/store/%E5%8F%A4%E6%97%A9%E4%BA%AD%E4%BB%99%E8%8D%89%E7%94%98%E8%8C%B6%E5%B0%88%E8%B3%A3-%E5%96%84%E5%8C%96%E5%BA%97/VcAszgSTXPi9ZbS3AD-4cg",
+    "date": null,
+    "note": "僅搜尋摘要（Uber Eats 回 403，未開啟）"
+   }
+  ],
+  "issues": [
+   "實為「古早亭仙草甘茶專賣」，粉專分類為珍珠奶茶專賣店，屬飲料店，是否排除請判斷",
+   "無 180 天內活動證據、無稅籍",
+   "價位查不到"
+  ]
+ },
+ {
+  "name": "16碳",
+  "address": "台南市善化區文昌路107巷67號",
+  "village": "文昌里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/102121465170237",
+    "date": "2023-09-17",
+    "note": "非官方粉專顧客打卡（最新可見）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/102121465170237",
+    "date": "2026-12-23",
+    "note": "非官方粉專：臺南市善化區文昌路107巷67號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "僅舊打卡，營業時間、價位、菜色查不到",
+   "同門牌另有三牛汕頭沙茶爐海鮮塔、永世王朝薑母鴨善化分店，稅籍可能屬他店；疑似舊店，是否改列 C 請判斷"
+  ]
+ },
+ {
+  "name": "Rumpy Pumpy",
+  "address": "台南市善化區樹人路28號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "18:30-25:00"
+   ]
+  ],
+  "hoursText": "週一至六 18:30–隔天 01:00，週日休（粉專約 6 年前更新）",
+  "holidays": [],
+  "price": "$600–800",
+  "priceMin": 600,
+  "priceMax": 800,
+  "dishes": [
+   "法式奶油蘑菇雞"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5834873",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/106335604541533",
+    "date": "2025-11-20",
+    "note": "粉專最新貼文（超過 180 天）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/106335604541533",
+    "date": "2026-12-23",
+    "note": "粉專：善化區樹人路28號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/106335604541533",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 6 年前更新"
+   },
+   {
+    "field": "price",
+    "url": "https://en.footinder.app/places/642af747a99b7dfe5fea825c",
+    "date": null,
+    "note": "Footinder 列表頁，無日期"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/106335604541533",
+    "date": "2025-11-20",
+    "note": "貼文 hashtag"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "酒吧（稅籍朗姆吧餐飲店），是否收錄請判斷",
+   "營業時間很舊",
+   "無 180 天內活動證據"
+  ]
+ },
+ {
+  "name": "玖CAFÉ 貳號店",
+  "address": "台南市善化區樹人路50號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5839955",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100820937958304",
+    "date": "2024-11-30",
+    "note": "粉專簡介：2024/11/30 起內部調整暫停營業"
+   },
+   {
+    "field": "address",
+    "url": "https://ifoodie.tw/explore/%E5%8F%B0%E5%8D%97%E5%B8%82/%E5%96%84%E5%8C%96%E5%8D%80/list?page=5",
+    "date": null,
+    "note": "派工清單來源，本次未開啟；粉專未列門牌"
+   }
+  ],
+  "issues": [
+   "C：暫停營業超過兩年，未見復業",
+   "同址現為 SoySoy 所以豆花"
+  ]
+ },
+ {
+  "name": "SoySoy 所以豆花",
+  "address": "台南市善化區樹人路50號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$50–65",
+  "priceMin": 50,
+  "priceMax": 65,
+  "dishes": [
+   "手炒糖水豆花",
+   "檸檬豆花",
+   "鮮乳豆花"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0965-454946",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/659008427305578",
+    "date": "2026-12-11",
+    "note": "粉專貼文：2026 冬至外送預訂，12/22 視情況調整營業時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/659008427305578",
+    "date": "2026-12-23",
+    "note": "粉專：善化區樹人路50號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/659008427305578",
+    "date": "2026-12-23",
+    "note": "粉專顯示 24 小時營業（約 1 年前更新），疑誤設，未採用"
+   },
+   {
+    "field": "price",
+    "url": "https://www.ubereats.com/tw/store/soysoy-%E6%89%80%E4%BB%A5%E8%B1%86%E8%8A%B1/H5p-QTD-X1OQShtEph8X1A",
+    "date": null,
+    "note": "僅搜尋摘要（Uber Eats，外送價，可能偏高）"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.ubereats.com/tw/store/soysoy-%E6%89%80%E4%BB%A5%E8%B1%86%E8%8A%B1/H5p-QTD-X1OQShtEph8X1A",
+    "date": null,
+    "note": "僅搜尋摘要"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "營業時間缺：粉專「24 小時營業」疑似誤植，填 null",
+   "價格與菜色來自外送平台搜尋摘要"
+  ]
+ },
+ {
+  "name": "我炸你吃（台南善化店）",
+  "address": "台南市善化區民權路126之1號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0958-850880",
+  "status": "C",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/276704739531587",
+    "date": "2026-12-23",
+    "note": "粉專營業狀態顯示「已結束營業」（約 5 年前更新）；最新可見貼文 2021-05-26"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/276704739531587",
+    "date": "2026-12-23",
+    "note": "粉專：善化區民權路126-1號（斜對面）"
+   }
+  ],
+  "issues": [
+   "C：粉專標示已結束營業",
+   "粉專分類為小吃攤"
+  ]
+ },
+ {
+  "name": "健達炸雞鹹酥雞",
+  "address": "台南市善化區民權路142號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "16:15-21:45"
+   ]
+  ],
+  "hoursText": "每日 16:15–21:45",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "炸雞",
+   "鹹酥雞"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0970-688198",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/104273848810998",
+    "date": "2026-12-16",
+    "note": "粉專營業時間約 1 週前更新（日期為約略推算）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/104273848810998",
+    "date": "2026-08-01",
+    "note": "粉專公告：8/1–8/2 營業，8/3–8/7 因水管施工店休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/104273848810998",
+    "date": "2026-12-23",
+    "note": "粉專：善化區民權路142號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/104273848810998",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 1 週前更新"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/104273848810998",
+    "date": "2026-12-23",
+    "note": "店名所列品項"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "價位查不到",
+   "菜色僅由店名得知"
+  ]
+ },
+ {
+  "name": "雞吃雞排&下午茶時刻",
+  "address": "台南市善化區民權路179號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "雞排"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0908-990185",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100510319071557",
+    "date": "2026-04-27",
+    "note": "粉專更新大頭貼（超過 180 天）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/100510319071557",
+    "date": "2026-12-23",
+    "note": "粉專：善化區民權路179號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/100510319071557",
+    "date": "2026-12-23",
+    "note": "粉專簡介「雞排就吃十九甲」"
+   }
+  ],
+  "issues": [
+   "無 180 天內活動證據、無稅籍",
+   "營業時間、價位查不到"
+  ]
+ },
+ {
+  "name": "好麭",
+  "address": "台南市善化區民權路214號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "餐包一組 $55、吐司 $140–180／條",
+  "priceMin": 55,
+  "priceMax": 180,
+  "dishes": [
+   "老麵餐包",
+   "鮮奶吐司",
+   "葡萄乾乳酪餐包"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0988-352891",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/465944263795047",
+    "date": "2026-12-21",
+    "note": "粉專貼文：12/22 好麭日，接受預訂"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/465944263795047",
+    "date": "2026-12-23",
+    "note": "粉專簡介：善化區民權路214號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/465944263795047",
+    "date": "2026-12-23",
+    "note": "粉專營業時間僅週二 11:00–19:00，約 4 年前更新，未採用"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/465944263795047",
+    "date": "2026-12-21",
+    "note": "貼文價目"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/465944263795047",
+    "date": "2026-12-21",
+    "note": "貼文品項"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "最新貼文以線上預訂麵包為主：預訂最晚週二 09:30 結單，「善化教室」取貨 17:00–19:00（未寫門牌）；早餐吧地點寫台南市新市區社內里71號。民權路214號是否仍有店面、是否收錄需判斷",
+   "營業時間缺（不由取貨時段推算）",
+   "清單 fbUrl（id=100063606506711）實為「洋食堂-台南善化」（地址興農路10號，2026-12-22 有貼文），兩粉專互相連結；不是好麭本身",
+   "清單電話 06-6930100 未在粉專看到，改填貼文的預訂電話",
+   "主對話：近期貼文是線上預訂與約定取貨，看不出民權路 214 號仍有店面，改列 B"
+  ]
+ },
+ {
+  "name": "光文茶園",
+  "address": "台南市善化區民權路267號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "14:00-23:00"
+   ],
+   [
+    "六日",
+    "11:00-23:00"
+   ]
+  ],
+  "hoursText": "週一至五 14:00–23:00，週六日 11:00–23:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "光文茶"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0955-065067",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/308265325860428",
+    "date": "2026-12-15",
+    "note": "粉專貼文：買茶送柳丁活動（頁面標示含 AI 內容）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/308265325860428",
+    "date": "2026-12-23",
+    "note": "粉專：臺南市善化區民權路267號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/308265325860428",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，顯示約 5 年前更新"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/308265325860428",
+    "date": "2026-12-15",
+    "note": "貼文提到光文茶"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "營業時間約 5 年前更新，需複核",
+   "為人文茶館兼賣茶葉（簡介寫啉茶用餐，有內用、訂位），是否收錄、是否加正餐餐別請判斷",
+   "價位查不到"
+  ]
+ },
+ {
+  "name": "曾記傳統小炒",
+  "address": "台南市善化區民權路270號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "16:00-21:30"
+   ]
+  ],
+  "hoursText": "週一至六 16:00–21:30，週日休（2021 食記）",
+  "holidays": [],
+  "price": "$60–150",
+  "priceMin": 60,
+  "priceMax": 150,
+  "dishes": [
+   "蝦仁炒飯",
+   "炒鹹豬肉",
+   "當歸土虱"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0918-112269",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://coffeelife2015.pixnet.net/blog/post/225655763",
+    "date": "2021-11-16",
+    "note": "食記（最新可開啟的食記）"
+   },
+   {
+    "field": "address",
+    "url": "https://coffeelife2015.pixnet.net/blog/post/225655763",
+    "date": "2021-11-16",
+    "note": "食記：善化區民權路270號"
+   },
+   {
+    "field": "hours",
+    "url": "https://coffeelife2015.pixnet.net/blog/post/225655763",
+    "date": "2021-11-16",
+    "note": "食記"
+   },
+   {
+    "field": "price",
+    "url": "https://coffeelife2015.pixnet.net/blog/post/225655763",
+    "date": "2021-11-16",
+    "note": "炒飯約 $60（原文「6-70元」疑誤植），熱炒約 $150"
+   },
+   {
+    "field": "dishes",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9462778352",
+    "date": "2018-04-08",
+    "note": "食記"
+   },
+   {
+    "field": "status",
+    "url": "https://www.chickpt.com.tw/company/QJlmXLdOmXZP",
+    "date": null,
+    "note": "僅搜尋摘要：求職網徵廚務工讀，約兩年前"
+   }
+  ],
+  "issues": [
+   "清單 fbUrl 顯示「目前無法查看此內容」",
+   "2018 食記寫中午 11:00/11:30–14:00 與 16:30–21:30，採較新的 2021",
+   "無 180 天內活動證據、無稅籍",
+   "價位與時間資料舊"
+  ]
+ },
+ {
+  "name": "Baroom",
+  "address": "台南市善化區民權路37號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "18:00-25:00"
+   ]
+  ],
+  "hoursText": "週一至六 18:00–隔天 01:00，週日休",
+  "holidays": [],
+  "price": "$400–800",
+  "priceMin": 400,
+  "priceMax": 800,
+  "dishes": [
+   "taco",
+   "調酒"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0978-808773",
+  "status": "B",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/381092419212861",
+    "date": "2025-07-07",
+    "note": "粉專最新貼文：招牌遺失公告（超過 180 天）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/381092419212861",
+    "date": "2026-12-23",
+    "note": "粉專：善化區民權路37號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/381092419212861",
+    "date": "2026-12-23",
+    "note": "粉專營業時間，未顯示更新時間"
+   },
+   {
+    "field": "price",
+    "url": "https://en.footinder.app/places/64591353947a95044f34af1e",
+    "date": null,
+    "note": "Footinder 列表頁，無日期"
+   },
+   {
+    "field": "dishes",
+    "url": "https://en.footinder.app/places/64591353947a95044f34af1e",
+    "date": null,
+    "note": "列表頁引述評論"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-23",
+    "note": "該門牌有餐飲稅籍登記（名稱未必同一家，派工資料 taxRegisteredAtAddress）"
+   }
+  ],
+  "issues": [
+   "酒吧，是否收錄請判斷",
+   "無 180 天內活動證據",
+   "同門牌另有斗室食所，稅籍不一定屬本店"
+  ]
+ }
+]

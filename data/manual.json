@@ -1,0 +1,19 @@
+{
+  "說明": [
+    "你確認過的店寫在 stores 裡，優先順序最高：manual.json → 熟店名單 → 查證結果。",
+    "name、address 照 reports/needs-check.md 上的寫，才對得到同一間店。",
+    "open：還在營業填 true，已歇業填 false（填 false 就不會進轉盤）。",
+    "hours：[[星期, 時段]]。星期用「一二三四五六日」任意組合，沒列到的就是公休；一天兩段用逗號分隔。",
+    "跨過午夜寫成 24 以上：22:00 到隔天 09:00 寫 22:00-33:00；24 小時營業寫 00:00-24:00。",
+    "confirmedAt：你確認的日期，格式 YYYY-MM-DD，必填。",
+    "其他欄位（type、meals、price、dishes…）選填，有填就覆蓋查證結果。",
+    "examples 只是範例，不會被讀取。"
+  ],
+  "examples": [
+    { "name": "範例早餐店", "address": "台南市善化區範例路1號", "open": true,
+      "hours": [["一二三四五", "06:00-11:00"], ["六日", "06:00-12:00"]], "confirmedAt": "2026-12-23" },
+    { "name": "範例已歇業的店", "address": "台南市善化區範例路2號", "open": false,
+      "hours": null, "confirmedAt": "2026-12-23" }
+  ],
+  "stores": []
+}

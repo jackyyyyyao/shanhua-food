@@ -1,0 +1,279 @@
+[
+ {
+  "name": "八方雲集（善化大成店）",
+  "address": "台南市善化區大成路332號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "10:30-14:30,16:30-21:00"
+   ]
+  ],
+  "hoursText": "每日 10:30–14:30、16:30–21:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-4199",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.8way.com.tw/store",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.8way.com.tw/store",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.8way.com.tw/store",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "路易莎咖啡（台南善化門市）",
+  "address": "台南市善化區中正路365號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "breakfast",
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五六日",
+    "07:00-19:00"
+   ]
+  ],
+  "hoursText": "每日 07:00–19:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-1039",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.louisacoffee.co/visit?filter_name=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.louisacoffee.co/visit?filter_name=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.louisacoffee.co/visit?filter_name=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "拉亞漢堡（善化光復店）",
+  "address": "台南市善化區光復路228號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-6707",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "拉亞漢堡（善化大成店）",
+  "address": "台南市善化區大成路268號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0596",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "麥味登（善化光復店）",
+  "address": "台南市善化區光復路28號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-0598",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.mwd.com.tw/index.php?county=台南市&district=善化區&keyword=&act=customer",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.mwd.com.tw/index.php?county=台南市&district=善化區&keyword=&act=customer",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "麥味登（善化忠孝店）",
+  "address": "台南市善化區忠孝路57號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-7990",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.mwd.com.tw/index.php?county=台南市&district=善化區&keyword=&act=customer",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.mwd.com.tw/index.php?county=台南市&district=善化區&keyword=&act=customer",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ },
+ {
+  "name": "早安美芝城（善化光復店）",
+  "address": "台南市善化區永安路12號",
+  "village": "南關里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-2397",
+  "status": "A",
+  "checkedAt": "2026-12-23",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.macc.com.tw/stores.php?act=list&cid=0&city_id=22&dist_id=280",
+    "date": "2026-12-23",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "address",
+    "url": "https://www.macc.com.tw/stores.php?act=list&cid=0&city_id=22&dist_id=280",
+    "date": "2026-12-23",
+    "note": "品牌官網"
+   }
+  ],
+  "issues": [
+   "主對話：以品牌官網門市頁查證"
+  ]
+ }
+]
