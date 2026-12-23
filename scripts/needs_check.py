@@ -24,12 +24,24 @@ def manual():
     return {(s['name'], s['address']) for s in json.loads((ROOT / 'data' / 'manual.json').read_text('utf-8'))['stores']}
 
 
+def old_hours(s):
+    """沒採用的舊時間，讓使用者打電話時直接核對。"""
+    if s.get('oldHours'):
+        t = '；'.join(f"{'每天' if len(d) == 7 else '週' + d} {r}" for d, r in s['oldHours'])
+        n = s.get('oldHoursNote') or ''
+        why = '沒寫公休日' if '公休' in n and '沒寫' in n else (re.search(r'約 ?\d+ ?(?:年|個月)前', n) or re.search(r'20\d\d', n) or [''])[0]
+        return t + (f'，{why}' if why else '')
+    m = next((re.search(r'舊時間.*', i) for i in s['issues'] if '舊時間' in i), None)
+    return re.sub('^舊時間[：:]?', '', m[0])[:80] if m else ''
+
+
 def row(s):
     lack = []
     if s['status'] == 'B':
         ds = [e['date'] for e in s['evidence'] if e['field'] == 'status' and e.get('date') and '9400' not in (e.get('url') or '')]
         lack.append('是否還在營業' + (f'（最後線索 {max(ds)}）' if ds else '（沒有近期線索）'))
-    lack.append('營業時間' if not s['hours'] else f"時間對不對：{s['hoursText']}")
+    old = old_hours(s)
+    lack.append(('營業時間' + (f'（舊資料：{old}）' if old else '')) if not s['hours'] else f"時間對不對：{s['hoursText']}")
     q = urllib.parse.quote(f"{s['name']} {s['address']}")
     return f"| {s['name']} | {s['address'].replace('台南市善化區', '')} | {phone(s['phone'])} | {'；'.join(lack)} | [地圖](https://www.google.com/maps/search/?api=1&query={q}) |"
 
