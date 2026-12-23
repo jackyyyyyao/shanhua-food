@@ -1,0 +1,890 @@
+[
+ {
+  "name": "金饌食坊",
+  "address": "台南市善化區民生路102號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0937-662-265",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2329452634047842",
+    "date": "2023-02-20",
+    "note": "非官方粉專，可見的最新打卡日期"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/2329452634047842",
+    "date": null,
+    "note": "非官方粉專寫「741 臺南市忠孝路」，與清單民生路102號不符"
+   }
+  ],
+  "issues": [
+   "地址衝突：非官方粉專寫忠孝路（搜尋摘要另見忠孝路1之1號），清單為民生路102號，沿用清單",
+   "查無 2023-02 之後的活動證據，類型也無法確認"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "隱麵寓所",
+  "address": "台南市善化區民生路143號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "牛肉麵",
+   "肉燥飯",
+   "鮮蝦雲吞湯麵"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-3037",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/873900445808393",
+    "date": "2026-12-01",
+    "note": "店家貼文公告 12 月公休日：7、8、14、21、27、28、31"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.instagram.com/yinmian.tw/",
+    "date": "2026-12-24",
+    "note": "IG 簡介目前顯示「營業時間：11:00-14:00/16:30-20:30」，沒寫星期；公休只逐日列出 12 月日期"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/873900445808393",
+    "date": "2026-12-01",
+    "note": "粉專簡介地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.instagram.com/yinmian.tw/",
+    "date": "2026-12-24",
+    "note": "簡介寫牛肉麵、肉燥飯"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/873900445808393",
+    "date": "2026-05-15",
+    "note": "貼文介紹鮮蝦雲吞湯麵"
+   }
+  ],
+  "issues": [
+   "需主對話判斷營業時間：IG 簡介寫 11:00-14:00/16:30-20:30 但沒寫星期；12 月公休日為 7、8、14、21（皆週一）、8（週二）、27（週日）、28（週一）、31（週四），並非固定週休，依規則不推算，hours 填 null",
+   "同門牌另有羅家雲南米干（清單），本店 2026 年持續營業，貼文寫「依然在老地方」"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "11:00-14:00,16:30-20:30"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休星期（僅逐月列公休日期）；IG 簡介，查閱日仍顯示 12 月公休 https://www.instagram.com/yinmian.tw/"
+ },
+ {
+  "name": "羅家雲南米干",
+  "address": "台南市善化區民生路143號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100286192592158",
+    "date": null,
+    "note": "粉專沒有任何貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/100286192592158",
+    "date": null,
+    "note": "粉專簡介地址"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/873900445808393",
+    "date": "2026-12-01",
+    "note": "同門牌現由隱麵寓所營業"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "列 C：粉專無貼文、搜尋查無資料，同門牌現為隱麵寓所；未見明確停業公告，請主對話確認"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "大明便當",
+  "address": "台南市善化區民生路167號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-2858",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/729491747090663",
+    "date": "2024-04-30",
+    "note": "非官方粉專，可見的最新打卡日期"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/729491747090663",
+    "date": null,
+    "note": "非官方粉專寫民生路167號"
+   }
+  ],
+  "issues": [
+   "電話沿用清單，本次未見來源",
+   "查無 180 天內活動證據",
+   "清單備註：食品登記名為（名稱略）（未另行查證）"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "老胡記人文藝術餐廳",
+  "address": "台南市善化區民生路189號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "均消約 $500（平台標示，價位 500–800）",
+  "priceMin": 500,
+  "priceMax": 800,
+  "dishes": [
+   "一品花雕雞",
+   "匈牙利醬燒牛腩火鍋"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-3219",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://ifoodie.tw/restaurant/559820ec40b5e30894d71b0f-%E8%80%81%E8%83%A1%E8%A8%98%E4%BA%BA%E6%96%87%E8%97%9D%E8%A1%93%E9%A4%90%E5%BB%B3",
+    "date": null,
+    "note": "平台標示「已歇業」，沒寫日期；頁面最新食記 2024-05-10"
+   },
+   {
+    "field": "status",
+    "url": "https://vickylife.com/shanhua/",
+    "date": "2025-03-23",
+    "note": "最近一篇有日期的食記，寫週三至週日營業、週一二公休"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/203911322958701",
+    "date": "2025-03-06",
+    "note": "非官方粉專可見的最新打卡相片"
+   },
+   {
+    "field": "hours",
+    "url": "https://augo08.pixnet.net/blog/posts/13366173617",
+    "date": "2024-05-10",
+    "note": "食記所列時間，已超過 12 個月"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/203911322958701",
+    "date": null,
+    "note": "非官方粉專地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://augo08.pixnet.net/blog/posts/13366173617",
+    "date": "2024-05-10",
+    "note": "食記菜色"
+   }
+  ],
+  "issues": [
+   "需主對話判斷：列 C 依據僅為愛食記的「已歇業」標示（無日期、非店家公告）；另有 2025-03 食記與打卡仍視為營業中，2025-03 之後查無任何活動證據",
+   "價位來自平台標示"
+  ],
+  "oldHours": [
+   [
+    "三四五六日",
+    "11:00-14:30,17:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "2024-05-10 食記，週一二公休 https://augo08.pixnet.net/blog/posts/13366173617"
+ },
+ {
+  "name": "三國火鍋善化客棧（老三國）",
+  "address": "台南市善化區民生路262號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-8122",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "善化美食整理文列出本店（舊資料）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "整理文所列時間與公休「無」"
+   },
+   {
+    "field": "address",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "整理文地址"
+   }
+  ],
+  "issues": [
+   "清單所附粉專顯示「目前無法查看此內容」",
+   "查無 2020 年之後可確認日期的活動證據，也無歇業公告",
+   "同門牌另有（名稱略）（清單稅籍與區公所頁面，搜尋摘要），可能已換店，請主對話判斷"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "11:00-22:00"
+   ]
+  ],
+  "oldHoursNote": "2020-11-21 更新的善化美食整理文，公休欄寫「無」 https://hsimufei.pixnet.net/blog/posts/46509768"
+ },
+ {
+  "name": "Somewhere",
+  "address": "台南市善化區民生路272號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0958-286-963",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/898880243311760",
+    "date": "2025-12-15",
+    "note": "粉專 Somewhere Bar 最新貼文（更新大頭貼）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/898880243311760",
+    "date": "2025-12-15",
+    "note": "粉專營業時間，顯示約 1 年前更新（日期為約略值）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/898880243311760",
+    "date": null,
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "舊時間（約 1 年前）：週五、六 19:00–01:30，其餘未營業",
+   "粉專類別為酒吧，type 暫填餐廳",
+   "查無 180 天內活動證據，是否仍營業待確認"
+  ],
+  "oldHours": [
+   [
+    "五六",
+    "19:00-25:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 1 年前更新 https://www.facebook.com/898880243311760"
+ },
+ {
+  "name": "葉師父燒烤便當",
+  "address": "台南市善化區民生路276號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "炸雞腿",
+   "烤雞腿",
+   "日式燒肉"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-2977",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/204998139542130",
+    "date": "2026-11-17",
+    "note": "店家貼文「公休結束，歡迎來訂便當」"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/204998139542130",
+    "date": null,
+    "note": "粉專營業時間欄，未顯示更新時間"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/204998139542130",
+    "date": null,
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/204998139542130",
+    "date": null,
+    "note": "粉專簡介熱銷排行"
+   }
+  ],
+  "issues": [
+   "粉專營業時間欄沒寫更新時間、近 12 個月無其他佐證：週一至五 10:00–14:00、16:30–19:30，週六日 10:00–14:00",
+   "清單標記大成路265號有同名同電話店家；搜尋摘要顯示大成路為較舊地址",
+   "搜尋摘要另有 10:00–13:30、16:00–20:00 等無日期的時間，未採用"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "10:00-14:00,16:30-19:30"
+   ],
+   [
+    "六日",
+    "10:00-14:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/204998139542130"
+ },
+ {
+  "name": "CC麻辣館",
+  "address": "台南市善化區民生路286號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "均消約 $200（平台標示）",
+  "priceMin": 200,
+  "priceMax": 200,
+  "dishes": [
+   "酸辣粉",
+   "燃麵",
+   "乾鍋"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-8952",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/111412317362827",
+    "date": "2026-12-23",
+    "note": "店家貼文「2027 新菜單調整公告」，2027-01-01 啟用"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/111412317362827",
+    "date": "2023-12-24",
+    "note": "粉專營業時間，顯示約 3 年前更新（日期為約略值）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/111412317362827",
+    "date": "2026-12-23",
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "dishes",
+    "url": "https://tainanfoodeat.blogspot.com/2024/06/suanlafen-ccspicy.html",
+    "date": "2024-06-15",
+    "note": "食記菜色"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/restaurant/666ee6c1927f80358fc14d2d-CC%E9%BA%BB%E8%BE%A3%E9%A4%A8",
+    "date": "2024-06-16",
+    "note": "均消 $200"
+   }
+  ],
+  "issues": [
+   "舊時間（約 3 年前）：週一至五 11:00–14:00、16:50–20:30，週六 11:30–14:30、16:50–20:30，週日休",
+   "2024-06 食記寫 11:30–14:30、17:00–20:30 週日休，已超過 12 個月，且與粉專不同",
+   "價位為 2024 年平台資料，2027-01-01 起新菜單調價",
+   "電話衝突：粉專 06-583-8952，清單與 2024 食記 0958-273-463",
+   "Uber Eats 頁面回 403，未讀到目前時間"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "11:00-14:00,16:50-20:30"
+   ],
+   [
+    "六",
+    "11:30-14:30,16:50-20:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/111412317362827"
+ },
+ {
+  "name": "好口福石頭火鍋",
+  "address": "台南市善化區民生路359號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "鍋底 $200–250，菜盤另計（2019 年價格）",
+  "priceMin": 200,
+  "priceMax": 250,
+  "dishes": [
+   "牛肉鍋",
+   "海鮮鍋"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0931-819-207",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2285804805075121",
+    "date": "2026-12-20",
+    "note": "非官方粉專的顧客打卡影片貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9467016374",
+    "date": "2019-02-17",
+    "note": "舊食記所列時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/2285804805075121",
+    "date": null,
+    "note": "非官方粉專地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9467016374",
+    "date": "2019-02-17",
+    "note": "價目表"
+   },
+   {
+    "field": "price",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9467016374",
+    "date": "2019-02-17",
+    "note": "2019 年價格"
+   }
+  ],
+  "issues": [
+   "舊時間（約 7 年前）：每天 15:30–23:00，公休寫「無」",
+   "搜尋摘要另有 16:00–23:50、週三休 15:00–23:30 等無日期說法，互相衝突",
+   "價位與菜色為 2019 年資料",
+   "電話衝突：非官方粉專 5833667，清單與 2019 食記 0931-819-207",
+   "同門牌另有錢源日式涮涮鍋（清單），本店為目前有活動者"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "15:30-23:00"
+   ]
+  ],
+  "oldHoursNote": "2019-02-17 食記 https://smith1113422.pixnet.net/blog/posts/9467016374"
+ },
+ {
+  "name": "錢源日式涮涮鍋",
+  "address": "台南市善化區民生路359號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-3281",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/496295040839826",
+    "date": "2025-09-10",
+    "note": "非官方粉專可見的最新打卡影片（超過 180 天）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2285804805075121",
+    "date": "2026-12-20",
+    "note": "同門牌現有好口福石頭火鍋活動"
+   },
+   {
+    "field": "status",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9467016374",
+    "date": "2019-02-17",
+    "note": "2019 年起同門牌即為好口福"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/496295040839826",
+    "date": null,
+    "note": "非官方粉專地址與電話"
+   }
+  ],
+  "issues": [
+   "列 C：同門牌自 2019 年起有好口福營業且 2026-12 仍有打卡，推定本店為舊店；未見明確停業公告",
+   "矛盾：非官方粉專有一則 2025-09-10 的打卡影片，請主對話確認"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "鼎中寶家常小館",
+  "address": "台南市善化區民生路366號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "梅干扣肉"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-3768",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/130671047064636",
+    "date": "2020-06-19",
+    "note": "粉專可見的最新貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://ifoodie.tw/blog/617cd250cd99575cfb9eaff2-%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96-%E9%BC%8E%E4%B8%AD%E5%AF%B6-%E5%AE%B6%E5%B8%B8%E5%B0%8F%E9%A4%A8",
+    "date": "2021-10-30",
+    "note": "食記"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://ifoodie.tw/blog/617cd250cd99575cfb9eaff2-%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96-%E9%BC%8E%E4%B8%AD%E5%AF%B6-%E5%AE%B6%E5%B8%B8%E5%B0%8F%E9%A4%A8",
+    "date": "2021-10-30",
+    "note": "民生路366號"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/130671047064636",
+    "date": "2020-06-19",
+    "note": "貼文菜色"
+   }
+  ],
+  "issues": [
+   "地址差異：粉專簡介寫民生路356之2號，清單與食記為366號，沿用清單",
+   "查無 180 天內活動證據",
+   "營業時間只有舊食記的單日時段或搜尋摘要，不足以成完整一週"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "母啊焢肉飯",
+  "address": "台南市善化區民生路396號",
+  "village": "坐駕里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-2683",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://lovekhc.com/info/%E5%96%84%E5%8C%96%E7%82%92%E9%A3%AF.html",
+    "date": null,
+    "note": "彙整型網頁列出地址電話，可信度低"
+   }
+  ],
+  "issues": [
+   "清單所附粉專顯示「目前無法查看此內容」",
+   "查無任何有日期的活動證據；僅稅籍與彙整型網頁，店家是否仍存在請主對話判斷"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "金馥園",
+  "address": "台南市善化區民生路399號",
+  "village": "坐駕里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0927-333-877",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2176989512570815",
+    "date": "2020-12-31",
+    "note": "非官方粉專可見的最新打卡"
+   },
+   {
+    "field": "hours",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "整理文所列時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "整理文地址與電話"
+   }
+  ],
+  "issues": [
+   "舊時間（約 6 年前）：週一至六 08:00–20:00，週日公休",
+   "僅有 2020 年資料，是否仍營業與類型待確認"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六",
+    "08:00-20:00"
+   ]
+  ],
+  "oldHoursNote": "2020-11-21 更新的善化美食整理文 https://hsimufei.pixnet.net/blog/posts/46509768"
+ },
+ {
+  "name": "善化大吉利來客多牛排",
+  "address": "台南市善化區民生路403號",
+  "village": "坐駕里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "排餐 $130–370（2018 年價格）",
+  "priceMin": 130,
+  "priceMax": 370,
+  "dishes": [
+   "厚片豬排"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-3400",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/380671531994833",
+    "date": "2026-09-29",
+    "note": "粉專頁上顯示的貼文「今日開始重新營業」（以善化大吉利牛排名義發到社團）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/380671531994833",
+    "date": "2026-09-29",
+    "note": "貼文寫營業時間下午五點至晚上九點，沒寫星期與公休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/380671531994833",
+    "date": null,
+    "note": "非官方粉專地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46417596",
+    "date": "2018-12-23",
+    "note": "舊食記"
+   },
+   {
+    "field": "price",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46417596",
+    "date": "2018-12-23",
+    "note": "舊食記價格"
+   }
+  ],
+  "issues": [
+   "2026-09-29 公告 17:00–21:00 但沒寫公休日，hours 填 null",
+   "非官方粉專欄位顯示 11:00–14:00（單日、無更新時間），與公告衝突",
+   "2018 食記寫 17:30–21:30、週日公休，僅供參考",
+   "價位與菜色為 2018 年資料"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "17:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日；2026-09-29 重新營業貼文 https://www.facebook.com/380671531994833"
+ }
+]

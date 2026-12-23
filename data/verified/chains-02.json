@@ -1,0 +1,152 @@
+[
+ {
+  "name": "億品鍋 台南善化店",
+  "address": "台南市善化區光明路49號",
+  "village": "坐駕里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$170起",
+  "priceMin": 170,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5838961",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://yeepingo.com.tw/about-2/",
+    "date": "2026-12-24",
+    "note": "品牌官網目前列為營業門市"
+   },
+   {
+    "field": "hours",
+    "url": "https://yeepingo.com.tw/about-2/",
+    "date": "2026-12-24",
+    "note": "官網：營業時間 11:00-22:00"
+   },
+   {
+    "field": "address",
+    "url": "https://yeepingo.com.tw/about-2/",
+    "date": "2026-12-24",
+    "note": "光明路49號、06-5838961"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/food/353631",
+    "date": null,
+    "note": "僅搜尋摘要；全品牌最低 170 元，非本店菜單"
+   }
+  ],
+  "issues": [
+   "第三方舊資料列民權路286號、06-583-1567，應為舊址，請勿另建一筆",
+   "官網未逐日列星期，以每日填寫",
+   "價位為品牌通用起價"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "11:00-22:00"
+   ]
+  ],
+  "oldHoursNote": "品牌官網目前顯示 11:00–22:00，但沒寫哪天公休"
+ },
+ {
+  "name": "洪城牛肉麵 善化店",
+  "address": "台南市善化區大成路358號",
+  "village": "坐駕里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-14:00,17:00-21:00"
+   ]
+  ],
+  "hoursText": "週一至日 11:00–14:00、17:00–21:00",
+  "holidays": [],
+  "price": "$140–170（外送平台價）",
+  "priceMin": 140,
+  "priceMax": 170,
+  "dishes": [
+   "半筋半肉紅燒牛肉麵",
+   "清燉牛肉麵"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0978-706358",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.foodpanda.com.tw/restaurant/wuzk/hong-cheng-niu-rou-mian-tai-nan-shan-hua-dian",
+    "date": "2026-10-01",
+    "note": "僅搜尋摘要；有 2026 年 10 月的顧客評論（只知月份）"
+   },
+   {
+    "field": "hours",
+    "url": "https://ayayanlei.com/hong-cheng/",
+    "date": "2026-04-20",
+    "note": "食記列週一至日時段"
+   },
+   {
+    "field": "address",
+    "url": "https://ayayanlei.com/hong-cheng/",
+    "date": "2026-04-20",
+    "note": "大成路358號、0978706358"
+   }
+  ],
+  "issues": [
+   "沒有品牌官網；A 的 90 天內證據只來自 foodpanda 評論的搜尋摘要（頁面讀取 403），請斟酌；另一證據為 2026-04-20 食記",
+   "同址另有半畝田等舊店家紀錄，清單推測本店為最新",
+   "價位取自外送平台，可能偏高"
+  ]
+ },
+ {
+  "name": "巧沛東方美漢堡",
+  "address": "台南市善化區中山路418號",
+  "village": "東關里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$15–75",
+  "priceMin": 15,
+  "priceMax": 75,
+  "dishes": [
+   "煎蛋漢堡",
+   "卡拉雞腿漢堡"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://shop.ichefpos.com/store/f1CgNOyD/ordering",
+    "date": null,
+    "note": "善化店線上菜單公告 11/4 起因人手問題結束營業、歡迎接手；僅供瀏覽菜單；公告未寫年份"
+   },
+   {
+    "field": "address",
+    "url": "https://www.twincn.com/37723582",
+    "date": null,
+    "note": "僅搜尋摘要；中山路418號"
+   }
+  ],
+  "issues": [
+   "C 的依據是店家自己的結束營業公告，但沒有年份，也無法確認是否已有人接手，請主對話判斷",
+   "公告另寫營業時間改回 06:00–11:00（舊資訊，不填）",
+   "另有資料把善化的東方美早餐列在中山路46號，可能是另一家分店"
+  ]
+ }
+]

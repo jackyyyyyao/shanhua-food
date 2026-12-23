@@ -1,0 +1,917 @@
+[
+ {
+  "name": "三媽臭臭鍋 善化店",
+  "address": "台南市善化區中山路121號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5854120",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/154975131228289",
+    "date": "2026-11-06",
+    "note": "非官方粉絲專頁的顧客打卡"
+   },
+   {
+    "field": "status",
+    "url": "https://www.thirdmother.com/location/6",
+    "date": "2026-12-24",
+    "note": "品牌官網目前列為營業門市（沿用前次查證）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/154975131228289",
+    "date": null,
+    "note": "粉專列中山路121號"
+   },
+   {
+    "field": "address",
+    "url": "https://www.thirdmother.com/location/6",
+    "date": "2026-12-24",
+    "note": "官網：中山路121號、06-5854120（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "門牌衝突：清單寫中山路103之131號，官網與粉專寫中山路121號，採官網",
+   "缺營業時間：官網未列；粉專為非官方頁，沒有時間；搜尋無食記"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "八方雲集鍋貼水餃專賣店",
+  "address": "台南市善化區中山路236號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5853325",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/124717027599270",
+    "date": "2019-09-23",
+    "note": "非官方粉絲專頁，可見貼文停在 2019 年"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/124717027599270",
+    "date": null,
+    "note": "粉專列中山路236號、06-585-3325"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據",
+   "品牌官網回 403，未能比對官方門市清單（不是查無此門市）",
+   "其他目錄與外送頁（僅搜尋摘要、無日期）列善化的八方雲集在中山路351號一帶，236號可能已搬遷，請與清單其他八方雲集比對",
+   "清單註記與道口麵食館同門牌、同電話"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "達美樂披薩 善化南科店",
+  "address": "台南市善化區中山路281之1號",
+  "village": "坐駕里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5851100",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/322292438231992",
+    "date": "2026-10-06",
+    "note": "善化南科店粉專貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/322292438231992",
+    "date": null,
+    "note": "粉專列中山路281-1號、06 585 1100"
+   }
+  ],
+  "issues": [
+   "舊時間（粉專欄位沒顯示更新時間）：週一至四、週日 11:00–21:00，週五六 11:00–22:00；是分店自己的粉專且近期有貼文，請人工判斷可否採用",
+   "品牌官網回 403，未開",
+   "舊資料列大成路140號（2017年），應為舊址"
+  ],
+  "oldHours": [
+   [
+    "一二三四日",
+    "11:00-21:00"
+   ],
+   [
+    "五六",
+    "11:00-22:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/322292438231992"
+ },
+ {
+  "name": "戰鬥雞 油雞/醉雞 台南善化店",
+  "address": "台南市善化區中山路328號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "油雞",
+   "醉雞"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5858200",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://twjdg.com/location_detail.php?id=185",
+    "date": "2026-12-24",
+    "note": "品牌官網目前列為營業門市（善化中山店，沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100912799483117",
+    "date": "2026-06-18",
+    "note": "善化店粉專貼文（事假公告）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/100912799483117",
+    "date": null,
+    "note": "粉專列中山路328號、06 585 8200"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.twjdg.com/menu.php",
+    "date": null,
+    "note": "僅搜尋摘要（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "缺營業時間：官網未列，粉專沒有營業時間欄",
+   "粉專最新貼文距今超過 180 天，A 主要依品牌官網目前列名",
+   "官網店名為「善化中山店 油雞/醉雞 輕食餐盒」"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "悟饕池上飯包",
+  "address": "台南市善化區中山路53號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5833622",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.wu-tau.com/store.php?act=query&city_id=22&dist_id=",
+    "date": "2026-12-24",
+    "note": "品牌官網目前列為營業門市（台南善化店，沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/378259772047402",
+    "date": "2025-11-12",
+    "note": "善化店粉專最新貼文（正常營業公告）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/378259772047402",
+    "date": null,
+    "note": "粉專列中山路53號、06 583 3622"
+   }
+  ],
+  "issues": [
+   "清單門牌為中山路53之1號，官網與粉專為53號，採官網",
+   "舊時間（約 2 年前）：週一至五 10:30–13:45、16:30–19:45，週六 10:30–13:45，週日休"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "10:30-13:45,16:30-19:45"
+   ],
+   [
+    "六",
+    "10:30-13:45"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/378259772047402"
+ },
+ {
+  "name": "Isaac Toast & Coffee",
+  "address": "台南市善化區中山路53號",
+  "village": "光文里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "經典培根三明治"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5833016",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://spot.line.me/detail/542816761267884337",
+    "date": null,
+    "note": "僅搜尋摘要；標示永久歇業，無日期（沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/112550820506937",
+    "date": null,
+    "note": "粉專列善化路中山區53號（原文如此）、06 583 3016"
+   }
+  ],
+  "issues": [
+   "粉專沒有任何貼文，搜尋只見 2021 年報導，沒有近期活動證據",
+   "LINE 熱點標示永久歇業（無日期），與仍存在的外送頁衝突，請判斷是否改 C",
+   "舊時間（僅搜尋摘要、日期不明）：外送頁週二至日 06:15–13:30、週一休；部落格 06:00–14:00 售完為止"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "吉品鐵板燒台南善化",
+  "address": "台南市善化區中山路570之13號",
+  "village": "文正里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-15:30,16:30-21:30"
+   ]
+  ],
+  "hoursText": "每日 11:00–15:30、16:30–21:30",
+  "holidays": [],
+  "price": "$180–270（外送平台價）",
+  "priceMin": 180,
+  "priceMax": 270,
+  "dishes": [
+   "菲力",
+   "梅花豬",
+   "香煎比目魚"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5816515",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/515331211939207",
+    "date": "2026-12-01",
+    "note": "店家貼圖公告 12/14（一）店休一天"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/515331211939207",
+    "date": "2026-03-24",
+    "note": "粉專營業時間，顯示約 9 個月前更新（日期為推算）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/515331211939207",
+    "date": null,
+    "note": "粉專列中山路570–13號、06 581 6515"
+   },
+   {
+    "field": "price",
+    "url": "https://www.ubereats.com/tw/store/%E5%90%89%E5%93%81%E9%90%B5%E6%9D%BF%E7%87%92-%E5%96%84%E5%8C%96%E5%BA%97/-w3gsWJDRPu_wYpgTHPDpg",
+    "date": null,
+    "note": "僅搜尋摘要；價位與菜色沿用前次查證"
+   }
+  ],
+  "issues": [
+   "招募頁並列「吉品鐵板燒／（名稱略）」，稅籍名「（名稱略）」；粉專與 12 月公告圖用「吉品鐵板燒善化店」",
+   "價位與菜色取自外送平台，可能偏高"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "爭鮮PLUS-善化店",
+  "address": "台南市善化區中正路363號",
+  "village": "文昌里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5815239",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.sushiexpress.com.tw/sushiplus/location?brand=5",
+    "date": "2026-12-24",
+    "note": "品牌官網目前列為營業門市；僅搜尋摘要（直接讀取 403，沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.ubereats.com/tw/store/%E7%88%AD%E9%AE%AEplus-%E5%96%84%E5%8C%96%E5%BA%97/mJ1MSxz-U9We73psVVLJ_A",
+    "date": null,
+    "note": "僅搜尋摘要；中正路363號(善化郵局對面)"
+   }
+  ],
+  "issues": [
+   "官網摘要顯示 11:00–21:30（最後點餐 21:00）但未列星期與公休日，依規則放 oldHours；前次 chains-02 填為每日，請判斷",
+   "清單粉專顯示「目前無法查看此內容」，沒有分店貼文可查",
+   "官網頁面回 403，僅看到搜尋摘要，建議人工複核",
+   "清單另有同門牌「善化爭鮮」「爭鮮迴轉壽司」，可能是同一家"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "11:00-21:30"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日（僅搜尋摘要） https://www.sushiexpress.com.tw/sushi-take-out/location"
+ },
+ {
+  "name": "炸雞舍-黃金雞排",
+  "address": "台南市善化區中興路136號",
+  "village": "東關里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "黃金大雞排",
+   "吮指黃金雞翅",
+   "甘梅地瓜薯條"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0934-336558",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1035439092983414",
+    "date": "2026-03-18",
+    "note": "店家粉專更新封面相片（封面寫黃金雞排專賣店）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.ubereats.com/tw/store/%E7%82%B8%E9%9B%9E%E8%88%8D-%E9%BB%83%E9%87%91%E9%9B%9E%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97/1xg5LYCeU1C8oqTOQnAngw",
+    "date": null,
+    "note": "僅搜尋摘要；中興路136號（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "最新可見貼文 2026-03-18，超過 180 天",
+   "粉專沒寫地址，電話 0934 336 558 與清單相符",
+   "清單註記同門牌另有善化素食炸炸與杏鮑菇"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "港口土魠魚羹 善化旗艦店",
+  "address": "台南市善化區光復路368號",
+  "village": "南關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "土魠魚羹"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5812222",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/201163913274396",
+    "date": "2026-12-02",
+    "note": "非官方粉絲專頁的顧客打卡貼文（頁面只標臺南市 741）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://spot.line.me/detail/484201269666272801",
+    "date": null,
+    "note": "僅搜尋摘要；光復路368號、06-581-2222（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "打卡頁沒有門牌，只能由郵遞區號 741 判斷是善化的店；若不接受則應列 B",
+   "缺營業時間",
+   "舊時間（約數年前，僅搜尋摘要）：食記 08:00–20:30；2018 年商家頁平日 08:30–21:00、週末假日 09:00–17:00",
+   "主對話：打卡頁沒有門牌，無法確定是這家分店，改列 B"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "五花馬 善化店",
+  "address": "台南市善化區光復路49號",
+  "village": "文昌里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/681754255557216",
+    "date": "2020-08-31",
+    "note": "分店粉專標示「已結束營業」，貼文公告營業至 8/31 止"
+   },
+   {
+    "field": "status",
+    "url": "https://tw.wuhuama.biz/blank-13",
+    "date": "2026-12-24",
+    "note": "品牌網站台南門市清單沒有善化店（沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/681754255557216",
+    "date": null,
+    "note": "粉專列善化區光復路49號"
+   }
+  ],
+  "issues": [
+   "C：分店粉專標示已結束營業（2020-08-31）"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "梁社漢排骨",
+  "address": "台南市善化區光復路49號",
+  "village": "文昌里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "炸排骨飯",
+   "炸雞腿飯",
+   "滷排骨飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-5815889",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.ubereats.com/tw/store/%E6%A2%81%E7%A4%BE%E6%BC%A2%E6%8E%92%E9%AA%A8-%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96%E5%BA%97/jhOWdLr5WlGzjPp2bwHKgA",
+    "date": null,
+    "note": "僅搜尋摘要；有善化店外送頁，無法確認目前可點餐（沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.foodpanda.com.tw/restaurant/fll6/liang-she-han-pai-gu-tai-nan-shan-hua-dian-fll6",
+    "date": null,
+    "note": "僅搜尋摘要；台南善化店，光復路49號（沿用前次查證）"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.fonfood.com/store/6987190",
+    "date": null,
+    "note": "僅搜尋摘要（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "清單粉專顯示「目前無法查看此內容」，沒有帶日期的近期活動；很可能營業中，建議人工確認後改 A",
+   "同門牌的五花馬善化店粉專已標示結束營業",
+   "時間來源互相矛盾且無日期（僅搜尋摘要）：Uber Eats 每日 10:30–19:30；foodpanda 10:40–13:00、16:30–19:10；其他 10:30–20:30、10:00–20:00"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "小平正宗火雞肉飯 善化店",
+  "address": "台南市善化區大成路352號",
+  "village": "坐駕里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$80–150（外送平台價）",
+  "priceMin": 80,
+  "priceMax": 150,
+  "dishes": [
+   "雞滷飯",
+   "火雞肉切片",
+   "白菜滷"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0918-289333",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/630240143501124",
+    "date": "2026-12-06",
+    "note": "店家粉專影片貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/630240143501124",
+    "date": null,
+    "note": "粉專列大成路352號、0918 289 333"
+   },
+   {
+    "field": "price",
+    "url": "https://www.ubereats.com/tw/store/%E5%B0%8F%E5%B9%B3-%E6%AD%A3%E5%AE%97%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF/PT0a3viCX020eth4fI9_Hg",
+    "date": null,
+    "note": "僅搜尋摘要；價位與菜色沿用前次查證"
+   }
+  ],
+  "issues": [
+   "電話衝突：清單 06-5851333，粉專 0918-289333，採粉專",
+   "舊時間（約 2 年前）：週一至三 10:00–13:30、16:00–22:00；週四至日 10:00–13:30、13:30–22:00（原欄位如此，第二段疑為誤植）",
+   "價位與菜色取自外送平台，可能偏高",
+   "清單註記同門牌另有町仔腳88碳烤"
+  ],
+  "oldHours": [
+   [
+    "一二三",
+    "10:00-13:30,16:00-22:00"
+   ],
+   [
+    "四五六日",
+    "10:00-13:30,13:30-22:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/630240143501124"
+ },
+ {
+  "name": "悟饕池上飯包",
+  "address": "台南市善化區大成路410號",
+  "village": "坐駕里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5852222",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/176213889115077",
+    "date": "2023-05-06",
+    "note": "非官方粉絲專頁的顧客打卡"
+   },
+   {
+    "field": "status",
+    "url": "https://www.wu-tau.com/store.php?act=query&city_id=22&dist_id=",
+    "date": "2026-12-24",
+    "note": "品牌官網台南市門市清單善化區只有中山路53號（沿用前次查證）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "品牌官網查無此門市，很可能是舊店，建議考慮改 C",
+   "地址僅來自清單；打卡頁只標臺南市 741，沒有門牌",
+   "清單註記同門牌現有狀元李虱目魚專門店"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "喬治派克（善化南科店）",
+  "address": "台南市善化區建國路49號",
+  "village": "坐駕里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-5856845",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/286528068440775",
+    "date": "2018-04-06",
+    "note": "善化南科店粉專最新可見貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://www.georgpeck.com/Infos/8.html?l1=1203",
+    "date": "2026-12-24",
+    "note": "品牌官網南區門市只列高雄建興店（沿用前次查證）"
+   },
+   {
+    "field": "address",
+    "url": "https://archive.pixnet.net/blog/posts/9295531190",
+    "date": null,
+    "note": "僅搜尋摘要；舊分店列表列建國路49號（沿用前次查證）"
+   }
+  ],
+  "issues": [
+   "粉專停在 2018 年、品牌官網查無，很可能已停業，建議考慮改 C",
+   "飲料店"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "台灣鯛魚燒 台南善化店",
+  "address": "台南市善化區中山路127號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "杜拜巧克力鯛魚燒"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0981-520146",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/825731793966989",
+    "date": "2026-04-29",
+    "note": "善化店粉專貼文：4/30 推出杜拜巧克力鯛魚燒"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/825731793966989",
+    "date": null,
+    "note": "粉專簡介：中山路127號、0981520146"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/825731793966989",
+    "date": "2026-04-29",
+    "note": "貼文提到杜拜巧克力鯛魚燒"
+   }
+  ],
+  "issues": [
+   "最新可見貼文 2026-04-29（約 8 個月前），未達 180 天門檻，若人工確認仍營業可改 A",
+   "舊時間（約 1 年前）：週一至五 13:00–18:00，週末休",
+   "粉專簡介（無日期）寫週一到週五 13:00 至賣完為止",
+   "清單註記同門牌另有易百分肉蛋吐司早餐店"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "13:00-18:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 1 年前更新 https://www.facebook.com/825731793966989"
+ },
+ {
+  "name": "貝殼小姐雞蛋糕-善化店",
+  "address": "台南市善化區中山路514號",
+  "village": "頂街里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "雞蛋糕"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0910-522620",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/590337777501258",
+    "date": "2026-12-19",
+    "note": "善化店粉專貼文（12/25、12/26 參加市集）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/590337777501258",
+    "date": null,
+    "note": "粉專簡介：中山路514號、0910-522-620"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/590337777501258",
+    "date": "2026-12-05",
+    "note": "貼文：現烤雞蛋糕，foodpanda、Uber Eats 可訂"
+   }
+  ],
+  "issues": [
+   "粉專簡介（無日期）：11:30–20:00 售完為止，固定週一公休；粉專 12 月仍頻繁發文，可能仍有效，請判斷是否採用",
+   "12/25、12/26 參加市集，門市是否照常未說明",
+   "固定攤位依據為粉專門牌與「生日禮及集點卡限門市使用」"
+  ],
+  "oldHours": [
+   [
+    "二三四五六日",
+    "11:30-20:00"
+   ]
+  ],
+  "oldHoursNote": "粉專簡介，沒有日期 https://www.facebook.com/590337777501258"
+ }
+]

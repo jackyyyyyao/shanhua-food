@@ -1,0 +1,706 @@
+[
+ {
+  "name": "港九港式便當",
+  "address": "台南市善化區中山路146號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "叉燒飯",
+   "脆皮燒肉飯",
+   "雙寶飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-3210",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://smith1113422.pixnet.net/blog/post/457994759",
+    "date": null,
+    "note": "食記（僅搜尋摘要，摘要稱 2017 年資料）"
+   },
+   {
+    "field": "hours",
+    "url": "https://smith1113422.pixnet.net/blog/post/457994759",
+    "date": null,
+    "note": "約 2017 年舊時間，僅搜尋摘要，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://smith1113422.pixnet.net/blog/post/457994759",
+    "date": null,
+    "note": "中山路146號、06-585-3210（僅搜尋摘要）"
+   }
+  ],
+  "issues": [
+   "粉專連結顯示「目前無法查看此內容」",
+   "清單標示門牌有稅籍（（名稱略）），未找到 180 天內活動證據",
+   "舊時間（約 2017 年）：11:00–14:00、17:00–18:00，週日公休",
+   "菜色出自約 2017 年食記摘要；當時單價 $60–75，未填入價位"
+  ]
+ },
+ {
+  "name": "港仔厨房",
+  "address": "台南市善化區中山路207號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-2410",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100672516037080",
+    "date": "2026-10-27",
+    "note": "貼文：10/25–11/2 有事店休，11/3 恢復正常營業"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.instagram.com/hong.kong_kitchen/",
+    "date": null,
+    "note": "IG 簡介：11:00～21:00、週一公休（簡介無日期，未採用）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/100672516037080",
+    "date": null,
+    "note": "粉專營業時間，顯示約 4 年前更新，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/100672516037080",
+    "date": "2026-10-27",
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "待判斷：IG 簡介目前寫 11:00～21:00（週一公休），但簡介沒有日期，且與粉專舊欄位（有午休）不同",
+   "舊時間（約 4 年前）：週二至五 11:00–14:00、17:00–20:30；週六日 11:00–14:00；週一公休",
+   "Uber Eats 有「港仔廚房」頁面但回應 403 未能開啟，未確認是否本店，未採用其菜色與價格",
+   "價位與菜色未查到"
+  ]
+ },
+ {
+  "name": "八福田",
+  "address": "台南市善化區中山路209號",
+  "village": "光文里",
+  "type": "素食",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-602-0945",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/640083662530003",
+    "date": "2026-12-23",
+    "note": "貼文：12/24 臨時店休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/640083662530003",
+    "date": "2026-12-23",
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "營業時間、價位、菜色均查不到（粉專無營業時間欄位）",
+   "清單備註地圖信心值低，但粉專地址相符"
+  ]
+ },
+ {
+  "name": "禾廚餐館",
+  "address": "台南市善化區中山路226之2號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-8280",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2212649762185862",
+    "date": "2022-09-30",
+    "note": "粉專可見最新貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://foodintainan.com.tw/tainan-shanhua-dist-food-takeaway-delivery/",
+    "date": null,
+    "note": "約 5 年前名單（僅搜尋摘要），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/2212649762185862",
+    "date": "2022-09-30",
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "舊時間（約 5 年前）：10:30–20:30，週日公休",
+   "待判斷：同址另有「禾記嫩骨飯」（電話不同：06-583-5969），新舊關係無法確認",
+   "最新可見貼文為 2022 年"
+  ]
+ },
+ {
+  "name": "禾記嫩骨飯",
+  "address": "台南市善化區中山路226之2號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-5969",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1374128679392719",
+    "date": null,
+    "note": "非官方粉專「禾記嫩骨飯-善化大南科店」，2019 年建立，無貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1374128679392719",
+    "date": null,
+    "note": "顯示 11:00–14:00，無更新時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1374128679392719",
+    "date": null,
+    "note": "中山路226之2號"
+   }
+  ],
+  "issues": [
+   "舊時間（無日期）：11:00–14:00（非官方粉專，無完整一週）",
+   "品牌粉專 facebook.com/Hoche.TW 最新可見貼文 2023-03-29，非此分店；官網 hoche.com.tw 無法連線",
+   "待判斷：與同址「禾廚餐館」可能為前後店家；無 180 天內活動證據"
+  ]
+ },
+ {
+  "name": "天滿橋洋食-善化店",
+  "address": "台南市善化區中山路229之1號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/112654279322311",
+    "date": "2018-03-27",
+    "note": "粉專可見最新貼文為 2018 年公休公告"
+   },
+   {
+    "field": "status",
+    "url": "https://livi1233.pixnet.net/blog/post/333482320",
+    "date": "2021-09-13",
+    "note": "同門牌已是「一個人的鍋」"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/112654279322311",
+    "date": "2018-03-27",
+    "note": "粉專簡介地址"
+   }
+  ],
+  "issues": [
+   "排除原因：粉專停在 2018 年，同門牌 2021 年起已有「一個人的鍋」食記；未找到本店的歇業公告，請確認是否同意排除"
+  ]
+ },
+ {
+  "name": "一個人的鍋",
+  "address": "台南市善化區中山路229之1號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "原味溫體豬肉鍋",
+   "麻油雞火鍋",
+   "砂鍋台灣鯛魚鍋"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-0137",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://livi1233.pixnet.net/blog/post/333482320",
+    "date": "2021-09-13",
+    "note": "食記"
+   },
+   {
+    "field": "hours",
+    "url": "https://livi1233.pixnet.net/blog/post/333482320",
+    "date": "2021-09-13",
+    "note": "舊時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://livi1233.pixnet.net/blog/post/333482320",
+    "date": "2021-09-13",
+    "note": "中山路229-1號、06-583-0137"
+   }
+  ],
+  "issues": [
+   "粉專連結顯示「目前無法查看此內容」",
+   "舊時間（約 5 年前）：17:00–21:00，週六公休",
+   "舊價位（2021 年食記）：每鍋 180 元以內，未填入",
+   "清單標示稅籍／食登為本店，但未找到 180 天內活動證據"
+  ]
+ },
+ {
+  "name": "興隆肉燥飯",
+  "address": "台南市善化區中山路229之2號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-4478",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/108914158428651",
+    "date": "2025-08-27",
+    "note": "粉專可見最新貼文（無文字內容）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/108914158428651",
+    "date": "2025-08-27",
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "清單標示稅籍營業（（名稱略）），但活動證據超過 180 天",
+   "營業時間、價位、菜色查不到"
+  ]
+ },
+ {
+  "name": "伊達炭火燒肉",
+  "address": "台南市善化區中山路231之6號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-8877",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/190858880951096",
+    "date": "2026-02-08",
+    "note": "春節公休公告，超過 180 天"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/190858880951096",
+    "date": null,
+    "note": "粉專營業時間欄，未顯示更新時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/190858880951096",
+    "date": "2026-02-08",
+    "note": "中山路231-6號2樓"
+   }
+  ],
+  "issues": [
+   "舊時間（粉專未顯示更新時間）：週二至日 18:00–22:00，週一公休",
+   "清單標示稅籍營業，但最新活動為 2026-02-08（約 10 個月前），只差活動證據",
+   "粉專寫地址在 2 樓，採電話訂位",
+   "找到的食記多為多年前舊文，未採用菜色與價位"
+  ]
+ },
+ {
+  "name": "道口麵食館",
+  "address": "台南市善化區中山路236號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "水餃",
+   "炒餅",
+   "蔥油餅"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-3325",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://ifoodie.tw/restaurant/62149867873d794f7ea36ef6-%E9%81%93%E5%8F%A3%E9%BA%B5%E9%A3%9F%E9%A4%A8",
+    "date": "2019-09-07",
+    "note": "唯一有日期的食記；頁面未標歇業"
+   },
+   {
+    "field": "hours",
+    "url": "https://ifoodie.tw/restaurant/62149867873d794f7ea36ef6-%E9%81%93%E5%8F%A3%E9%BA%B5%E9%A3%9F%E9%A4%A8",
+    "date": null,
+    "note": "彙整站當日時段，無更新日期，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1215590068462313",
+    "date": null,
+    "note": "粉專簡介地址與電話，無貼文"
+   }
+  ],
+  "issues": [
+   "舊時間（無更新日期或多年前）：ifoodie 顯示當日 11:00–14:00、16:30–20:10；另有食記寫 10:40–14:00、16:00–20:30（週日休），僅搜尋摘要",
+   "舊價位（ifoodie 均消 $100），未填入",
+   "待判斷：清單顯示與「八方雲集」同門牌同電話，本次未查到兩者先後"
+  ]
+ },
+ {
+  "name": "焗滋香披薩店",
+  "address": "台南市善化區中山路241號",
+  "village": "光文里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$80–190",
+  "priceMin": 80,
+  "priceMax": 190,
+  "dishes": [
+   "豪華總匯披薩",
+   "和風章魚燒披薩",
+   "茄汁肉醬焗烤飯／麵"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-1015",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/116527287721372",
+    "date": "2026-12-04",
+    "note": "公告：12/5（六）臨時公休"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/116527287721372",
+    "date": null,
+    "note": "粉專營業時間，顯示約 1 年前更新，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/116527287721372",
+    "date": "2026-12-04",
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/116527287721372",
+    "date": null,
+    "note": "粉專封面菜單圖，菜單日期不明"
+   }
+  ],
+  "issues": [
+   "舊時間（約 1 年前，位於 12 個月門檻邊緣）：週三至五 10:30–13:00、15:30–20:00；週六 10:00–20:00；週一、二、日公休。請人工確認是否採用",
+   "價位與菜色取自封面菜單圖，日期不明；菜色為菜單品項，非店家標示的招牌"
+  ]
+ },
+ {
+  "name": "麻花重慶火鍋",
+  "address": "台南市善化區中山路242之2號",
+  "village": "光文里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-7900",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://tw.openrice.com/zh-tw/tainan/r-%E9%BA%BB%E8%8A%B1%E9%87%8D%E6%85%B6%E7%81%AB%E9%8D%8B-%E5%96%84%E5%8C%96%E5%BA%97-%E5%96%84%E5%8C%96%E5%8D%80-%E7%94%9C%E9%BB%9E-%E8%9B%8B%E7%B3%95-r721314",
+    "date": null,
+    "note": "標示已結業（無日期）"
+   },
+   {
+    "field": "status",
+    "url": "https://ifoodie.tw/restaurant/58e683b52756dd7a7c2b3e1c-%E9%BA%BB%E8%8A%B1%E9%87%8D%E6%85%B6%E7%81%AB%E9%8D%8B",
+    "date": null,
+    "note": "標示已歇業（無日期）；最新評論 2019-09-24"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1778464322416068",
+    "date": "2023-09-16",
+    "note": "粉專可見最新貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1778464322416068",
+    "date": "2023-09-16",
+    "note": "粉專簡介地址與電話"
+   }
+  ],
+  "issues": [
+   "排除原因：OpenRice 與 ifoodie 皆標示歇業，粉專停在 2023 年，清單亦無稅籍。歇業標示沒有日期、店家未公告，請確認",
+   "舊時間（約 5 年前，未採用）：每日 11:30–14:00、17:30–21:00"
+  ]
+ },
+ {
+  "name": "妙蓮素食",
+  "address": "台南市善化區中山路245號",
+  "village": "光文里",
+  "type": "素食",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "素食炸蚵仔"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0980-553-615",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://mielec.pixnet.net/blog/posts/10356382829",
+    "date": "2023-07-16",
+    "note": "食記，記錄 2022-04-30 外帶"
+   },
+   {
+    "field": "address",
+    "url": "https://footinder.app/places/645962e666b2359ab7961410",
+    "date": null,
+    "note": "中山路245號（中華電信對面）"
+   }
+  ],
+  "issues": [
+   "清單粉專與搜尋到的另一粉專 facebook.com/100093231769911 皆顯示「目前無法查看此內容」",
+   "營業時間、價位查不到（彙整站提到 21:00 結束營業，僅搜尋摘要，不足以填時間）",
+   "電話沿用清單，未另行查證",
+   "清單註記食登地址為245號旁，可能為攤位；清單無稅籍"
+  ]
+ },
+ {
+  "name": "善化嘉義正火雞肉飯",
+  "address": "台南市善化區中山路261號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五六",
+    "10:00-14:00,16:00-20:00"
+   ]
+  ],
+  "hoursText": "週一至六 10:00–14:00、16:00–20:00，週日休",
+  "holidays": [],
+  "price": "$40–75",
+  "priceMin": 40,
+  "priceMax": 75,
+  "dishes": [
+   "火雞肉飯",
+   "豬腦湯",
+   "五香雞捲"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-1827",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1916027708665402",
+    "date": "2026-02-16",
+    "note": "更新菜單貼文，超過 180 天"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1916027708665402",
+    "date": "2026-02-16",
+    "note": "店家貼文寫明營業時間與週日公休"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1916027708665402",
+    "date": "2026-02-16",
+    "note": "貼文寫中山路261-1號（善化區公所對面）"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/photo/?fbid=772305868236563&set=a.477987794335040",
+    "date": "2023-09-11",
+    "note": "粉專菜單圖：飯與便當 $40–75"
+   }
+  ],
+  "issues": [
+   "地址差異：粉專寫261-1號，清單寫261號（清單另有261之1號同名標記、259號疑似同一家），請合併判斷",
+   "價位取自 2023-09 菜單圖；2026-02 貼文稱菜單已更新，現價可能不同",
+   "清單標示稅籍營業，但最新活動約 10 個月前，未達 A",
+   "舊資料衝突：2019 年食記寫隔週休週日"
+  ]
+ },
+ {
+  "name": "一品炊美食專賣店",
+  "address": "台南市善化區中山路412號",
+  "village": "東關里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$85–140",
+  "priceMin": 85,
+  "priceMax": 140,
+  "dishes": [
+   "牛肉飯",
+   "炸雞腿飯",
+   "香煎魚肚飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-6606",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/profile.php?id=61553064002204",
+    "date": "2026-12-16",
+    "note": "店家粉專「一品炊便當」更新封面菜單"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/photo/?fbid=122263521968102133&set=a.122099093024102133",
+    "date": "2026-12-16",
+    "note": "菜單圖寫中山路412號；簡介寫 12/2 搬移至新店面"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/profile.php?id=61553064002204",
+    "date": null,
+    "note": "粉專營業時間，顯示約 3 年前更新，未採用"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/photo/?fbid=122263521968102133&set=a.122099093024102133",
+    "date": "2026-12-16",
+    "note": "菜單圖（標 2027.1）便當價"
+   }
+  ],
+  "issues": [
+   "舊址：中山路268號（部分來源寫268之1號）；粉專簡介寫 12/2 搬到中山路412號（未寫年份）",
+   "清單 fbUrl 顯示「目前無法查看此內容」，改用 id=61553064002204 的粉專",
+   "舊時間（約 3 年前）：週一至六 10:30–13:30，週日公休",
+   "菜單圖右下標 2027.1，可能為 2027 年 1 月起的價格；菜色為菜單前幾項，非店家標示的招牌"
+  ]
+ }
+]

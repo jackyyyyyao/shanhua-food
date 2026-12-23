@@ -44,7 +44,7 @@
    {
     "field": "hours",
     "url": "https://ifoodie.tw/restaurant/5c2cd8cb22613964ba9ea18e-%E5%91%B7%E7%9F%A5%E5%91%B3",
-    "date": "",
+    "date": null,
     "note": "11:00–18:30，頁面未分星期；有日期的食記最新為2023-09-24"
    },
    {
@@ -172,7 +172,7 @@
    {
     "field": "dishes",
     "url": "https://www.iwans.tw/post/20189.html",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要（頁面憑證錯誤打不開）：炒米粉、香菇肉羹"
    }
   ],
@@ -221,13 +221,13 @@
    {
     "field": "status",
     "url": "https://ihungrybear.com/restaurants/pOn3l4D/",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；無日期"
    },
    {
     "field": "address",
     "url": "https://spot.line.me/detail/484201294383306317",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；建國路110號、06-5853875"
    }
   ],
@@ -279,7 +279,7 @@
    {
     "field": "status",
     "url": "https://www.facebook.com/944172595447822",
-    "date": "",
+    "date": null,
     "note": "只讀到頁面標題（店名善化仁愛號、訂購專線），看不到貼文日期"
    },
    {
@@ -369,7 +369,7 @@
    {
     "field": "price",
     "url": "https://www.iwans.tw/post/20292.html",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；約一百元"
    }
   ],
@@ -477,7 +477,7 @@
    {
     "field": "status",
     "url": "https://www.ubereats.com/tw-en/store/%E5%B0%8F%E4%BB%81%E6%B3%89%E8%B1%86%E6%BC%BF%E5%BA%97-%E5%96%84%E5%8C%96%E5%BA%97/j9hd_IUJTMCcrZrFemLlvA",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；外送平台有善化店頁面，未確認可點餐"
    },
    {
@@ -591,7 +591,7 @@
    {
     "field": "dishes",
     "url": "https://supertaste.tvbs.com.tw/food/337040",
-    "date": "",
+    "date": null,
     "note": "黑糖水、粉粿；下雨天休、售完提早收；頁面無發布日期"
    }
   ],
@@ -641,13 +641,13 @@
    {
     "field": "status",
     "url": "https://www.ubereats.com/tw/store/%E9%98%BF%E5%B0%BC%E5%9F%BA%E9%9B%9E%E8%9B%8B%E7%B3%95/pwmtI2XHWF2AydPb62YqjQ",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；顯示目前無法外送，無日期"
    },
    {
     "field": "hours",
     "url": "https://www.facebook.com/p/%E9%98%BF%E5%B0%BC%E5%9F%BA%E9%9B%9E%E8%9B%8B%E7%B3%95-61559089961096/",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；打開頁面讀不到內容"
    }
   ],
@@ -687,7 +687,7 @@
    {
     "field": "status",
     "url": "https://www.chickpt.com.tw/job-QJlmX2dVa5XZ",
-    "date": "",
+    "date": null,
     "note": "善化店徵兼職，頁面未顯示日期"
    },
    {
@@ -699,13 +699,13 @@
    {
     "field": "hours",
     "url": "https://www.gomaji.com/store/18277/pid/371674",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；10:00–22:00，無日期"
    },
    {
     "field": "address",
     "url": "https://www.chickpt.com.tw/job-QJlmX2dVa5XZ",
-    "date": "",
+    "date": null,
     "note": "中正路397號，台鋼漢堡王"
    }
   ],
@@ -825,7 +825,7 @@
    {
     "field": "status",
     "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；線上點餐頁「饗翻天臭臭鍋-善化店」，無日期"
    },
    {
@@ -837,13 +837,13 @@
    {
     "field": "address",
     "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要；文昌路80號"
    },
    {
     "field": "price",
     "url": "https://shop.ichefpos.com/store/4QvmpJhv/ordering",
-    "date": "",
+    "date": null,
     "note": "僅搜尋摘要"
    }
   ],
@@ -914,7 +914,7 @@
    {
     "field": "price",
     "url": "https://ifoodie.tw/restaurant/5e74d17a2756dd355c272547-%E5%A4%A7%E9%9F%93%E5%90%8D%E9%8D%8B%E9%9F%93%E5%BC%8F%E6%96%99%E7%90%86-%E5%96%84%E5%8C%96%E4%BF%A1%E7%BE%A9%E5%BA%97",
-    "date": "",
+    "date": null,
     "note": "均消約$300"
    },
    {

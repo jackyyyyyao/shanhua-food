@@ -1,0 +1,785 @@
+[
+ {
+  "name": "玖煙燻魯味",
+  "address": "台南市善化區仁愛路51之1號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0905-359-935",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/102984611637537",
+    "date": null,
+    "note": "粉專顯示目前無法查看此內容"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "列C原因：找不到可靠證據證明此店在善化有固定攤位；粉專無法查看，搜尋無結果",
+   "地圖類別為 food_truck_stand；同門牌有十多家店，搜尋摘要顯示 51之1號為善化黃昏市場（德記油雞相關報導 https://aliceeat.com/shanhua/ ，僅搜尋摘要），本店是否為市場固定攤位需人工確認",
+   "地址與電話僅來自清單，沒有獨立來源"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "加賀麵食坊",
+  "address": "台南市善化區仁愛路70號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-9782",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1741340852856803",
+    "date": "2018-12-13",
+    "note": "非官方粉絲專頁，顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1741340852856803",
+    "date": null,
+    "note": "非官方粉專寫臺南市仁愛路70號（未寫善化區）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1741340852856803",
+    "date": null,
+    "note": "非官方粉專只顯示單一時段 11:00–14:00，沒寫星期，未採用"
+   }
+  ],
+  "issues": [
+   "只有 2018 年打卡紀錄，無近期活動證據",
+   "非官方粉專顯示 11:00–14:00，沒寫星期與公休日，不可當完整一週",
+   "電話僅來自清單，未找到來源確認",
+   "FooTinder 聚合頁（約 970 天前，僅搜尋摘要）有此店，疑引用地圖資料，未採用"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "鴨饕坊北京烤鴨三吃",
+  "address": "台南市善化區仁愛路98號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "烤鴨三吃",
+   "烤鴨肉飯",
+   "碳烤跑山雞（需預約）"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0903-215-679",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/486840044720125",
+    "date": "2024-10-02",
+    "note": "粉專最新看得到的貼文（颱風日營業公告）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/486840044720125",
+    "date": "2024-12-24",
+    "note": "粉專營業時間，顯示約 2 年前更新（日期為約略值），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/486840044720125",
+    "date": null,
+    "note": "粉專簡介地址：善化區仁愛路98號"
+   }
+  ],
+  "issues": [
+   "舊時間（約 2 年前）：週二至日 11:30–20:00，週一未營業",
+   "電話衝突：清單 0987-961-519，粉專 0903 215 679，採粉專",
+   "清單標記同電話的「扌飠捲餅專賣店＠民權路98號」；本店 2024 貼文也提到捲餅專賣，是否為同一經營需判斷",
+   "粉專名稱為「鴨饕坊北京烤鴨香酥板鴨」，與清單名稱略異"
+  ],
+  "oldHours": [
+   [
+    "二三四五六日",
+    "11:30-20:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/486840044720125"
+ },
+ {
+  "name": "韓國館",
+  "address": "台南市善化區信義路166號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0977-080-018",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://mine1109.pixnet.net/blog/post/118300035",
+    "date": "2018-04-04",
+    "note": "食記標題標註「已停業」（標註時間不明）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/205025419510611",
+    "date": "2019-03-27",
+    "note": "粉專最新貼文 2019-01-15，之後有留言詢問何時開始營業"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/205025419510611",
+    "date": null,
+    "note": "粉專地址：善化區信義路166號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "列C原因：有停業標註的食記，粉專 2019 後無活動",
+   "同門牌現有「大韓名鍋韓式料理 善化信義店」（清單標記），本店應為舊店",
+   "電話衝突：清單 06-5838207，粉專 0977 080 018"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "아줌마阿珠嬤韓式吃到飽餐館 善化南科店",
+  "address": "台南市善化區信義路172號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-9556",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/297591977094336",
+    "date": "2021-06-22",
+    "note": "粉專看得到的最新動態（作者留言）；最新主貼文 2019-05-21"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/297591977094336",
+    "date": null,
+    "note": "粉專營業時間欄沒寫更新時間，且與簡介矛盾，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/297591977094336",
+    "date": null,
+    "note": "粉專地址：善化區信義路172號"
+   }
+  ],
+  "issues": [
+   "舊時間（更新時間不明）：週一至五 11:30–14:00、17:00–21:30，週六日 11:30–21:30",
+   "粉專簡介寫「每週一二公休日、平日中午不營業」，與營業時間欄矛盾",
+   "2021 年後無活動，同門牌另有春芳廚具行牛肉麵（已歇業）、虎樺海產麵粥、川野食堂，是否已歇業需判斷",
+   "搜尋摘要見 OpenRice「阿珠嬤韓式炸雞專賣店」地址民生路397號（更新時間不明，未開啟），是否搬遷或另一店需判斷"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "11:30-14:00,17:00-21:30"
+   ],
+   [
+    "六日",
+    "11:30-21:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間，與簡介公休說明矛盾 https://www.facebook.com/297591977094336"
+ },
+ {
+  "name": "春芳廚具行附設-牛肉麵店",
+  "address": "台南市善化區信義路172號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-1180",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1200575769953637",
+    "date": "2017-04-14",
+    "note": "店家貼文宣布當天為最後營業日"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1200575769953637",
+    "date": null,
+    "note": "粉專地址：善化區信義路172號"
+   }
+  ],
+  "issues": [
+   "列C原因：2017-04-14 粉專公告最後營業日"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "Yo義思（善化店）",
+  "address": "台南市善化區光復三街6號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六日",
+    "11:00-14:30,17:00-21:00"
+   ]
+  ],
+  "hoursText": "週二至日 11:00–14:30、17:00–21:00，週一公休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "招牌起司焗蛋",
+   "青醬義大利麵",
+   "剝皮辣椒雞鍋"
+  ],
+  "order": "來電或私訊粉專訂位",
+  "rating": null,
+  "phone": "06-581-3570",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/581562471702153",
+    "date": "2026-12-22",
+    "note": "店家貼文（聖誕聚餐訂位）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/581562471702153",
+    "date": "2026-12-22",
+    "note": "店家貼文寫 11:00–14:30｜17:00–21:00（週一公休）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/581562471702153",
+    "date": "2026-12-22",
+    "note": "貼文與簡介地址：善化區光復三街6號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "找不到善化店的菜單價位（搜尋到的價格是新市店或北區店），price 填 null",
+   "粉專營業時間欄（約 2 年前更新）同樣是約 11:00–14:30、17:00–21:00，以 2026-12-22 貼文為準"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "夯薯家好厝邊烤地瓜",
+  "address": "台南市善化區光復路140號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "烤地瓜"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0955-125-171",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/102108766194707",
+    "date": "2024-11-15",
+    "note": "店家貼文：今日提早完售、本週末公休"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/102108766194707",
+    "date": "2022-12-24",
+    "note": "粉專營業時間，顯示約 4 年前更新（日期為約略值），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/102108766194707",
+    "date": null,
+    "note": "粉專地址：光復路140號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "舊時間（約 4 年前）：週一至五 07:00–18:00，週六 07:00–13:00，週日未營業",
+   "最新貼文 2024-11，無近期活動",
+   "清單註記稅籍為餐食攤販，是否為固定攤位未確認",
+   "type 暫歸咖啡甜點冰品（點心小吃），是否改歸其他類請判斷；菜色依店名（烤地瓜）"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "07:00-18:00"
+   ],
+   [
+    "六",
+    "07:00-13:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 4 年前更新 https://www.facebook.com/102108766194707"
+ },
+ {
+  "name": "鼎廚熱炒便當",
+  "address": "台南市善化區光復路19號",
+  "village": "文昌里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0960-589-919",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/110206435369744",
+    "date": "2026-02-28",
+    "note": "粉專更新封面相片（已超過 180 天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/110206435369744",
+    "date": "2022-12-24",
+    "note": "粉專營業時間，顯示約 4 年前更新（日期為約略值），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/110206435369744",
+    "date": null,
+    "note": "粉專寫進學路105巷17號，與清單光復路19號不同"
+   }
+  ],
+  "issues": [
+   "地址衝突：清單光復路19號，粉專寫台南市善化區進學路105巷17號；沒有搬遷時間的證據，暫沿用清單，需判斷",
+   "舊時間（約 4 年前）：每天 10:30–19:00",
+   "電話僅來自清單，粉專未列"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "10:30-19:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 4 年前更新 https://www.facebook.com/110206435369744"
+ },
+ {
+  "name": "湯師父美味鍋",
+  "address": "台南市善化區光復路202號",
+  "village": "文昌里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0905-179-022",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/668228796559162",
+    "date": "2024-07-04",
+    "note": "店家貼文（咖哩產品安全聲明）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/668228796559162",
+    "date": "2020-12-24",
+    "note": "粉專顯示 24 小時營業，約 6 年前更新（日期為約略值），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/668228796559162",
+    "date": null,
+    "note": "粉專地址：善化區光復路202號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "舊時間（約 6 年前）：24 小時營業（簡介與粉專名稱也寫 24h）",
+   "最新貼文 2024-07，無近期活動",
+   "電話衝突：清單 06-5811052，粉專 0905 179 022",
+   "清單註記稅籍名稱為（名稱略），招牌哪個較新需判斷；粉專仍用湯師父名稱"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "00:00-24:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄「24 小時營業」，約 6 年前更新，沒逐日列出與公休日 https://www.facebook.com/668228796559162"
+ },
+ {
+  "name": "韓成火鍋",
+  "address": "台南市善化區光復路218號",
+  "village": "文昌里",
+  "type": "火鍋",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-0939",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1594803647464417",
+    "date": null,
+    "note": "粉專存在但沒有可顯示的貼文，無日期活動證據"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1594803647464417",
+    "date": null,
+    "note": "粉專營業時間沒寫更新時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1594803647464417",
+    "date": null,
+    "note": "粉專地址：善化區光復路218號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "舊時間（更新時間不明）：每天 16:00–23:00",
+   "無任何有日期的活動證據"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "16:00-23:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/1594803647464417"
+ },
+ {
+  "name": "首烏小館",
+  "address": "台南市善化區光復路220號",
+  "village": "文昌里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-4553",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/319275205110642",
+    "date": "2025-11-06",
+    "note": "粉專貼文（立冬補冬），超過 180 天"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/319275205110642",
+    "date": null,
+    "note": "粉專地址：善化區光復路220號"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "粉專沒有營業時間欄，查不到時間",
+   "最新貼文 2025-11-06（約 13 個月前），有稅籍但超過 180 天，列 B",
+   "清單註記稅籍名稱與店名不同；粉專名稱為「首烏小館-善化客家菜」"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "京茶軒",
+  "address": "台南市善化區光復路2號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-3592",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1377502979159524",
+    "date": "2021-11-04",
+    "note": "粉專看得到的最新貼文"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/1377502979159524",
+    "date": null,
+    "note": "粉專營業時間沒寫更新時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1377502979159524",
+    "date": null,
+    "note": "粉專地址：善化區光復路2號"
+   }
+  ],
+  "issues": [
+   "舊時間（更新時間不明）：週一至六 07:00–21:30，週日 09:00–21:30",
+   "2021 年後無活動，是否仍營業未確認",
+   "粉專分類為茶店（簡介：日式風味特調），非咖啡館"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六",
+    "07:00-21:30"
+   ],
+   [
+    "日",
+    "09:00-21:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/1377502979159524"
+ },
+ {
+  "name": "川味源漢方牛肉麵館",
+  "address": "台南市善化區光復路336號",
+  "village": "南關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0908-118-099",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/723182414201583",
+    "date": null,
+    "note": "粉專顯示「已結束營業」"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "列C原因：粉專標示已結束營業",
+   "粉專名稱為「川味源雞公煲 漢方牛肉麺館」，只寫 Tainan 沒寫門牌，地址僅來自清單",
+   "同門牌有嘛哩哆萊早午餐、合化牛肉湯（清單標記）",
+   "電話僅來自清單"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "小七肉燥飯",
+  "address": "台南市善化區光復路338號",
+  "village": "南關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "肉燥飯",
+   "滷蛋油豆腐",
+   "剝皮辣椒雞湯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/105024817612939",
+    "date": null,
+    "note": "粉專存在但沒有可顯示的貼文，無日期活動證據"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/105024817612939",
+    "date": "2021-12-24",
+    "note": "粉專營業時間，顯示約 5 年前更新（日期為約略值），未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/105024817612939",
+    "date": null,
+    "note": "粉專地址：光復路338號"
+   }
+  ],
+  "issues": [
+   "舊時間（約 5 年前）：週一至六 11:00–14:00，週日 11:00–21:00",
+   "簡介寫「善化宵夜美食」，與營業時間欄矛盾",
+   "地圖分類為餐車；粉專有固定門牌，但是否為固定攤位、是否仍營業未確認，若認定證據不足可改 C"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六",
+    "11:00-14:00"
+   ],
+   [
+    "日",
+    "11:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/105024817612939"
+ }
+]

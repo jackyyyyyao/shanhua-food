@@ -1,0 +1,740 @@
+[
+ {
+  "name": "小杏福古早味杏仁茶",
+  "address": "台南市善化區中山路474號",
+  "village": "頂街里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "杏仁茶"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/330992847573006",
+    "date": "2024-05-07",
+    "note": "粉專最新可見貼文（杏仁豆缺貨、歡迎訂購）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/330992847573006",
+    "date": null,
+    "note": "粉專簡介地址"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/330992847573006",
+    "date": null,
+    "note": "粉專營業時間，未顯示更新時間，未採用"
+   }
+  ],
+  "issues": [
+   "舊時間（未顯示更新時間）：週一至五 11:00–19:00、週日 11:00–18:00、週六休，未填入 hours",
+   "另一個粉專網址（100063924195080）目前無法查看；其搜尋摘要寫 11:00–18:00 售完為止、位於慶安宮廟埕左方、預訂制（僅搜尋摘要、無日期），與上述時間不同",
+   "90／180 天內沒有找到活動證據",
+   "清單電話 0966-125297 在查到的頁面沒有看到，未填"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "11:00-19:00"
+   ],
+   [
+    "日",
+    "11:00-18:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/330992847573006"
+ },
+ {
+  "name": "饅好-脆皮烤饅頭",
+  "address": "台南市善化區中山路583號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一",
+    "12:00-18:00"
+   ],
+   [
+    "二三四五六",
+    "10:30-18:00"
+   ]
+  ],
+  "hoursText": "週一 12:00–18:00，週二至六 10:30–18:00，週日休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "脆皮烤饅頭"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0921-274795",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/891700414030591",
+    "date": "2026-08-10",
+    "note": "店家店休公告：8/11–8/15 店休、8/17 恢復營業"
+   },
+   {
+    "field": "status",
+    "url": "https://www.instagram.com/manhao_1224/",
+    "date": null,
+    "note": "IG 可見 2026 年 8 月營業月曆圖，貼文日期未顯示"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/891700414030591",
+    "date": "2026-05-24",
+    "note": "粉專營業時間，顯示約 7 個月前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/891700414030591",
+    "date": "2026-08-10",
+    "note": "簡介與公告貼文地址、電話"
+   }
+  ],
+  "issues": [
+   "最新活動證據為 2026-08-10（約 136 天前），超過 90 天且沒有稅籍登記，列 B；可請使用者確認後升 A",
+   "清單註記可能是攤位：粉專分類為小吃攤，但有固定門牌",
+   "type 暫用麵食小吃，也可歸點心類，請主對話判斷"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "知慶飯糰（善化店）",
+  "address": "台南市善化區中正路348號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "飯糰"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/319453597928974",
+    "date": "2024-12-03",
+    "note": "店家公告中正路348號騎樓攤位要搬家，新址之後公布"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/319453597928974",
+    "date": "2024-12-03",
+    "note": "簡介：中正路348號（未盒騎樓前）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "列 C：2024-12-03 公告攤位搬遷，之後沒有看到新址公告，兩次搜尋也沒有找到",
+   "原為試賣期的騎樓攤位，同門牌為未盒（不同店）"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "More Bagel",
+  "address": "台南市善化區中正路485號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "貝果"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1606631056313646",
+    "date": null,
+    "note": "粉專簡介寫「停止販售，走入歷史。」；最新可見貼文 2023-08-17"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）；粉專未列門牌，地址沿用清單"
+   }
+  ],
+  "issues": [
+   "列 C：粉專簡介已寫停止販售",
+   "與（名稱略）同門牌，稅籍可能屬另一家"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "真饌軒綠豆湯-善化店",
+  "address": "台南市善化區中正路511號",
+  "village": "東關里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": [
+   [
+    "一二三四五",
+    "09:40-21:00"
+   ],
+   [
+    "六日",
+    "10:00-21:00"
+   ]
+  ],
+  "hoursText": "週一至五 09:40–21:00，週六、日 10:00–21:00",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "紫米紅豆粥",
+   "紅豆湯圓",
+   "客家麻糬"
+  ],
+  "order": "https://lin.ee/sFnZh2G",
+  "rating": null,
+  "phone": "06-581-8558",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/669842046205483",
+    "date": "2026-11-02",
+    "note": "店家貼文：熱品開賣、線上點餐連結"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/669842046205483",
+    "date": "2026-02-24",
+    "note": "粉專營業時間，顯示約 10 個月前更新"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/669842046205483",
+    "date": "2026-11-02",
+    "note": "貼文與簡介地址、電話"
+   }
+  ],
+  "issues": [
+   "本店價位查無來源：搜尋到的是其他分店或 2017 年舊食記，未採用",
+   "清單註記是否屬純飲料：貼文有紫米紅豆粥、紅豆湯圓、麻糬，屬甜品",
+   "清單註記地圖信心值低／可能歇業：2026-11-02 仍有貼文",
+   "同門牌另有莊董粉行 善化店"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "菜市場水煎包",
+  "address": "台南市善化區中興路110號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "只能佐證該門牌有餐飲稅籍，店名與門牌的對應沒有其他來源"
+   }
+  ],
+  "issues": [
+   "需主對話判斷 B 或 C：除門牌稅籍外，沒有找到能確認本店的來源",
+   "清單 fbUrl 實際是「像水一樣 手作早餐善化店」（中興路122號之1，非官方粉專，2017 年打卡），不是本店，未使用",
+   "疑與中興路112號「水煎包」為同一攤；另有搜尋摘要提到中興路122號的水煎包（僅搜尋摘要、未確認）",
+   "清單電話 0911-151414 查無來源，未填",
+   "meals 依點心小吃規則暫填 tea，實際時段不明"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "Q大叔粉漿蛋餅",
+  "address": "台南市善化區中興路128號",
+  "village": "東關里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$30–75",
+  "priceMin": 30,
+  "priceMax": 75,
+  "dishes": [
+   "原味蛋餅",
+   "豬排蛋餅",
+   "打拋豬飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0956-276428",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/514160031780645",
+    "date": "2026-08-20",
+    "note": "店家貼文：8/1 起新增菜單，附菜單圖"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/514160031780645",
+    "date": "2026-07-26",
+    "note": "搬遷公告：7/30 起遷至中興路128號（原大灣肉粿）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/514160031780645",
+    "date": "2026-08-20",
+    "note": "貼文寫供應時間 5:30–13:30，未寫星期或公休日，未填入 hours"
+   }
+  ],
+  "issues": [
+   "2026-08-20 貼文寫供應時間早上 5:30–13:30，沒寫公休日，hours 填 null",
+   "最新活動證據約 126 天前，超過 90 天且沒有稅籍登記，列 B；可請使用者確認後升 A",
+   "Uber Eats 搜尋摘要仍列中正路503號且目前無法外送（僅搜尋摘要，應為舊址）",
+   "價位取自 8/20 貼文菜單圖（蛋餅 30–50 元、飯類 75 元）"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "05:30-13:30"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日；2026-08-20 貼文 https://www.facebook.com/514160031780645"
+ },
+ {
+  "name": "美而美漢堡",
+  "address": "台南市善化區中興路153號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://ihungrybear.com/restaurants/7R4KdZD/",
+    "date": null,
+    "note": "僅搜尋摘要：列有「美而美早餐 善化中興店（菜市場旁）」，沒有門牌與日期；實際開啟內容為空"
+   }
+  ],
+  "issues": [
+   "列 C：找不到可靠且有日期的證據，門牌 153 號也無法確認；若要保留請主對話改列 B",
+   "清單粉專顯示「目前無法查看此內容」",
+   "彙整頁搜尋摘要寫平日 05:00–11:00、假日到 11:30，無日期，未採用",
+   "清單電話 06-581-5867 查無來源，未填；地址沿用清單"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "慢慢來 吐司專賣",
+  "address": "台南市善化區中華路178號",
+  "village": "頂街里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/107585901428046",
+    "date": null,
+    "note": "粉專顯示「目前無法查看此內容」"
+   }
+  ],
+  "issues": [
+   "列 C：粉專無法查看，兩次搜尋都沒有找到本店",
+   "同門牌為梟種籽文創學堂／食堂",
+   "地址沿用清單，沒有來源佐證"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "茹奶奶私房手工水餃",
+  "address": "台南市善化區仁愛路36號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "手工水餃"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/110961640681696",
+    "date": "2021-04-18",
+    "note": "非官方粉專「茹媽媽手工水餃」的打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/110961640681696",
+    "date": null,
+    "note": "非官方粉專列仁愛路36號"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/110961640681696",
+    "date": null,
+    "note": "非官方粉專列上午11:00–下午2:00，無星期與日期，未採用"
+   }
+  ],
+  "issues": [
+   "名稱不符：粉專為「茹媽媽手工水餃」，清單為「茹奶奶私房手工水餃」，請判斷是否同一家",
+   "只有舊資料（2021），沒有近期活動證據",
+   "清單註明可能專賣冷凍水餃、非即食餐飲，是否收錄請判斷",
+   "粉專電話格式異常；清單電話 06-585-2476 查無來源，未填"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "11:00-14:00"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日；非官方粉專，無更新日期 https://www.facebook.com/110961640681696"
+ },
+ {
+  "name": "善化菜市仔 脆皮紅豆餅",
+  "address": "台南市善化區大信路17號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "脆皮紅豆餅"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/664212836961174",
+    "date": null,
+    "note": "店名粉專存在，但沒有任何貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/664212836961174",
+    "date": null,
+    "note": "粉專列大信路9號（與清單17號不同）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/664212836961174",
+    "date": null,
+    "note": "粉專營業時間，未顯示更新時間，未採用"
+   }
+  ],
+  "issues": [
+   "地址衝突：粉專為大信路9號，清單為大信路17號，沿用清單",
+   "舊時間（未顯示更新時間）：每天 06:00–13:00",
+   "沒有任何有日期的活動證據",
+   "清單註記可能是攤位／餐車：粉專分類為小吃攤，固定位置沒有其他佐證，請判斷是否收錄"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "06:00-13:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/664212836961174"
+ },
+ {
+  "name": "自產自銷手工烙餅（早餐）",
+  "address": "台南市善化區大信路29號",
+  "village": "文昌里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "手工烙餅"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0978-159083",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/307715056317910",
+    "date": null,
+    "note": "粉專「阿蘭手工烙餅」存在，沒有任何貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/307715056317910",
+    "date": null,
+    "note": "粉專列大信路29-1號與電話"
+   }
+  ],
+  "issues": [
+   "名稱不同：粉專為「阿蘭手工烙餅」，電話與清單相符",
+   "地址差異：粉專為29-1號，清單為29號，沿用清單",
+   "沒有任何有日期的活動證據，也沒有營業時間"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "傳香飯糰 善化大同店",
+  "address": "台南市善化區大同路389號",
+  "village": "東關里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "飯糰"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0909-124120",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/570774712781930",
+    "date": "2026-12-02",
+    "note": "店家貼文：12 月公休日 1、7、8、14、21、23、28"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/570774712781930",
+    "date": "2026-12-02",
+    "note": "粉專簡介地址、電話"
+   }
+  ],
+  "issues": [
+   "缺營業時間：粉專沒有營業時間欄，12 月公告只寫公休日（1、7、8、14、21、23、28）",
+   "外送平台僅搜尋摘要（頁面回 403）：06:00 起，週二至五到 12:00、週日與週一到 12:30，週六兩平台不一致（12:00／12:30）；且摘要顯示週一營業，與粉專月曆多個週一公休矛盾，未採用。網址 https://www.foodpanda.com.tw/restaurant/kz2o/chuan-xiang-fan-tuan-shan-hua-da-tong-dian 、https://www.ubereats.com/tw/store/%E5%82%B3%E9%A6%99%E9%A3%AF%E7%B3%B0-%E5%96%84%E5%8C%96%E5%A4%A7%E5%90%8C%E5%BA%97/KqNEdymVXWqozUDPj4lsaA",
+   "查無價位",
+   "同門牌另有天璽淨心園健康蔬食自助餐；清單另記有水果零售稅籍與夾娃娃機店登記，但粉專 12 月仍公告營業"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "古早味早餐",
+  "address": "台南市善化區大同路390號",
+  "village": "東關里",
+  "type": "早餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-8195",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/562882800427198",
+    "date": "2014-01-16",
+    "note": "非官方粉專「古早味豆漿店」的打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/562882800427198",
+    "date": null,
+    "note": "非官方粉專列大同路390號與電話"
+   }
+  ],
+  "issues": [
+   "只有很舊的資料（2014），沒有近期活動證據",
+   "名稱差異：粉專為「古早味豆漿店」，電話與清單相符",
+   "沒有可讀的營業時間"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "郝小妹格子Q",
+  "address": "台南市善化區大成路200號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "格子Q"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0988-585603",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/566553753368502",
+    "date": "2013-12-09",
+    "note": "粉專最新可見貼文：善化店搬新家活動"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/566553753368502",
+    "date": null,
+    "note": "粉專列大成路206號與電話"
+   }
+  ],
+  "issues": [
+   "最新可見貼文是 2013 年，沒有近期活動證據；是否仍存在請主對話判斷（可考慮改列 C）",
+   "地址差異：粉專為206號，清單為200號，沿用清單",
+   "清單註記可能為流動攤位：粉專分類為本地商家，未能確認是否有固定攤位",
+   "35 元系列價格出自 2013 年貼文，太舊未填"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ }
+]

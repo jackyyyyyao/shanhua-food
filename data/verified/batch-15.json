@@ -1,0 +1,675 @@
+[
+ {
+  "name": "尋羹 soon again",
+  "address": "台南市善化區中山路381號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$40–85（外送平台價）",
+  "priceMin": 40,
+  "priceMax": 85,
+  "dishes": [
+   "香菇肉羹",
+   "瓜仔肉飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0912-110-424",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/112308348487431",
+    "date": "2026-12-13",
+    "note": "粉專店家貼文（找用餐客人的公告）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/112308348487431",
+    "date": null,
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "price",
+    "url": "https://www.ubereats.com/tw/store/%E5%B0%8B%E7%BE%B9/DBXAWalbV-KrpAHOPpSqRA",
+    "date": null,
+    "note": "僅搜尋摘要；直接開啟回 403"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/112308348487431",
+    "date": null,
+    "note": "粉專簡介寫香菇肉羹、瓜仔肉飯"
+   }
+  ],
+  "issues": [
+   "舊時間（約 4 年前）：週一至六 06:00–13:30，週日休；沒有 12 個月內佐證，hours 填 null",
+   "搜尋摘要中 2023 年食記寫營業到下午一點半左右、位於善化市場一帶，僅搜尋摘要，不足以當現行時間",
+   "價位取自外送平台（僅搜尋摘要），可能高於現場",
+   "清單註記地圖分類為餐車；粉專分類為小吃攤，地址中山路381號。同門牌另有「三朵花肉燥飯米糕」，搜尋摘要另提到 381 號有其他米糕店，請確認是否共用或先後承租"
+  ],
+  "oldHours": [
+   [
+    "一二三四五六",
+    "06:00-13:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 4 年前更新 https://www.facebook.com/112308348487431"
+ },
+ {
+  "name": "銘記筒仔米糕",
+  "address": "台南市善化區中山路385號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/637631816250063",
+    "date": "2026-02-20",
+    "note": "非官方粉專上的顧客打卡貼文，已超過 180 天"
+   },
+   {
+    "field": "address",
+    "url": "http://datagovtw.com/faden.php?id=D-200019463-00001-6",
+    "date": null,
+    "note": "僅搜尋摘要；食品業者登錄資料，只佐證地址，不當營業證據"
+   }
+  ],
+  "issues": [
+   "只有稅籍登記與超過 180 天的打卡，列 B",
+   "非官方粉專顯示的地址與清單不同（非中山路），是否同一家請確認",
+   "清單電話 06-581-9849 未在本次來源看到，phone 填 null",
+   "稅籍另有名稱不同的米糕店登記，清單視為同一家，請確認"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "善化虱目魚粥專賣店",
+  "address": "台南市善化區中山路387號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0921-215-978",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://spot.line.me/detail/484201244093601246",
+    "date": null,
+    "note": "僅搜尋摘要；無日期的店家條目，只佐證店家存在"
+   },
+   {
+    "field": "address",
+    "url": "https://spot.line.me/detail/484201244093601246",
+    "date": null,
+    "note": "僅搜尋摘要；地址與電話"
+   }
+  ],
+  "issues": [
+   "只有稅籍登記與無日期條目，列 B",
+   "清單 fbUrl 實為非官方粉專「無招牌虱目魚肚」，沒有街道門牌，無法確認是同一家，其 2026-03-10 打卡未列為本店證據",
+   "中山路382號另有「嚐鮮虱目魚粥-善化店」，為不同門牌，其營業時間未採用"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "蔬食小棧",
+  "address": "台南市善化區中山路405號",
+  "village": "東關里",
+  "type": "素食",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/179435405551280",
+    "date": "2024-08-19",
+    "note": "非官方粉專上的顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://en.footinder.app/places/645962e866b2359ab7961422",
+    "date": null,
+    "note": "彙整站頁面，無日期"
+   }
+  ],
+  "issues": [
+   "最新可見活動為 2024-08 打卡，無稅籍登記佐證，列 B，是否營業請確認",
+   "彙整站只寫 11:00 開始營業，無打烊時間與星期，未採用；評論提到炒飯、蔬菜便當（無日期）",
+   "清單電話 06-581-8009 未在本次來源看到，phone 填 null"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "炒飯專家",
+  "address": "台南市善化區中山路415號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0919-623-738",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/312113462308406",
+    "date": "2026-07-21",
+    "note": "非官方粉專上的打卡影片貼文；另有 2026-07-29 留言。在 180 天內但超過 90 天，且清單無稅籍登記"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/312113462308406",
+    "date": null,
+    "note": "非官方粉專地址與電話"
+   }
+  ],
+  "issues": [
+   "有 180 天內打卡但清單稅籍不在此門牌，依規則列 B；若另確認稅籍可改 A",
+   "搜尋摘要另有「皇聖食堂」（進學路17號）也被稱為炒飯專家，是不同地址，未採用"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "台北組羊肉羹",
+  "address": "台南市善化區中山路428號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-1523",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100840177342320",
+    "date": null,
+    "note": "非官方粉專，無任何貼文，只佐證店家存在"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/100840177342320",
+    "date": null,
+    "note": "非官方粉專地址與電話"
+   }
+  ],
+  "issues": [
+   "查無近期活動，只有稅籍登記，列 B",
+   "稅籍登記名稱與店名不完全相同，清單推定同一家，請確認"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "台灣珍豬麵線攤-善化店",
+  "address": "台南市善化區中山路429號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1672137269519551",
+    "date": null,
+    "note": "非官方粉專，無貼文，只佐證曾存在"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/1672137269519551",
+    "date": null,
+    "note": "非官方粉專地址"
+   }
+  ],
+  "issues": [
+   "查無任何有日期的活動；同門牌另有「呷知味」（愛食記中山路清單列出中山路429號為呷知味），本店可能是舊店或流動攤，建議主對話考慮排除",
+   "主對話：同門牌現為其他店家，且查無有日期的活動，列為不收"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "南台灣魠魚",
+  "address": "台南市善化區中山路432號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "清單 fbUrl（https://www.facebook.com/121225357949459）顯示目前無法查看此內容",
+   "兩次搜尋都找不到本店的任何頁面；地址僅來自清單，無可引用網址，故 evidence 為空",
+   "僅依清單的稅籍登記列 B（稅籍登記名稱與店名不同）；若要求必須有網址證據，應改列 C，請主對話判斷",
+   "清單電話未能查證，phone 填 null"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "阿亮現炒",
+  "address": "台南市善化區中山路446號",
+  "village": "東關里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-2784",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/2349659131732469",
+    "date": "2022-03-13",
+    "note": "粉專最新可見貼文，內容無法查看"
+   }
+  ],
+  "issues": [
+   "最新活動為 2022-03，無稅籍登記佐證，列 B，是否營業請確認",
+   "粉專只寫 Tainan 與電話，沒有門牌；中山路446號只有清單來源，無可引用網址；同門牌另有「藍田家」",
+   "搜尋到的斗六「阿亮現炒」為不同店家，未採用"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "50年傳統古早味",
+  "address": "台南市善化區中山路449號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$45（鴨肉麵、冬菜鴨冬粉）",
+  "priceMin": 45,
+  "priceMax": 45,
+  "dishes": [
+   "鴨肉麵",
+   "冬菜鴨冬粉",
+   "當歸鴨麵線"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/383669828380044",
+    "date": "2026-10-22",
+    "note": "非官方粉專上的顧客打卡貼文（90 天內）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/383669828380044",
+    "date": null,
+    "note": "非官方粉專地址"
+   },
+   {
+    "field": "price",
+    "url": "https://ketty731.com/shanhua-food",
+    "date": "2025-12-13",
+    "note": "部落格標示最後更新日，實際用餐日期可能更早"
+   },
+   {
+    "field": "dishes",
+    "url": "https://ketty731.com/shanhua-food",
+    "date": "2025-12-13",
+    "note": "鴨肉麵、冬菜鴨冬粉；當歸鴨見頁面標題與搜尋摘要"
+   }
+  ],
+  "issues": [
+   "查無任何來源寫出營業時間",
+   "A 級依據是單一則顧客打卡（非店家貼文），請主對話判斷是否足夠",
+   "價位來自可能為數年前的食記（頁面更新日 2025-12-13），可能已調漲",
+   "清單電話 06-581-5497 未在本次來源看到，phone 填 null",
+   "清單註記販售品項不明；食記指為鴨肉料理小吃"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "三兆客日式料理",
+  "address": "台南市善化區中山路453號",
+  "village": "東關里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-9749",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/1620788911572370",
+    "date": "2025-03-11",
+    "note": "非官方粉專上的顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://dingdongyourlife.com/%E5%96%84%E5%8C%96%E6%97%A5%E6%96%99%EF%BD%9C%E4%B8%89%E5%85%86%E5%AE%A2%E5%A3%BD%E5%8F%B8%E6%B7%A1%E7%89%A9%E6%96%99%E7%90%86-%E5%96%84%E5%8C%96%E5%A3%BD%E5%8F%B8%EF%BD%9C%E6%97%A5%E6%9C%AC/",
+    "date": "2020-11-15",
+    "note": "食記，店名為三兆客壽司淡物料理，中山路453號"
+   }
+  ],
+  "issues": [
+   "最新活動為 2025-03 打卡，列 B",
+   "455號另有稅籍登記的同名日式料理店，清單推定同一家，現行門牌（453 或 455）請確認",
+   "電話僅搜尋摘要",
+   "2020 年食記價位：炒烏龍麵 75、烤秋刀魚 80、綜合壽司（小）50、味噌湯 15，資料過舊未填入 price"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "五十年自製意麵",
+  "address": "台南市善化區中山路458號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$45–80",
+  "priceMin": 45,
+  "priceMax": 80,
+  "dishes": [
+   "麻醬乾意麵",
+   "鴨蛋意麵",
+   "滷味"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-5031",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/111981045626394",
+    "date": "2026-12-23",
+    "note": "店家貼文：12/23（三）休息"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/111981045626394",
+    "date": null,
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "price",
+    "url": "https://www.walkerland.com.tw/article/view/125601",
+    "date": "2016-08-28",
+    "note": "舊食記價位"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.walkerland.com.tw/article/view/125601",
+    "date": "2016-08-28",
+    "note": "食記招牌"
+   }
+  ],
+  "issues": [
+   "舊時間（約 3 年前）：週一、三、四、五、六 17:30–23:30，週二、週日休；沒有 12 個月內佐證，hours 填 null",
+   "2026-12-23（週三）店家公告休息，依舊時間週三原為營業日，應為臨時公休",
+   "2016 年食記寫 11:30–14:00、17:00–11:00（疑誤植）、週日休、地址中山路444號；與粉專 458號不同，採粉專",
+   "價位來自 2016 年食記，很可能已調整"
+  ],
+  "oldHours": [
+   [
+    "一三四五六",
+    "17:30-23:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/111981045626394"
+ },
+ {
+  "name": "玉禾田越南美食",
+  "address": "台南市善化區中山路46號",
+  "village": "光文里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$60–100",
+  "priceMin": 60,
+  "priceMax": 100,
+  "dishes": [
+   "牛肉河粉",
+   "炸春捲",
+   "涼拌木瓜絲"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-8851",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/886161848084796",
+    "date": "2026-09-22",
+    "note": "店家貼文：中秋節 9/24、9/25 店休 2 天（93 天前，加稅籍登記列 A）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/886161848084796",
+    "date": null,
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "price",
+    "url": "https://www.walkerland.com.tw/article/view/169638",
+    "date": "2017-09-26",
+    "note": "舊食記：河粉小碗 70、米條小碗 60、春捲 60；上限 100 見搜尋摘要"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.walkerland.com.tw/article/view/169638",
+    "date": "2017-09-26",
+    "note": "食記品項"
+   }
+  ],
+  "issues": [
+   "舊時間（約 5 年前）：週一至五 10:00–14:00，週六日 10:00–20:00；沒有 12 個月內佐證，hours 填 null",
+   "愛食記清單頁列 08:15-20:15，無星期、無日期，未採用",
+   "價位來自 2017 年食記，可能已調整",
+   "同門牌另有早餐店（清單註記），是否共用或先後承租請確認"
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "10:00-14:00"
+   ],
+   [
+    "六日",
+    "10:00-20:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/886161848084796"
+ },
+ {
+  "name": "鍋上義煮",
+  "address": "台南市善化區中山路475號",
+  "village": "東關里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/102015339423495",
+    "date": "2025-01-18",
+    "note": "店家「停業公告」：休養身體，暫時不會再出發"
+   }
+  ],
+  "issues": [
+   "2025-01-18 店家公告停業，之後未見復業貼文，列 C",
+   "粉專寫餐車、善化區慶安宮對面，沒有寫中山路475號；地址沿用清單"
+  ],
+  "oldHours": null,
+  "oldHoursNote": null
+ },
+ {
+  "name": "魚翅漳",
+  "address": "台南市善化區中山路479號",
+  "village": "東關里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "0927-099-196",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/394574417333898",
+    "date": "2024-10-30",
+    "note": "非官方粉專上的顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/394574417333898",
+    "date": null,
+    "note": "非官方粉專地址"
+   }
+  ],
+  "issues": [
+   "最新活動為 2024-10 打卡，無稅籍登記佐證，列 B",
+   "電話與舊營業時間僅來自 2022 年 PTT 食記的搜尋摘要（直接開啟回 403）",
+   "2022 年食記推薦炒飯、人均約 60 元，資料過舊未填入 price 與 dishes"
+  ],
+  "oldHours": [
+   [
+    "二三四五六",
+    "11:00-14:00,16:30-21:00"
+   ]
+  ],
+  "oldHoursNote": "2022 年 PTT 食記（僅搜尋摘要，寫週日、週一公休） https://www.ptt.cc/bbs/Tainan/M.1665927130.A.05C.html"
+ }
+]

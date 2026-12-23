@@ -1,0 +1,477 @@
+[
+ {
+  "name": "桔饌館手工包子饅頭店",
+  "address": "台南市善化區大智路6號",
+  "village": "坐駕里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-0001",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二三四五六",
+    "11:00-14:00,17:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "同門牌同電話的「佐賀桔饌館」（日式咖哩）粉專營業時間欄，未顯示更新時間，並非包子饅頭店資料 https://www.facebook.com/510930262270172",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/gearchanted/",
+    "date": "2014-09-28",
+    "note": "粉專名稱為佐賀桔饌館，頁面所見貼文為2014-09-28"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/gearchanted/",
+    "date": null,
+    "note": "粉專地址大智路6號、電話06 583 0001"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/gearchanted/",
+    "date": null,
+    "note": "粉專營業時間，未顯示更新時間，未採用"
+   }
+  ],
+  "issues": [
+   "粉專實際為「佐賀桔饌館」（簡介為日式咖哩，分類火鍋店），與清單店名「手工包子饅頭店」不符；查無包子饅頭店存在的任何證據，故列C",
+   "清單註記同電話另有「灶腳豬腳飯＠民權路258號」，可能是電話或經營者變動，請主對話判斷",
+   "舊時間（更新時間不明，佐賀桔饌館）：週一至六 11:00–14:00、17:00–21:00，週日休"
+  ]
+ },
+ {
+  "name": "泉之冰",
+  "address": "台南市善化區建國路262號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$50–65（2018年食記）",
+  "priceMin": 50,
+  "priceMax": 65,
+  "dishes": [
+   "招牌叭叭噗冰",
+   "綜合水果冰"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-8947",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "10:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日；2018-08-12食記 https://decing.tw/tainan-guice/",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/pages/%E6%B3%89%E4%B9%8B%E5%86%B0/151480488250628/",
+    "date": "2025-07-17",
+    "note": "非官方粉專，顧客打卡貼文（超過180天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://decing.tw/tainan-guice/",
+    "date": "2018-08-12",
+    "note": "食記寫10:00–21:00，超過12個月，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://decing.tw/tainan-guice/",
+    "date": "2018-08-12",
+    "note": "建國路262號，善化區公所旁"
+   }
+  ],
+  "issues": [
+   "地址衝突：非官方粉專寫中山路262號，2018年食記與清單寫建國路262號；沿用清單",
+   "舊時間（2018年食記，未寫公休日）：每天 10:00–21:00；非官方粉專另顯示當日 10:00–21:00（非官方、無更新時間、非完整一週）",
+   "價位與品項來自2018年食記，可能已變動",
+   "查無90天內活動證據與稅籍"
+  ]
+ },
+ {
+  "name": "粉味車輪餅善化忠孝店",
+  "address": "台南市善化區忠孝路12號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "車輪餅",
+   "米糕粥（冬季限定）"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0985-438-172",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E7%B2%89%E5%91%B3%E8%BB%8A%E8%BC%AA%E9%A4%85%E5%96%84%E5%8C%96%E5%BF%A0%E5%AD%9D%E5%BA%97/61576195487948/",
+    "date": "2026-12-22",
+    "note": "店家近期貼文（12/10至12/22多則）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E7%B2%89%E5%91%B3%E8%BB%8A%E8%BC%AA%E9%A4%85%E5%96%84%E5%8C%96%E5%BF%A0%E5%AD%9D%E5%BA%97/61576195487948/",
+    "date": "2026-12-22",
+    "note": "貼文只公布逐日時間，每天不同，非固定週時間，未採用"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E7%B2%89%E5%91%B3%E8%BB%8A%E8%BC%AA%E9%A4%85%E5%96%84%E5%8C%96%E5%BF%A0%E5%AD%9D%E5%BA%97/61576195487948/",
+    "date": null,
+    "note": "粉專簡介：忠孝路12號（佳湘麵包店對面鐵皮）"
+   }
+  ],
+  "issues": [
+   "沒有固定營業時間，店家逐日貼文公布。所見：12/18店休、12/19 16:00–售完、12/20 11:00–18:30（另一則寫11:00–售完）、12/21 11:00–售完、12/22 3:00–售完（原文如此，疑為15:00）、12/23 11:00–售完、11/24（疑為12/24）11:00–售完、11/25（疑為12/25）11:00–17:30",
+   "清單註記地圖信心值0.32；近期貼文顯示仍營業",
+   "價位查無來源"
+  ]
+ },
+ {
+  "name": "滿意海苔手握飯包",
+  "address": "台南市善化區文昌路38號",
+  "village": "文昌里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "鐵路肉排",
+   "三杯雞",
+   "椒麻雞"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0927-229-780",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E6%BA%80%E8%B6%B3%E9%A3%AF%E5%8C%85-%E5%96%84%E5%8C%96%E5%BA%97%E5%8F%B0%E5%BC%8F%E6%89%8B%E6%8F%A1%E4%BE%BF%E7%95%B6/61567207715482/",
+    "date": "2026-08-23",
+    "note": "店家停班停課公告（8/24公休、8/25照常）"
+   },
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "address",
+    "url": "https://manzu-fanbao.com/products/info.php?id=3676",
+    "date": null,
+    "note": "品牌官網台南善化店：文昌路38號、0927-229-780"
+   },
+   {
+    "field": "hours",
+    "url": "https://manzu-fanbao.com/products/info.php?id=3676",
+    "date": null,
+    "note": "官網未提供營業時間"
+   }
+  ],
+  "issues": [
+   "粉專名稱為「満足飯包-善化店台式手握便當」，簡介寫「滿意海苔手握飯包」",
+   "列A依據為稅籍加180天內公告（距今約4個月），無90天內證據",
+   "稅籍登記名稱與店名不同，是否同一家待確認",
+   "招牌品項取自品牌首頁 https://manzu-fanbao.com/ 的經典口味，非善化店專屬菜單",
+   "查無營業時間與價位"
+  ]
+ },
+ {
+  "name": "善化冰果室",
+  "address": "台南市善化區文昌路4之2號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-1022",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/pages/%E5%96%84%E5%8C%96%E5%86%B0%E6%9E%9C%E5%AE%A4/1131310746889420/",
+    "date": "2023-07-08",
+    "note": "非官方粉專，顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/pages/%E5%96%84%E5%8C%96%E5%86%B0%E6%9E%9C%E5%AE%A4/1131310746889420/",
+    "date": null,
+    "note": "文昌路4之2號、06 581 1022"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/pages/%E5%96%84%E5%8C%96%E5%86%B0%E6%9E%9C%E5%AE%A4/1131310746889420/",
+    "date": null,
+    "note": "頁面無營業時間"
+   }
+  ],
+  "issues": [
+   "僅有非官方粉專與2023年打卡，查無近期活動證據、稅籍、時間、價位與菜色",
+   "與「畫個圈-小米甜甜圈 善化店」同門牌同電話，疑為同一經營或先後店家"
+  ]
+ },
+ {
+  "name": "畫個圈-小米甜甜圈 善化店",
+  "address": "台南市善化區文昌路4之2號",
+  "village": "文昌里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-1022",
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E6%9C%89%E9%BB%9E%E7%94%9C%E7%89%9B%E4%B9%B3%E8%84%86%E7%9A%AE%E7%94%9C%E7%94%9C%E5%9C%88-%E5%8F%B0%E5%8D%97%E5%BA%9C%E5%89%8D%E5%BA%97/100063747526128/",
+    "date": "2026-11-26",
+    "note": "清單粉專ID現導向「有點甜牛乳脆皮甜甜圈-台南府前店」"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E6%9C%89%E9%BB%9E%E7%94%9C%E7%89%9B%E4%B9%B3%E8%84%86%E7%9A%AE%E7%94%9C%E7%94%9C%E5%9C%88-%E5%8F%B0%E5%8D%97%E5%BA%9C%E5%89%8D%E5%BA%97/100063747526128/",
+    "date": null,
+    "note": "現頁面地址為中西區府前路一段332號，非善化"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E6%9C%89%E9%BB%9E%E7%94%9C%E7%89%9B%E4%B9%B3%E8%84%86%E7%9A%AE%E7%94%9C%E7%94%9C%E5%9C%88-%E5%8F%B0%E5%8D%97%E5%BA%9C%E5%89%8D%E5%BA%97/100063747526128/",
+    "date": null,
+    "note": "簡介時間屬府前店，不採用"
+   }
+  ],
+  "issues": [
+   "清單粉專現為中西區府前店頁面，查無善化店仍存在的證據，故列C；是否改名、遷至中西區無法確認（不視為有證據的搬遷，地址沿用清單）",
+   "與「善化冰果室」同門牌同電話，請主對話判斷"
+  ]
+ },
+ {
+  "name": "珊瑚水煎包",
+  "address": "台南市善化區民權路106號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "水煎包"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0983-552-371",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "00:30-18:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間；原文「上午12:30 - 下午6:30」，疑為12:30–18:30誤設 https://www.facebook.com/people/%E7%8F%8A%E7%91%9A%E6%B0%B4%E7%85%8E%E5%8C%85%E5%96%84%E5%8C%96%E5%8D%80/100040409395632/",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E7%8F%8A%E7%91%9A%E6%B0%B4%E7%85%8E%E5%8C%85%E5%96%84%E5%8C%96%E5%8D%80/100040409395632/",
+    "date": "2018-02-18",
+    "note": "頁面所見店家貼文為2018-02-18開工公告"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E7%8F%8A%E7%91%9A%E6%B0%B4%E7%85%8E%E5%8C%85%E5%96%84%E5%8C%96%E5%8D%80/100040409395632/",
+    "date": null,
+    "note": "民權路106號、0983 552 371"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E7%8F%8A%E7%91%9A%E6%B0%B4%E7%85%8E%E5%8C%85%E5%96%84%E5%8C%96%E5%8D%80/100040409395632/",
+    "date": null,
+    "note": "粉專營業時間，未顯示更新時間，未採用"
+   }
+  ],
+  "issues": [
+   "舊時間（更新時間不明）：每天 上午12:30–下午6:30（字面為00:30–18:30，疑為12:30–18:30）",
+   "查無180天內活動證據",
+   "清單註記登記地址為106號前面，可能是攤位；另有同名「（名稱略）＠仁愛路51之1號」，是否同一家待判斷",
+   "dishes僅依店名",
+   "meals依粉專下午時段推定為下午茶點心，請複核"
+  ]
+ },
+ {
+  "name": "心情手作烘培坊",
+  "address": "台南市善化區民權路234號",
+  "village": "光文里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E5%BF%83%E6%83%85%E6%89%8B%E4%BD%9C%E7%83%98%E5%9F%B9%E5%9D%8A/100063909266221/",
+    "date": "2026-12-15",
+    "note": "粉專貼文（分享影片，非營業公告）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E5%BF%83%E6%83%85%E6%89%8B%E4%BD%9C%E7%83%98%E5%9F%B9%E5%9D%8A/100063909266221/",
+    "date": null,
+    "note": "民權路234號，簡介「麵包專賣」"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E5%BF%83%E6%83%85%E6%89%8B%E4%BD%9C%E7%83%98%E5%9F%B9%E5%9D%8A/100063909266221/",
+    "date": null,
+    "note": "頁面無營業時間"
+   }
+  ],
+  "issues": [
+   "列A的依據僅為12/15分享影片貼文，非營業公告，請主對話判斷是否足夠",
+   "簡介為麵包專賣，封面可見肉鬆麵包類、大頭貼為整條吐司；是否僅售整條吐司／禮盒需判斷",
+   "同門牌另有「樂龍餐坊」",
+   "查無營業時間、價位、菜色"
+  ]
+ },
+ {
+  "name": "麥羅烘焙",
+  "address": "台南市善化區民生路412號",
+  "village": "坐駕里",
+  "type": "咖啡甜點冰品",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$28–50（2015年食記）",
+  "priceMin": 28,
+  "priceMax": 50,
+  "dishes": [
+   "夾肉麵包",
+   "咖哩麵包"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-3326",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "status",
+    "url": "https://iamlarle.pixnet.net/blog/post/31801045",
+    "date": "2015-05-14",
+    "note": "舊食記"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E9%BA%A5%E7%BE%85%E7%83%98%E7%84%99/100067981921344/",
+    "date": null,
+    "note": "民生路412號、06 585 3326"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E9%BA%A5%E7%BE%85%E7%83%98%E7%84%99/100067981921344/",
+    "date": null,
+    "note": "頁面無營業時間、無貼文"
+   }
+  ],
+  "issues": [
+   "查無180天內活動證據",
+   "2015年食記寫民生路300號，2008年食記與粉專寫412號；沿用清單",
+   "2015年食記有夾肉麵包、咖哩麵包等單顆麵包，非僅售整條吐司／禮盒（資料舊）",
+   "價位與菜色來自2015年食記"
+  ]
+ }
+]
