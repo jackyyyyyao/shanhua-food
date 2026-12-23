@@ -9,7 +9,7 @@
 | 店家 | 來源 | 日期 | 怎麼改 |
 |---|---|---|---|
 | 原有 28 間 | Google 地圖資料 | 2026/12/22 查詢 | 直接編輯 `STORES` |
-| 新增店家（`BUILD` 標記之間） | 店家粉專、品牌官網、食記等公開資料 | 2026/12/23 查證 | 改 `data/` 後重新產生，不要手改 |
+| 新增店家（`BUILD` 標記之間） | 店家粉專、品牌官網、食記等公開資料 | 2026/12/23–24 查證 | 改 `data/` 後重新產生，不要手改 |
 
 找店來源：財政部「全國營業(稅籍)登記資料集」、食藥署「食品業者登錄資料集」（政府資料開放授權條款）、[Overture Maps Foundation](https://overturemaps.org)（CDLA-Permissive-2.0）、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）。
 
