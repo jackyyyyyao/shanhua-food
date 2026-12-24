@@ -1,6 +1,6 @@
 # 善化今天吃什麼
 
-台南善化市區的美食轉盤網頁，早餐、午餐、下午茶、晚餐、宵夜都能抽。整個網站只有一個 `index.html`，直接開啟就能用。
+台南善化市區的美食轉盤網頁，早餐、午餐、下午茶、晚餐、宵夜都能抽。網頁是 `index.html` 加上放字型的 `fonts/`，沒有建置步驟，直接開啟 `index.html` 就能用。搬動時兩個要放在一起。
 
 ## 店家資料
 
@@ -13,7 +13,18 @@
 
 找店來源：財政部「全國營業(稅籍)登記資料集」、食藥署「食品業者登錄資料集」（政府資料開放授權條款）、[Overture Maps Foundation](https://overturemaps.org)（CDLA-Permissive-2.0）、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）。
 
-營業時間可能變動，臨時公休以 Google 地圖為準。標 ⚠️ 的店營業時間較舊，或不確定是否還在營業，出發前請先確認。
+營業時間可能變動，臨時公休以 Google 地圖為準。有紅字提醒的店營業時間較舊，或不確定是否還在營業，出發前請先確認。
+
+## 字型
+
+`fonts/` 裡是只留目前店名與介面用字的子集，讓手機不必下載整套中文字型。
+
+| 檔案 | 字型 | 用在 | 授權 |
+|---|---|---|---|
+| `round-700.woff2`、`round-900.woff2` | [昭源環方 Chiron GoRound TC](https://github.com/chiron-fonts/chiron-go-round-tc) | 標題、店名、按鈕 | SIL OFL 1.1（`OFL-ChironGoRoundTC.txt`） |
+| `hand.woff2` | [芫荽 Iansui](https://github.com/ButTaiwan/iansui) | 紅筆手寫的日期、數字、提醒 | SIL OFL 1.1（`OFL-Iansui.txt`） |
+
+新增的店名有子集沒收的字時，瀏覽器會自動改從 jsDelivr 下載那個字，不必馬上重做子集。
 
 ## 餐別規則
 
