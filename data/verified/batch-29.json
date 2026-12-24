@@ -122,7 +122,8 @@
    "type 暫用麵食小吃，也可歸點心類，請主對話判斷"
   ],
   "oldHours": null,
-  "oldHoursNote": null
+  "oldHoursNote": null,
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 8 月）"
  },
  {
   "name": "知慶飯糰（善化店）",
@@ -380,7 +381,8 @@
     "05:30-13:30"
    ]
   ],
-  "oldHoursNote": "來源沒寫公休日；2026-08-20 貼文 https://www.facebook.com/514160031780645"
+  "oldHoursNote": "來源沒寫公休日；2026-08-20 貼文 https://www.facebook.com/514160031780645",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 8 月）；來源沒寫公休日，出發前請確認"
  },
  {
   "name": "美而美漢堡",

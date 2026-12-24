@@ -37,31 +37,34 @@ def old_hours(s):
 
 def row(s):
     lack = []
-    if s['status'] == 'B':
+    if s.get('hoursLabel'):
+        lack.append(s['hoursLabel'])
+    elif s['status'] == 'B':
         ds = [e['date'] for e in s['evidence'] if e['field'] == 'status' and e.get('date') and '9400' not in (e.get('url') or '')]
         lack.append('是否還在營業' + (f'（最後線索 {max(ds)}）' if ds else '（沒有近期線索）'))
     old = old_hours(s)
-    lack.append(('營業時間' + (f'（舊資料：{old}）' if old else '')) if not s['hours'] else f"時間對不對：{s['hoursText']}")
+    if not s.get('hoursLabel'):
+        lack.append(('營業時間' + (f'（舊資料：{old}）' if old else '')) if not s['hours'] else f"時間對不對：{s['hoursText']}")
     q = urllib.parse.quote(f"{s['name']} {s['address']}")
     return f"| {s['name']} | {s['address'].replace('台南市善化區', '')} | {phone(s['phone'])} | {'；'.join(lack)} | [地圖](https://www.google.com/maps/search/?api=1&query={q}) |"
 
 
 def main():
     done = manual()
-    todo = [s for s in load() if (s['status'] == 'B' or s['status'] == 'A' and not s['hours']) and (s['name'], s['address']) not in done]
+    todo = [s for s in load() if not s.get('hoursLabel') and (s['status'] == 'B' or s['status'] == 'A' and not s['hours']) and (s['name'], s['address']) not in done]
     key = lambda s: (re.sub(r'\d.*', '', s['address']), int((re.search(r'\d+', s['address'].replace('台南市善化區', '')) or [0])[0]))
     H = ['| 店名 | 地址 | 電話 | 要問什麼 | 連結 |', '|---|---|---|---|---|']
     groups = [('一、確定有營業，只缺營業時間（有電話）', lambda s: s['status'] == 'A' and phone(s['phone'])),
               ('二、確定有營業，只缺營業時間（沒電話，看現場）', lambda s: s['status'] == 'A' and not phone(s['phone'])),
               ('三、不確定是否營業（有電話，可直接打）', lambda s: s['status'] == 'B' and phone(s['phone'])),
               ('四、不確定是否營業（沒電話，請朋友沿路看）', lambda s: s['status'] == 'B' and not phone(s['phone']))]
-    old = sorted((s for s in load() if s['status'] == 'A' and s['hours'] and s.get('hoursRecheck', {}).get('result') in ('none', 'partial')
+    old = sorted((s for s in load() if (s.get('hoursLabel') or s['status'] == 'A' and s['hours'] and s.get('hoursRecheck', {}).get('result') in ('none', 'partial'))
                   and (s['name'], s['address']) not in done), key=key)
     L = ['# 待查清單', '', f'共 {len(todo)} 間。問到之後寫進 `data/manual.json`，格式在該檔開頭。先打第一組最划算：問到時間就能上轉盤。', '']
     for t, f in groups:
         g = sorted(filter(f, todo), key=key)
         L += [f'## {t}：{len(g)} 間', ''] + H + [row(s) for s in g] + ['']
-    L += [f'## 五、已上轉盤，但營業時間來源較舊（有空再確認）：{len(old)} 間', ''] + H + [row(s) for s in old] + ['']
+    L += [f'## 五、已上轉盤並加註提醒，或時間來源較舊（有空再確認）：{len(old)} 間', ''] + H + [row(s) for s in old] + ['']
     (ROOT / 'reports' / 'needs-check.md').write_text('\n'.join(L), 'utf-8')
     print('待查', len(todo), [len(list(filter(f, todo))) for _, f in groups], '時間較舊', len(old))
 

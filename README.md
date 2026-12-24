@@ -13,7 +13,7 @@
 
 找店來源：財政部「全國營業(稅籍)登記資料集」、食藥署「食品業者登錄資料集」（政府資料開放授權條款）、[Overture Maps Foundation](https://overturemaps.org)（CDLA-Permissive-2.0）、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）。
 
-營業時間可能變動，臨時公休以 Google 地圖為準。
+營業時間可能變動，臨時公休以 Google 地圖為準。標 ⚠️ 的店營業時間較舊，或不確定是否還在營業，出發前請先確認。
 
 ## 餐別規則
 

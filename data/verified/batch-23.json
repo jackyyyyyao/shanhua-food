@@ -70,7 +70,8 @@
     "11:00-14:15,17:00-20:45"
    ]
   ],
-  "oldHoursNote": "2019-08-16 食記 https://ifoodie.tw/post/5d56a7b922613975153e2d54"
+  "oldHoursNote": "2019-08-16 食記 https://ifoodie.tw/post/5d56a7b922613975153e2d54",
+  "hoursLabel": "營業時間是約 7 年前的資料，可能有變"
  },
  {
   "name": "二樓燒烤",
@@ -437,7 +438,8 @@
     "10:00-20:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/153119772028984"
+  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/153119772028984",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 5 年前的資料，可能有變"
  },
  {
   "name": "忞心食堂",
@@ -502,7 +504,8 @@
     "11:30-21:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/104110844953356"
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/104110844953356",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "三牛汕頭沙茶爐海鮮塔",
@@ -643,7 +646,8 @@
     "10:00-14:00,17:00-20:00"
    ]
   ],
-  "oldHoursNote": "FooTinder 2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/81201/"
+  "oldHoursNote": "FooTinder 2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/81201/",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "麵家壹霖丸",
@@ -723,7 +727,8 @@
     "11:30-14:00"
    ]
   ],
-  "oldHoursNote": "粉專簡介文字，未顯示日期 https://www.facebook.com/101425918452940"
+  "oldHoursNote": "粉專簡介文字，未顯示日期 https://www.facebook.com/101425918452940",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "O2 Brunch and Cafe",
@@ -946,6 +951,7 @@
     "11:00-14:00,17:00-20:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/547609371775682"
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/547609371775682",
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  }
 ]

@@ -124,7 +124,8 @@
     "11:00-14:00,17:00-20:30"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/102809984982890"
+  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/102809984982890",
+  "hoursLabel": "營業時間是約 5 年前的資料，可能有變"
  },
  {
   "name": "阿國牛肉店",
@@ -258,7 +259,8 @@
     "11:00-14:00,17:00-20:00"
    ]
   ],
-  "oldHoursNote": "粉專簡介，未標更新時間 https://www.facebook.com/803916149666098"
+  "oldHoursNote": "粉專簡介，未標更新時間 https://www.facebook.com/803916149666098",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "輕營健康餐 Nutrition Lite",
@@ -449,7 +451,8 @@
     "09:30-13:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/116954351324561"
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/116954351324561",
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  },
  {
   "name": "順福溫體牛肉火鍋(善化店)",
@@ -518,7 +521,8 @@
     "11:00-21:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/652890091239540"
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/652890091239540",
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  },
  {
   "name": "永記煙燻滷味-台南善化店",

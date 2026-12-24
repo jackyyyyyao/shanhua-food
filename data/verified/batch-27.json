@@ -187,7 +187,8 @@
     "11:00-14:00,16:30-20:30"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，大約 1 年前更新 https://www.facebook.com/107263052473446"
+  "oldHoursNote": "粉專營業時間欄，大約 1 年前更新 https://www.facebook.com/107263052473446",
+  "hoursLabel": "營業時間是約 1 年前的資料，可能有變"
  },
  {
   "name": "新萬香餐廳",
@@ -254,7 +255,8 @@
     "11:00-14:00,17:00-21:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，沒有顯示更新時間 https://www.facebook.com/105783222830201"
+  "oldHoursNote": "粉專營業時間欄，沒有顯示更新時間 https://www.facebook.com/105783222830201",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "洪家食堂-洪家私房菜",
@@ -378,7 +380,8 @@
     "07:00-18:00"
    ]
   ],
-  "oldHoursNote": "fonfood 彙整頁，沒有顯示更新時間 https://www.fonfood.com/store/535078"
+  "oldHoursNote": "fonfood 彙整頁，沒有顯示更新時間 https://www.fonfood.com/store/535078",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "善化8豆手工豆花",
@@ -562,7 +565,8 @@
     "10:00-13:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，沒有顯示更新時間 https://www.facebook.com/465864930263950"
+  "oldHoursNote": "粉專營業時間欄，沒有顯示更新時間 https://www.facebook.com/465864930263950",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "倷食健康廚房",
@@ -702,7 +706,8 @@
   "hoursRecheck": {
    "result": "partial",
    "note": "粉專時間欄約 5 個月前更新；近期貼文多為預購和餐盒，內用與晚餐是否供應待確認"
-  }
+  },
+  "hoursLabel": "近期貼文多為預購和餐盒，內用請先詢問"
  },
  {
   "name": "雅香自助餐",

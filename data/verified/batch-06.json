@@ -242,6 +242,12 @@
     "url": "https://www.facebook.com/pages/%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5/176689659621771/",
     "date": "2026-06-28",
     "note": "非官方粉專上的顧客打卡貼文（180 天內、超過 90 天）"
+   },
+   {
+    "field": "hours",
+    "url": "https://tinachiang0824.pixnet.net/blog/post/557182246-%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96|%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5-%E5%96%84%E5%8C%96%E5%8D%80%E7%9A%84%E9%8A%85%E6%9D%BF%E7%BE%8E%E9%A3%9F!!!",
+    "date": "2021-04-20",
+    "note": "食記；1100-2400(週二休)"
    }
   ],
   "issues": [
@@ -251,7 +257,15 @@
    "清單 sourceUrl（spot.line.me）網域無法解析；uptogo.com.tw 回 403，均未採用",
    "電話僅來自派工清單",
    "查無營業時間與價位"
-  ]
+  ],
+  "oldHours": [
+   [
+    "一三四五六日",
+    "11:00-24:00"
+   ]
+  ],
+  "oldHoursNote": "食記，2021-04-20 https://tinachiang0824.pixnet.net/blog/post/557182246-%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96|%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5-%E5%96%84%E5%8C%96%E5%8D%80%E7%9A%84%E9%8A%85%E6%9D%BF%E7%BE%8E%E9%A3%9F!!!",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 6 年前的資料，可能有變"
  },
  {
   "name": "黃記肉圓",
@@ -339,7 +353,8 @@
   "hoursRecheck": {
    "date": "2026-12-23",
    "result": "none"
-  }
+  },
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "巧特思香酥雞 善化中興店",
@@ -541,7 +556,8 @@
   "hoursRecheck": {
    "date": "2026-12-23",
    "result": "none"
-  }
+  },
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "92度半咖啡 台南善化號",
@@ -711,7 +727,8 @@
   "hoursRecheck": {
    "date": "2026-12-23",
    "result": "none"
-  }
+  },
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  },
  {
   "name": "梟種籽文創學堂",

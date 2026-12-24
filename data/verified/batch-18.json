@@ -221,7 +221,8 @@
     "11:00-14:30,16:30-20:25"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/100312714766880"
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/100312714766880",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "八饌櫻桃鴨活鰻海鮮料理",
@@ -544,7 +545,8 @@
     "10:30-20:30"
    ]
   ],
-  "oldHoursNote": "IG簡介寫Mon~Sun 10:30–20:30，無日期 https://www.instagram.com/meetnoodle176/ ；另粉專營業時間欄(約6年前更新)為每天10:30–15:00、17:00–20:00 https://www.facebook.com/101714698836503"
+  "oldHoursNote": "IG簡介寫Mon~Sun 10:30–20:30，無日期 https://www.instagram.com/meetnoodle176/ ；另粉專營業時間欄(約6年前更新)為每天10:30–15:00、17:00–20:00 https://www.facebook.com/101714698836503",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 9 月）；營業時間來自品牌報導，各分店可能不同"
  },
  {
   "name": "兒本蔬食餐廳 善化店",
@@ -613,7 +615,8 @@
     "11:00-14:30,17:00-21:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約1年前更新 https://www.facebook.com/495756230283269"
+  "oldHoursNote": "粉專營業時間欄，約1年前更新 https://www.facebook.com/495756230283269",
+  "hoursLabel": "營業時間是約 1 年前的資料，可能有變"
  },
  {
   "name": "鮮味道 海產粥",
@@ -714,7 +717,8 @@
     "10:00-14:30,16:30-19:30"
    ]
   ],
-  "oldHoursNote": "2022-10-18食記 https://decing.tw/tainan-shanhuavietnam/"
+  "oldHoursNote": "2022-10-18食記 https://decing.tw/tainan-shanhuavietnam/",
+  "hoursLabel": "營業時間是約 4 年前的資料，可能有變"
  },
  {
   "name": "香奶奶健康素食料理",
@@ -817,6 +821,7 @@
     "15:00-19:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約5年前更新 https://www.facebook.com/110809000788106"
+  "oldHoursNote": "粉專營業時間欄，約5年前更新 https://www.facebook.com/110809000788106",
+  "hoursLabel": "營業時間是約 5 年前的資料，可能有變"
  }
 ]

@@ -114,7 +114,8 @@
     "11:00-14:00,16:30-20:30"
    ]
   ],
-  "oldHoursNote": "來源沒寫公休星期（僅逐月列公休日期）；IG 簡介，查閱日仍顯示 12 月公休 https://www.instagram.com/yinmian.tw/"
+  "oldHoursNote": "來源沒寫公休星期（僅逐月列公休日期）；IG 簡介，查閱日仍顯示 12 月公休 https://www.instagram.com/yinmian.tw/",
+  "hoursLabel": "來源沒寫公休日，出發前請確認"
  },
  {
   "name": "羅家雲南米干",
@@ -454,7 +455,8 @@
     "10:00-14:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/204998139542130"
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/204998139542130",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "CC麻辣館",
@@ -533,7 +535,8 @@
     "11:30-14:30,16:50-20:30"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/111412317362827"
+  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/111412317362827",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "好口福石頭火鍋",
@@ -607,7 +610,8 @@
     "15:30-23:00"
    ]
   ],
-  "oldHoursNote": "2019-02-17 食記 https://smith1113422.pixnet.net/blog/posts/9467016374"
+  "oldHoursNote": "2019-02-17 食記 https://smith1113422.pixnet.net/blog/posts/9467016374",
+  "hoursLabel": "營業時間是約 8 年前的資料，可能有變"
  },
  {
   "name": "錢源日式涮涮鍋",
@@ -885,6 +889,7 @@
     "17:00-21:00"
    ]
   ],
-  "oldHoursNote": "來源沒寫公休日；2026-09-29 重新營業貼文 https://www.facebook.com/380671531994833"
+  "oldHoursNote": "來源沒寫公休日；2026-09-29 重新營業貼文 https://www.facebook.com/380671531994833",
+  "hoursLabel": "來源沒寫公休日，中午是否營業請先確認"
  }
 ]

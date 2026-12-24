@@ -544,7 +544,8 @@
     "10:00-22:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 6 年前更新 https://www.facebook.com/444086029320295"
+  "oldHoursNote": "粉專營業時間欄，約 6 年前更新 https://www.facebook.com/444086029320295",
+  "hoursLabel": "營業時間是約 6 年前的資料，可能有變"
  },
  {
   "name": "善化素食炸炸與杏鮑菇",
@@ -612,7 +613,8 @@
     "13:00-19:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/566460299890104"
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/566460299890104",
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  },
  {
   "name": "伶鹽水意麵",
@@ -685,7 +687,8 @@
     "10:00-14:00,16:30-21:30"
    ]
   ],
-  "oldHoursNote": "2024-01-25 食記（週五公休） https://tainanfoodeat.blogspot.com/2024/01/yanshuiyimian-ling.html"
+  "oldHoursNote": "2024-01-25 食記（週五公休） https://tainanfoodeat.blogspot.com/2024/01/yanshuiyimian-ling.html",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "味道食堂",
@@ -755,7 +758,8 @@
     "10:30-14:00,17:00-20:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/152132645398831"
+  "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/152132645398831",
+  "hoursLabel": "營業時間來源沒寫日期，可能有變"
  },
  {
   "name": "南香清粥小菜",

@@ -88,7 +88,8 @@
     "10:30-20:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 2 年前更新；封面圖 2024-08-01 同樣時間 https://www.facebook.com/403183302872710"
+  "oldHoursNote": "粉專營業時間欄，約 2 年前更新；封面圖 2024-08-01 同樣時間 https://www.facebook.com/403183302872710",
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
  },
  {
   "name": "虎尾當歸鴨麵線",
@@ -142,7 +143,8 @@
     "10:00-21:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/534645123216498"
+  "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/534645123216498",
+  "hoursLabel": "營業時間是約 5 年前的資料，可能有變"
  },
  {
   "name": "胡記烤鴨荘",
@@ -339,7 +341,8 @@
     "10:30-20:00"
    ]
   ],
-  "oldHoursNote": "品牌官網目前顯示 10:30–20:00，但沒寫哪天公休"
+  "oldHoursNote": "品牌官網目前顯示 10:30–20:00，但沒寫哪天公休",
+  "hoursLabel": "來源沒寫公休日，出發前請確認"
  },
  {
   "name": "苜見·台南善化店（手工苜蓿芽捲）",
@@ -394,7 +397,8 @@
     "06:00-11:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 1 年前更新 https://www.facebook.com/811175875418268"
+  "oldHoursNote": "粉專營業時間欄，約 1 年前更新 https://www.facebook.com/811175875418268",
+  "hoursLabel": "營業時間是約 1 年前的資料，可能有變"
  },
  {
   "name": "南津餐廳",
@@ -568,7 +572,8 @@
     "13:30-19:30"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/130925150100452"
+  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/130925150100452",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "來碗拉麵",
@@ -646,6 +651,12 @@
     "url": "https://www.facebook.com/230641773769575",
     "date": null,
     "note": "粉專：中山路377號店07（善化市場圖書館入口旁）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.foodpanda.com.tw/restaurant/dj16/shang-yu-shi-zhan",
+    "date": null,
+    "note": "搜尋摘要，未開啟原頁；早上5點到10點30分"
    }
   ],
   "issues": [
@@ -653,8 +664,14 @@
    "12/17 貼文末寫「善化區市場店10 上玉火鍋料」，可能是同一經營者的另一攤（10 號），請留意是否另列",
    "封面圖（2022-09-09）有價目牌但年代舊，價位未採用"
   ],
-  "oldHours": null,
-  "oldHoursNote": null
+  "oldHours": [
+   [
+    "二三四五六日",
+    "05:00-10:30"
+   ]
+  ],
+  "oldHoursNote": "搜尋摘要，未開啟原頁，沒有日期 https://www.foodpanda.com.tw/restaurant/dj16/shang-yu-shi-zhan",
+  "hoursLabel": "時間取自外送平台的搜尋摘要，可能和店面不同"
  },
  {
   "name": "甜在心脆皮爆漿紅豆餅",
@@ -715,6 +732,7 @@
     "07:00-12:00"
    ]
   ],
-  "oldHoursNote": "食記最後更新 2022-02-23 https://travel.yam.com/article/127124"
+  "oldHoursNote": "食記最後更新 2022-02-23 https://travel.yam.com/article/127124",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 5 年前的資料，可能有變"
  }
 ]

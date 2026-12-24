@@ -64,7 +64,8 @@
     "11:00-14:00,17:00-21:00"
    ]
   ],
-  "oldHoursNote": "2019-12-09 食記 https://foodintainan.com.tw/tainanfood-cherrys-kitchen/"
+  "oldHoursNote": "2019-12-09 食記 https://foodintainan.com.tw/tainanfood-cherrys-kitchen/",
+  "hoursLabel": "營業時間是約 7 年前的資料，可能有變"
  },
  {
   "name": "町仔腳88碳烤",
@@ -413,7 +414,8 @@
     "16:45-23:00"
    ]
   ],
-  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/msleeherbalchickensoup/"
+  "oldHoursNote": "粉專營業時間欄，約 3 年前更新 https://www.facebook.com/msleeherbalchickensoup/",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "小輕庭",
@@ -647,7 +649,8 @@
    "同門牌另有究麻辣臭豆腐鴨血"
   ],
   "oldHours": null,
-  "oldHoursNote": null
+  "oldHoursNote": null,
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）"
  },
  {
   "name": "神武日本拉麵",
@@ -712,7 +715,8 @@
     "11:00-14:00,17:00-21:00"
    ]
   ],
-  "oldHoursNote": "2023-08-30 食記 https://www.walkerland.com.tw/article/view/367629"
+  "oldHoursNote": "2023-08-30 食記 https://www.walkerland.com.tw/article/view/367629",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "阿美小吃部無菜單古早味",
@@ -720,8 +724,13 @@
   "village": "光文里",
   "type": "餐廳",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四五六",
+    "10:30-14:30"
+   ]
+  ],
+  "hoursText": "週一至六 10:30–14:30，週日休",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -730,7 +739,7 @@
   "order": null,
   "rating": null,
   "phone": "06-5837922",
-  "status": "B",
+  "status": "A",
   "checkedAt": "2026-12-24",
   "evidence": [
    {
@@ -750,13 +759,26 @@
     "url": "https://www.facebook.com/195530163795576",
     "date": null,
     "note": "粉專列建國路178號、電話"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.threads.com/@weiwensheva/post/Dc9b-CEkoVc/",
+    "date": "2026-09-06",
+    "note": "食記；10:30–14:30"
+   },
+   {
+    "field": "status",
+    "url": "https://www.threads.com/@weiwensheva/post/Dc9b-CEkoVc/",
+    "date": "2026-09-06",
+    "note": "貼文指名建國路178號本店；門牌有稅籍且 180 天內有活動，改列 A"
    }
   ],
   "issues": [
    "需主對話判斷分級：照規則字面，12/10 打卡可列 A；但內文像是指中西區民權路的名店阿美飯店，故暫列 B",
    "粉專名稱為阿美飯店，與清單的阿美小吃部無菜單古早味不完全相同",
    "清單註記稅籍為（名稱略），可能換手，新舊無法判定",
-   "營業時間、菜色、價位查不到"
+   "營業時間、菜色、價位查不到",
+   "重查補上營業時間：Threads 貼文（日期顯示 09/06/26），寫週日休、食材煮完提早打烊。門牌相符。footinder 同門牌列「阿美飯店」、電話 06-583-7922。中西區民權路阿美飯店是另一家。"
   ],
   "oldHours": null,
   "oldHoursNote": null
@@ -862,6 +884,12 @@
     "url": "https://www.facebook.com/907977285728326",
     "date": "2026-02-04",
     "note": "春節公告寫 2/20-2/22 正常營業 16:00-23:00；粉專營業時間欄顯示約 1 年前更新"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/907977285728326",
+    "date": "2026-02-04",
+    "note": "粉專營業時間欄與公告（先前查證）；16:00–23:00"
    }
   ],
   "issues": [
@@ -870,7 +898,13 @@
    "釣蝦場春節公告另寫 10:00–24:00（僅春節期間）",
    "清單地圖信心值低(0.41)，粉專地址與電話一致"
   ],
-  "oldHours": null,
-  "oldHoursNote": "粉專營業時間欄，約 1 年前更新；週三寫 16:00 至上午 11:00 疑誤植，故未結構化。週一、二、四至日 16:00–23:00 https://www.facebook.com/907977285728326"
+  "oldHours": [
+   [
+    "一二四五六日",
+    "16:00-23:00"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄與公告，2026-02-04 https://www.facebook.com/907977285728326",
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 11 月）；週三的營業時間來源疑似寫錯，沒有列入"
  }
 ]

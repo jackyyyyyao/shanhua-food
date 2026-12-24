@@ -24,6 +24,7 @@
                星期用「一二三四五六日」任意組合；多個時段用逗號分隔
                跨過午夜寫成 24 以上，例如凌晨 2:00 寫成 26:00
                沒有列到的星期 = 固定公休日
+     hoursNote 選填，營業時間較舊、或不確定是否還在營業時的提醒文字
      holidays  臨時公休日期：'YYYY-MM-DD' 或區間 'YYYY-MM-DD~YYYY-MM-DD'
      lunchOnly true = 只排進午餐
    ===================================================================== */
@@ -208,19 +209,47 @@ const STORES = [
     hoursText: '週一至五 05:30–11:00，週六、日休',
     hours: [['一二三四五', '05:30-11:00']], holidays: ['2026-12-25'], checkedAt: '2026-12-24' },
 
+  { name: '易百分肉蛋吐司', type: '早餐', rating: null,
+    address: '台南市善化區中山路127號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 06:30–13:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '06:30-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '2829好食光', type: '早餐', rating: null,
+    address: '台南市善化區中山路134號',
+    dishes: ['牛肉堡', '韓式年糕蛋餅'], order: null,
+    price: '$45–160', priceMin: 45, priceMax: 160,
+    hoursText: '每天 05:30–17:00', hoursNote: '週末打烊時間可能更晚，來源沒寫清楚',
+    hours: [['一二三四五六日', '05:30-17:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '早安美芝城（中山概念店）', type: '早餐', rating: null,
+    address: '台南市善化區中山路138號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 06:00–12:30', hoursNote: '來源沒寫公休日，舊資料寫週二休，週二請先確認',
+    hours: [['一二三四五六日', '06:00-12:30']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '晨間廚房（中山店）', type: '早餐', rating: null,
     address: '台南市善化區中山路191號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 06:00–13:00',
+    hoursText: '每天 06:00–13:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '麥味登（善化中山店）', type: '早餐', rating: null,
     address: '台南市善化區中山路247號',
     dishes: ['蘑菇鐵板麵', '卡滋雞腿漢堡'], order: null,
     price: '$70–95', priceMin: 70, priceMax: 95,
-    hoursText: '週一至三、五至日 06:00–14:00，週四休',
+    hoursText: '週一至三、五至日 06:00–14:00，週四休', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三五六日', '06:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '苜見（手工苜蓿芽捲）', type: '早餐', rating: null,
+    address: '台南市善化區中山路334號',
+    dishes: ['原味餅皮苜蓿芽捲', '堅果蛋捲', '薯泥蛋沙拉捲（五六日限定）'], order: null,
+    price: '$55–75', priceMin: 55, priceMax: 75,
+    hoursText: '週二至日 06:00–11:00，週一休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '苜見（手工苜蓿芽捲）', type: '早餐', rating: null,
     address: '台南市善化區中山路334號（後方）',
@@ -229,12 +258,40 @@ const STORES = [
     hoursText: '週二至日 06:00–11:00，週一休',
     hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '大家好早餐店', type: '早餐', rating: null,
+    address: '台南市善化區中山路377號（店5）',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至五 05:00–09:00；週六、日 06:00–11:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五', '05:00-09:00'], ['六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'Q大叔粉漿蛋餅', type: '早餐', rating: null,
+    address: '台南市善化區中興路128號',
+    dishes: ['原味蛋餅', '豬排蛋餅', '打拋豬飯'], order: null,
+    price: '$30–75', priceMin: 30, priceMax: 75,
+    hoursText: '每天 05:30–13:30', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）；來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '05:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '麥町吐司工坊', type: '早餐', rating: null,
     address: '台南市善化區中興路192號',
     dishes: ['吐司'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 06:00–13:00',
+    hoursText: '每天 06:00–13:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '強尼手作三明治漢堡', type: '早餐', rating: null,
+    address: '台南市善化區光復路190號',
+    dishes: ['手作三明治', '漢堡'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週二至日 06:00–11:00，週一休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '拉亞漢堡（善化光復店）', type: '早餐', rating: null,
+    address: '台南市善化區光復路228號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 05:30–11:30；週六、日 06:00–12:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '05:30-11:30'], ['六日', '06:00-12:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '春天手作包子', type: '早餐', rating: null,
     address: '台南市善化區光明路17號',
@@ -243,12 +300,33 @@ const STORES = [
     hoursText: '週二至日 06:00–12:00、15:00–18:30，週一休',
     hours: [['二三四五六日', '06:00-12:00,15:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '愛樂活輕食小舖', type: '早餐', rating: null,
+    address: '台南市善化區光明路57號',
+    dishes: ['沙拉', '三明治', '綠拿鐵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 06:00–12:30，週日休', hoursNote: '營業時間來自舊食記，可能有變',
+    hours: [['一二三四五六', '06:00-12:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '拉亞漢堡（善化大成店）', type: '早餐', rating: null,
+    address: '台南市善化區大成路268號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 05:45–11:00；週六、日 05:45–12:00', hoursNote: '時間取自外送平台的搜尋摘要，可能和店面不同',
+    hours: [['一二三四五', '05:45-11:00'], ['六日', '05:45-12:00']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '早安山丘（善化忠孝店）', type: '早餐', rating: null,
     address: '台南市善化區忠孝路38號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週二、四至日 05:30–12:00；週三 05:30–11:00，週一休',
     hours: [['二四五六日', '05:30-12:00'], ['三', '05:30-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '東月蛋餅', type: '早餐', rating: null,
+    address: '台南市善化區文昌路26之6號',
+    dishes: ['蛋餅'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 06:00–10:00，週六、日休', hoursNote: '粉專的營業時間疑似寫錯，這裡取週三至五的時段',
+    hours: [['一二三四五', '06:00-10:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '富田炭烤饅頭•吐司', type: '早餐', rating: null,
     address: '台南市善化區文昌路3之2號',
@@ -271,12 +349,40 @@ const STORES = [
     hoursText: '週二至日 16:00–隔天 02:00，週一休',
     hours: [['二三四五六日', '16:00-26:00']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '阿春土產牛肉', type: '牛肉湯', rating: null,
+    address: '台南市善化區永福路126號',
+    dishes: ['牛肉湯', '芥藍炒牛肉', '牛肉燴飯'], order: null,
+    price: '$50–100', priceMin: 50, priceMax: 100,
+    hoursText: '週一、三至日 07:00–18:00，週二休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一三四五六日', '07:00-18:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '香埕筒仔米糕', type: '麵食小吃', rating: null,
     address: '台南市善化區中山路229之3號',
     dishes: ['筒仔米糕', '香菇雞米糕'], order: null,
     price: '$35–60', priceMin: 35, priceMax: 60,
-    hoursText: '週二至六 11:00–21:00；週日 11:00–14:00、17:00–21:00，週一休',
+    hoursText: '週二至六 11:00–21:00；週日 11:00–14:00、17:00–21:00，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['二三四五六', '11:00-21:00'], ['日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '善化嘉義正火雞肉飯', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路261號',
+    dishes: ['火雞肉飯', '豬腦湯', '五香雞捲'], order: null,
+    price: '$40–75', priceMin: 40, priceMax: 75,
+    hoursText: '週一至六 10:00–14:00、16:00–20:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['一二三四五六', '10:00-14:00,16:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '虎尾當歸鴨麵線', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路285之2號',
+    dishes: ['當歸鴨肉麵線'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:00–21:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '香夫子牛肉麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路285之4號',
+    dishes: ['牛肉麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–20:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六日', '10:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '八方雲集（善化中山店）', type: '麵食小吃', rating: null,
     address: '台南市善化區中山路351之3號',
@@ -285,25 +391,109 @@ const STORES = [
     hoursText: '每天 10:30–20:30',
     hours: [['一二三四五六日', '10:30-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '上玉食棧', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路377號（市場7號攤）',
+    dishes: ['鍋燒意麵', '雞肉飯', '麻醬麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 05:00–10:30，週一休', hoursNote: '時間取自外送平台的搜尋摘要，可能和店面不同',
+    hours: [['二三四五六日', '05:00-10:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '尋羹', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路381號',
+    dishes: ['香菇肉羹', '瓜仔肉飯'], order: null,
+    price: '$40–85', priceMin: 40, priceMax: 85,
+    hoursText: '週一至六 06:00–13:30，週日休', hoursNote: '營業時間是約 4 年前的資料，近期貼文顯示週日也有營業',
+    hours: [['一二三四五六', '06:00-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '五十年自製意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路458號',
+    dishes: ['麻醬乾意麵', '鴨蛋意麵', '滷味'], order: null,
+    price: '$45–80', priceMin: 45, priceMax: 80,
+    hoursText: '週一、三至六 17:30–23:30，週二、日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六', '17:30-23:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '阿霞麵店', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路53號',
+    dishes: ['陽春麵', '切料'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四、五 10:30–15:00、16:30–19:00；週六、日 10:00–16:30，週三休', hoursNote: '營業時間是約 3 年前的資料，可能有變；地址有中山路 53 號和 69 號兩種寫法',
+    hours: [['一二四五', '10:30-15:00,16:30-19:00'], ['六日', '10:00-16:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '饅好-脆皮烤饅頭', type: '麵食小吃', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路583號',
+    dishes: ['脆皮烤饅頭'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一 12:00–18:00；週二至六 10:30–18:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）',
+    hours: [['一', '12:00-18:00'], ['二三四五六', '10:30-18:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '桐國虱目魚', type: '麵食小吃', rating: null,
     address: '台南市善化區中正路340號',
     dishes: ['虱目魚料理', '蒜頭飯', '肉燥飯'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至六 17:00–23:00，週日休',
+    hoursText: '週一至六 17:00–23:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六', '17:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '鮮喫粥', type: '麵食小吃', rating: null,
     address: '台南市善化區中正路382之1號',
     dishes: ['粥'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 10:30–14:00、17:00–21:00',
+    hoursText: '每天 10:30–14:00、17:00–21:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四五六日', '10:30-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '好口味廣東粥', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路382之8號',
+    dishes: ['廣東粥'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–13:00、17:00–20:00；週六 10:00–13:00，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-13:00,17:00-20:00'], ['六', '10:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '微笑快炒麵館', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路477號',
+    dishes: ['蝦仁炒飯', '什錦炒河粉', '滷味'], order: null,
+    price: '$60–80', priceMin: 60, priceMax: 80,
+    hoursText: '週一至六 10:00–13:30、16:30–21:00，週日休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六', '10:00-13:30,16:30-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '阿昌意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路525之4號',
+    dishes: ['意麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–24:00，週二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 6 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-24:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '老匠牛肉麵食館', type: '麵食小吃', rating: null,
+    address: '台南市善化區中興路149號',
+    dishes: ['紅燒牛肉麵', '紅燒排骨麵', '手工水餃'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–14:30、16:30–20:25，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['二三四五六日', '11:00-14:30,16:30-20:25']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麵兒見', type: '麵食小吃', rating: null,
+    address: '台南市善化區中華路176號',
+    dishes: ['家傳麻醬麵', '私房滷菜', '手工水餃'], order: null,
+    price: '$50–155', priceMin: 50, priceMax: 155,
+    hoursText: '週一至五 10:30–14:00、17:00–20:00；週六、日 10:30–16:00、17:00–20:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 9 月）；營業時間來自品牌報導，各分店可能不同',
+    hours: [['一二三四五', '10:30-14:00,17:00-20:00'], ['六日', '10:30-16:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '虎樺海產麵粥', type: '麵食小吃', rating: null,
+    address: '台南市善化區信義路172號',
+    dishes: ['蝦仁炒麵', '小卷炒麵', '綜合炒飯'], order: null,
+    price: '$70–130', priceMin: 70, priceMax: 130,
+    hoursText: '週一至六 11:00–14:00、17:00–24:00；週日 11:00–14:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 2 年前的資料，可能有變；打烊時間原文疑似寫錯，解讀為午夜',
+    hours: [['一二三四五六', '11:00-14:00,17:00-24:00'], ['日', '11:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '港口土魠魚羹（善化旗艦店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區光復路368號',
+    dishes: ['土魠魚羹'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 08:00–20:30', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 12 月）；營業時間是約 3 年前的資料，來源沒寫公休日',
+    hours: [['一二三四五六日', '08:00-20:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '康情涼麵', type: '麵食小吃', rating: null,
     address: '台南市善化區大信路38號',
     dishes: ['涼麵'], order: null,
     price: '約 $55', priceMin: 55, priceMax: 55,
-    hoursText: '週一至五 07:00–20:30；週六 07:00–21:00，週日休',
+    hoursText: '週一至五 07:00–20:30；週六 07:00–21:00，週日休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
     hours: [['一二三四五', '07:00-20:30'], ['六', '07:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '小橙喫鍋', type: '麵食小吃', rating: null,
@@ -313,12 +503,40 @@ const STORES = [
     hoursText: '週一至六 10:30–14:00、17:00–20:00，週日休',
     hours: [['一二三四五六', '10:30-14:00,17:00-20:00']], holidays: ['2026-12-05', '2026-12-06', '2026-12-13', '2026-12-20', '2026-12-27'], checkedAt: '2026-12-24' },
 
+  { name: '淳樸（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大同路392號',
+    dishes: ['原味意麵（鍋燒）', '淳樸鮮奶茶', '淳樸紅茶'], order: 'https://shop.ichefpos.com/store/PRBi8Beg/ordering',
+    price: '$30–105', priceMin: 30, priceMax: 105,
+    hoursText: '週二至四 10:30–22:30；週五至日 10:00–22:00，週一休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['二三四', '10:30-22:30'], ['五六日', '10:00-22:00']], holidays: ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'], checkedAt: '2026-12-24' },
+
+  { name: '伶鹽水意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區大同路397號',
+    dishes: ['大餛飩湯', '麻醬鹽水意麵', '滷味'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週一至四、六、日 10:00–14:00、16:30–21:30，週五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四六日', '10:00-14:00,16:30-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '味道食堂', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路238號',
+    dishes: ['榨菜肉絲麵', '炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–20:30；週六 10:30–14:00、17:00–20:00，週日休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '10:30-20:30'], ['六', '10:30-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '八方雲集（善化大成店）', type: '麵食小吃', rating: null,
     address: '台南市善化區大成路332號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '每天 10:30–14:30、16:30–21:00',
     hours: [['一二三四五六日', '10:30-14:30,16:30-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '小平正宗火雞肉飯（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路352號',
+    dishes: ['雞滷飯', '火雞肉切片', '白菜滷'], order: null,
+    price: '$80–150', priceMin: 80, priceMax: 150,
+    hoursText: '週一至三 10:00–13:30、16:00–22:00；週四至日 10:00–22:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三', '10:00-13:30,16:00-22:00'], ['四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '洪城牛肉麵（善化店）', type: '麵食小吃', rating: null,
     address: '台南市善化區大成路358號',
@@ -327,12 +545,26 @@ const STORES = [
     hoursText: '每天 11:00–14:00、17:00–21:00',
     hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '藥膳麻油排骨', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路392之1號',
+    dishes: ['藥膳麻油雞'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週六、日 16:45–23:00，週一至五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['六日', '16:45-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '狀元李虱目魚（善化店）', type: '麵食小吃', rating: null,
     address: '台南市善化區大成路410號',
     dishes: ['虱目魚料理'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 11:00–21:00',
+    hoursText: '每天 11:00–21:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '胡舍麵店', type: '麵食小吃', rating: null,
+    address: '台南市善化區建國路62號',
+    dishes: ['酸白菜鮮肉麵', '打拋豬拌麵', '花雕嗆豬麵'], order: null,
+    price: '約 $120', priceMin: 120, priceMax: 120,
+    hoursText: '週二至日 11:00–14:15、17:00–20:45，週一休', hoursNote: '營業時間是約 7 年前的資料，可能有變',
+    hours: [['二三四五六日', '11:00-14:15,17:00-20:45']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '福慧臭豆腐', type: '麵食小吃', meals: ['tea', 'dinner'], rating: null,
     address: '台南市善化區忠孝路16號對面',
@@ -348,12 +580,68 @@ const STORES = [
     hoursText: '週一至五 16:30–20:00；週日 11:00–14:30，週六休',
     hours: [['一二三四五', '16:30-20:00'], ['日', '11:00-14:30']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '連長小吃店', type: '麵食小吃', rating: null,
+    address: '台南市善化區文昌路119號',
+    dishes: ['半筋半肉牛肉麵', '芥蘭炒牛肉'], order: null,
+    price: '$1–200', priceMin: 1, priceMax: 200,
+    hoursText: '週一至五 10:00–14:00、17:00–20:00，週六、日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '品軒牛肉麵食館', type: '麵食小吃', rating: null,
+    address: '台南市善化區文昌路3之3號',
+    dishes: ['牛肉麵', '牛乾拌', '紅油抄手'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:00–14:00、17:00–20:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六', '11:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '隱麵寓所', type: '麵食小吃', rating: null,
+    address: '台南市善化區民生路143號',
+    dishes: ['牛肉麵', '肉燥飯', '鮮蝦雲吞湯麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、16:30–20:30', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-14:00,16:30-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '台東牛肉麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區永福路157號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 11:00–14:00，週一、日休', hoursNote: '營業時間由朋友提供，沒有其他來源可以核對',
+    hours: [['二三四五六', '11:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '心裡麵yakitori', type: '麵食小吃', rating: null,
+    address: '台南市善化區進學路8號',
+    dishes: ['中華拉麵', '丼飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:00–13:00、16:30–20:00，週日休', hoursNote: '營業時間來源沒寫日期；另有不定休',
+    hours: [['一二三四五六', '11:00-13:00,16:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '喬月', type: '便當自助餐', rating: null,
     address: '台南市善化區三民路43之1號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週一、二、四至日 11:00–13:30、17:00–19:30；週三 11:30–13:30、17:00–19:30',
     hours: [['一二四五六日', '11:00-13:30,17:00-19:30'], ['三', '11:30-13:30,17:00-19:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八廚職人弁當', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路319號',
+    dishes: ['照燒雞腿弁当', '招牌燒肉弁当', '蜜汁雞排弁当'], order: null,
+    price: '$99–135', priceMin: 99, priceMax: 135,
+    hoursText: '每天 10:30–20:00', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '10:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '一品炊美食專賣店', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路412號',
+    dishes: ['牛肉飯', '炸雞腿飯', '香煎魚肚飯'], order: null,
+    price: '$85–140', priceMin: 85, priceMax: 140,
+    hoursText: '週一至六 10:30–13:30，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五六', '10:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '悟饕池上飯包', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路53號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–13:45、16:30–19:45；週六 10:30–13:45，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '10:30-13:45,16:30-19:45'], ['六', '10:30-13:45']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '未盒 原型餐盒', type: '便當自助餐', rating: null,
     address: '台南市善化區中正路348號',
@@ -369,12 +657,61 @@ const STORES = [
     hoursText: '週一、二、四至日 10:30–13:30、16:30–19:30，週三休',
     hours: [['一二四五六日', '10:30-13:30,16:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '百陞雞腿飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區光明路26號',
+    dishes: ['雞腿飯', '雞排'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '每天 09:00–13:30、16:00–19:30', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六日', '09:00-13:30,16:00-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '日煦中式餐盒', type: '便當自助餐', rating: null,
+    address: '台南市善化區文昌路4之7號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六 10:00–14:00；週五 10:00–14:00、16:30–19:00，週日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四六', '10:00-14:00'], ['五', '10:00-14:00,16:30-19:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '王記排骨飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區文賢街10號',
+    dishes: ['排骨飯', '爌肉飯', '三杯雞便當'], order: '外送專線 06-5810705',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 11:00–13:30、16:30–21:00；週六 11:00–13:30、16:00–21:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-13:30,16:30-21:00'], ['六', '11:00-13:30,16:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '灶腳豬腳飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區民權路258號',
+    dishes: ['腿庫飯', '豬腳飯', '親子丼'], order: '電話預訂 06-5830001',
+    price: '$110–120', priceMin: 110, priceMax: 120,
+    hoursText: '週一、三至五 11:30–13:30、16:30–19:30；週二、六 11:30–13:30，週日休（售完為止）', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五', '11:30-13:30,16:30-19:30'], ['二六', '11:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '葉師父燒烤便當', type: '便當自助餐', rating: null,
+    address: '台南市善化區民生路276號',
+    dishes: ['炸雞腿', '烤雞腿', '日式燒肉'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–14:00、16:30–19:30；週六、日 10:00–14:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '10:00-14:00,16:30-19:30'], ['六日', '10:00-14:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '輕營健康餐', type: '便當自助餐', rating: null,
     address: '台南市善化區進學路30號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週一至四 11:00–13:30、17:00–19:00；週五 11:00–13:30，週六、日休',
     hours: [['一二三四', '11:00-13:30,17:00-19:00'], ['五', '11:00-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '東池池上飯包', type: '便當自助餐', rating: null,
+    address: '台南市善化區青年路156號',
+    dishes: ['香雞排飯包', '排骨飯包'], order: null,
+    price: '$80–85', priceMin: 80, priceMax: 85,
+    hoursText: '週一至五 09:30–19:00；週六 09:30–13:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '09:30-19:00'], ['六', '09:30-13:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '三媽臭臭鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區中山路121號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–14:00、16:30–22:30，週二休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-14:00,16:30-22:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '鍋就好（善化店）', type: '火鍋', rating: null,
     address: '台南市善化區中山路570之4號',
@@ -390,12 +727,26 @@ const STORES = [
     hoursText: '週二至五 17:00–24:00；週六、日 11:30–20:00，週一休',
     hours: [['二三四五', '17:00-24:00'], ['六日', '11:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '億品鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區光明路49號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–22:00', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '錢樂日式涮涮鍋', type: '火鍋', rating: null,
     address: '台南市善化區光明路76、78號',
     dishes: ['麻辣火鍋', '特選肉盤', '海鮮盤'], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週一、三至五 11:00–22:00；週六、日 11:00–23:00，週二休',
     hours: [['一三四五', '11:00-22:00'], ['六日', '11:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '蝦霸紅蟳薑母鴨（釣蝦場）', type: '火鍋', rating: null,
+    address: '台南市善化區建國路18號',
+    dishes: ['紅蟳薑母鴨', '薑母鴨'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四至日 16:00–23:00，週三休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 11 月）；週三的營業時間來源疑似寫錯，沒有列入',
+    hours: [['一二四五六日', '16:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '正老林羊肉爐（善化店）', type: '火鍋', rating: null,
     address: '台南市善化區忠孝路1之2號',
@@ -404,6 +755,69 @@ const STORES = [
     hoursText: '週一至五 17:00–22:30；週六、日 12:00–22:30',
     hours: [['一二三四五', '17:00-22:30'], ['六日', '12:00-22:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '饗翻天平價小火鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區文昌路80號',
+    dishes: ['龍骨原味鍋', '大腸臭臭鍋'], order: null,
+    price: '$170–190', priceMin: 170, priceMax: 190,
+    hoursText: '週一至五 11:00–14:00、17:00–21:30；週六、日 11:00–21:30',
+    hours: [['一二三四五', '11:00-14:00,17:00-21:30'], ['六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '四季溫體牛肉火鍋', type: '火鍋', rating: null,
+    address: '台南市善化區文昌路8之6號',
+    dishes: ['溫體牛肉火鍋'], order: '電話訂位 06-5810665',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 17:30–22:30；週六 11:30–14:30、17:30–22:30；週日 11:30–14:30、17:30–21:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '17:30-22:30'], ['六', '11:30-14:30,17:30-22:30'], ['日', '11:30-14:30,17:30-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麻辣天后炒香鍋', type: '火鍋', rating: null,
+    address: '台南市善化區民權路248號',
+    dishes: ['麻辣香鍋'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 16:30–22:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變；週一開店時間原文疑似寫錯，比照其他天',
+    hours: [['一二三四五六', '16:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '上海灘鍋物海鱻館', type: '火鍋', rating: null,
+    address: '台南市善化區民權路98號',
+    dishes: [], order: '電話預約 06-5854241',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 17:00–23:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['一二三四五六', '17:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '好口福石頭火鍋', type: '火鍋', rating: null,
+    address: '台南市善化區民生路359號',
+    dishes: ['牛肉鍋', '海鮮鍋'], order: null,
+    price: '$200–250', priceMin: 200, priceMax: 250,
+    hoursText: '每天 15:30–23:00', hoursNote: '營業時間是約 8 年前的資料，可能有變',
+    hours: [['一二三四五六日', '15:30-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '順福溫體牛肉火鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區青年路190號',
+    dishes: ['招牌牛肉湯', '醬爆牛舌', '滑蛋牛肉蓋飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–21:00，週一休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '二姐炸雞（善化店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路124號',
+    dishes: ['台式香雞排', '卡滋雞腿'], order: null,
+    price: '$30–55', priceMin: 30, priceMax: 55,
+    hoursText: '每天 10:00–21:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）；營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '楊氏鹹酥雞', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路185號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六、日 14:45–24:00，週五休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四六日', '14:45-24:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '伊達炭火燒肉', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路231之6號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 18:00–23:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '18:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '八方緣櫻桃烤鴨庄', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路312號',
     dishes: ['櫻桃烤鴨潛艇堡', '波克烤豬潛艇堡', '櫻桃鴨切盤'], order: null,
@@ -411,25 +825,39 @@ const STORES = [
     hoursText: '週一至五 10:30–21:00；週六、日 10:00–21:00',
     hours: [['一二三四五', '10:30-21:00'], ['六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '潮味決（湯滷專門店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路320之2號',
+    dishes: ['湯滷合作套餐', '胖打熊貓豆腐套餐', '健人最愛多纖高蛋白套餐'], order: null,
+    price: '$185–275', priceMin: 185, priceMax: 275,
+    hoursText: '每天 11:00–21:00、22:00–隔天 00:30', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-21:00,22:00-24:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '雞多汁', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路355之3號',
+    dishes: ['炸雞'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 13:30–19:30，週二休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六日', '13:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '美女與野獸雞排（善化總店）', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路377號',
     dishes: ['野獸雞排', '美女雞排（檸檬）', '雞貢丸'], order: null,
     price: '$40–99', priceMin: 40, priceMax: 99,
-    hoursText: '週一至四 14:30–22:30；週五 14:30–22:00；週六 15:30–22:00，週日休',
+    hoursText: '週一至四 14:30–22:30；週五 14:30–22:00；週六 15:30–22:00，週日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['一二三四', '14:30-22:30'], ['五', '14:30-22:00'], ['六', '15:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '焱炸雞（善化店）', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路409號',
     dishes: ['脆皮雞排', '香雞排', '咔拉雞腿'], order: null,
     price: '$55–90', priceMin: 55, priceMax: 90,
-    hoursText: '週一至三、五、日 12:00–20:00；週四 12:00–21:00；週六 12:00–20:30',
+    hoursText: '週一至三、五、日 12:00–20:00；週四 12:00–21:00；週六 12:00–20:30', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三五日', '12:00-20:00'], ['四', '12:00-21:00'], ['六', '12:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '呷知味', type: '燒烤炸物滷味', meals: ['tea'], rating: null,
     address: '台南市善化區中山路429號',
     dishes: ['特醬黑輪', '米血', '甜不辣'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 11:00–18:30',
+    hoursText: '每天 11:00–18:30', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['一二三四五六日', '11:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '舞奇雞善化店', type: '燒烤炸物滷味', rating: null,
@@ -443,8 +871,15 @@ const STORES = [
     address: '台南市善化區中華路173號',
     dishes: ['雞肉捲', '雞屁股', '雞腿'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至四 17:00–22:45；週五、六 17:00–23:30，週日休',
+    hoursText: '週一至四 17:00–22:45；週五、六 17:00–23:30，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四', '17:00-22:45'], ['五六', '17:00-23:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '阿力香雞排', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區大同路250號旁',
+    dishes: ['香雞排'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 16:00–24:00，週二休', hoursNote: '營業時間是約 2 年前的資料，可能有變；打烊時間原文疑似寫錯，解讀為午夜',
+    hours: [['一三四五六日', '16:00-24:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '台灣第一家鹽酥雞', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區大同路373號',
@@ -464,7 +899,7 @@ const STORES = [
     address: '台南市善化區建國路145號',
     dishes: ['炸雞肉丸', '甜不辣'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週二至六 14:00–22:00，週一、日休',
+    hoursText: '週二至六 14:00–22:00，週一、日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['二三四五六', '14:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '雞優股烤雞（善化饅仔店）', type: '燒烤炸物滷味', rating: null,
@@ -502,12 +937,61 @@ const STORES = [
     hoursText: '週一至五 15:30–21:00；週六 15:00–21:00，週日休',
     hours: [['一二三四五', '15:30-21:00'], ['六', '15:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '港仔厨房', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路207號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–21:00，週一休', hoursNote: '營業時間來源沒寫日期，下午可能休息',
+    hours: [['二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '玉禾田越南美食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路46號',
+    dishes: ['牛肉河粉', '炸春捲', '涼拌木瓜絲'], order: null,
+    price: '$60–100', priceMin: 60, priceMax: 100,
+    hoursText: '週一至五 10:00–14:00；週六、日 10:00–20:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:00'], ['六日', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '千代婆婆', type: '日韓異國料理', rating: null,
     address: '台南市善化區中山路510號',
     dishes: ['低溫烹調豚梅花豬排'], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週二至日 11:00–14:00、17:00–21:00，週一休',
     hours: [['二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '万滋商店（醬煎豬排）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路540之1號',
+    dishes: ['醬燒厚切煎豬排', '生薑燒豬排', '咖哩豬排'], order: null,
+    price: '$300–360', priceMin: 300, priceMax: 360,
+    hoursText: '週一、二、四至日 11:00–14:00、17:00–21:00，週三休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '爭鮮PLUS（善化店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中正路363號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:30', hoursNote: '營業時間取自搜尋摘要，來源沒寫公休日',
+    hours: [['一二三四五六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '原型披薩', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中正路517號北側第四間',
+    dishes: ['經典瑪格麗特披薩', '綜合香草嫩雞披薩'], order: '電話或訊息預訂',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週三至日 16:00–21:00，週一、二休', hoursNote: '營業時間是約 6 年前的資料，可能有變；週一是否營業來源沒寫',
+    hours: [['三四五六日', '16:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '媽媽的越南美食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區仁愛路41號',
+    dishes: ['海鮮河粉', '牛肉乾河粉', '脆皮豬'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–14:30、16:30–19:30，週六、日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:30,16:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '海老大叔壽司本舖', type: '日韓異國料理', rating: null,
+    address: '台南市善化區仁愛路51之1號',
+    dishes: ['壽司'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 15:00–19:00，週一休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['二三四五六日', '15:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '大韓名鍋韓式料理（善化信義店）', type: '日韓異國料理', rating: null,
     address: '台南市善化區信義路166號',
@@ -523,12 +1007,26 @@ const STORES = [
     hoursText: '每天 11:00–21:00',
     hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '牛匠太郎（善化店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區和平路184號',
+    dishes: ['雪花牛肉丼', '雪花豚肉丼', '山盛牛肉丼'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '泰味食足', type: '日韓異國料理', rating: null,
     address: '台南市善化區大成路262、266號',
     dishes: ['月亮蝦餅', '打拋豬', '鳳梨炒飯'], order: null,
     price: '$200–400', priceMin: 200, priceMax: 400,
     hoursText: '每天 11:00–14:00、17:00–21:00',
     hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '櫻桃和風洋食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區大成路331號',
+    dishes: ['巨無霸牛排（22oz）', '打拋豬', '泰北咖哩雞腿煲'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–14:00、17:00–21:00，週二休', hoursNote: '營業時間是約 7 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '豚吉屋豚骨拉麵', type: '日韓異國料理', rating: null,
     address: '台南市善化區大成路359號',
@@ -544,6 +1042,76 @@ const STORES = [
     hoursText: '週二至五 11:30–14:30、16:30–21:30；週六、日 12:00–14:30、17:00–22:30，週一休',
     hours: [['二三四五', '11:30-14:30,16:30-21:30'], ['六日', '12:00-14:30,17:00-22:30']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '久丼日式料理', type: '日韓異國料理', rating: null,
+    address: '台南市善化區建國路139號',
+    dishes: ['特盛海景丼飯', '藥燉羊肉鍋', '壽喜燒豬肉'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週三至日 11:00–13:00、17:00–20:00，週一、二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['三四五六日', '11:00-13:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '神武日本拉麵', type: '日韓異國料理', rating: null,
+    address: '台南市善化區建國路140號',
+    dishes: ['火山修羅拉麵', '黃金味增拉麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、17:00–21:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '居久創意壽司', type: '日韓異國料理', rating: null,
+    address: '台南市善化區忠孝路61號',
+    dishes: ['卷卷杯壽司'], order: '僅外帶、外送（粉專簡介）；LINE page.line.me/lpb7051e',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 10:00–20:00，週二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['一三四五六日', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '忞心食堂', type: '日韓異國料理', rating: null,
+    address: '台南市善化區忠孝路8號',
+    dishes: ['打拋豬'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:30–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '11:30-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麵家壹霖丸', type: '日韓異國料理', rating: null,
+    address: '台南市善化區文昌路12號',
+    dishes: ['濃厚白湯拉麵', '清湯拉麵淡儷', '叉燒飯'], order: null,
+    price: '$200–250', priceMin: 200, priceMax: 250,
+    hoursText: '週三至五 17:30–21:00；週六 11:30–14:00、17:30–20:30；週日 11:30–14:00，週一、二休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['三四五', '17:30-21:00'], ['六', '11:30-14:00,17:30-20:30'], ['日', '11:30-14:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'HiDO Curry', type: '日韓異國料理', rating: null,
+    address: '台南市善化區民生路420號',
+    dishes: ['炸豬排咖哩飯', '喀滋豬排丼', '牛丼'], order: null,
+    price: '$83–153', priceMin: 83, priceMax: 153,
+    hoursText: '週一至五 11:00–14:00、16:30–20:30，週六、日休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-14:00,16:30-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '老外的壽司', type: '日韓異國料理', rating: null,
+    address: '台南市善化區興華路319號',
+    dishes: ['炸蝦壽司', '龍蝦沙拉壽司'], order: 'LINE 訂餐（ID 0916768548）、電話',
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週一至五 11:00–13:30、16:30–20:00；週六 10:00–13:00，週日休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '11:00-13:30,16:30-20:00'], ['六', '10:00-13:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '双赫日式拉麵', type: '日韓異國料理', rating: null,
+    address: '台南市善化區進學路12號',
+    dishes: ['雞白湯拉麵', '柚子鹽味拉麵', '辛口雞拉麵'], order: null,
+    price: '約 $200', priceMin: 200, priceMax: 200,
+    hoursText: '週一、二、四至日 11:00–14:00、17:00–20:30，週三休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二四五六日', '11:00-14:00,17:00-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '唯咖喱', type: '日韓異國料理', rating: null,
+    address: '台南市善化區進學路22號',
+    dishes: ['養生雞湯', '咖喱套餐'], order: 'https://lin.ee/KhLOJS3',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五、日 11:00–14:00、17:00–20:00，週六休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五日', '11:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化素食', type: '素食', rating: null,
+    address: '台南市善化區中和街9號',
+    dishes: ['當歸湯', '竹筍素肉', '綜合蔬菜炸物'], order: '可電話訂便當、餐盒；Uber Eats',
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 05:30–13:30', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六日', '05:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '麒珍素食', type: '素食', rating: null,
     address: '台南市善化區中山路304之2號',
     dishes: ['素燥飯', '人蔘蓮子湯', '麻油麵線'], order: null,
@@ -551,12 +1119,33 @@ const STORES = [
     hoursText: '週一至五、日 10:00–13:30、16:00–19:00，週六休',
     hours: [['一二三四五日', '10:00-13:30,16:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '兒本蔬食餐廳（善化店）', type: '素食', rating: null,
+    address: '台南市善化區中華路17號',
+    dishes: ['金黃流蝦燉飯', '黑鑽松露義大利麵', '巴斯克蛋糕'], order: 'https://inline.app/booking/-OJWB1pbOy8Gm9vEDZT8:inline-live-3/-OJWB1xnPYXAGr-M0aCf',
+    price: '約 $450', priceMin: 450, priceMax: 450,
+    hoursText: '每天 11:00–14:30、17:00–21:00', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五六日', '11:00-14:30,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化素食炸炸與杏鮑菇', type: '素食', rating: null,
+    address: '台南市善化區大同路395號',
+    dishes: ['炒飯', '鍋燒意麵', '菇菇大魷魚（串）'], order: null,
+    price: '$30–100', priceMin: 30, priceMax: 100,
+    hoursText: '週一至六 13:00–19:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六', '13:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '萬德福素食鹹酥雞（善化店）', type: '素食', rating: null,
     address: '台南市善化區忠孝路1之3號',
     dishes: ['招牌香G排', '獨家臭G排'], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週二至日 15:30–22:00，週一休',
     hours: [['二三四五六日', '15:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '台灣鯛魚燒（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路127號',
+    dishes: ['杜拜巧克力鯛魚燒'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 13:00–18:00，週六、日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五', '13:00-18:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '雪森菓堂（日式刨冰）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路138號',
@@ -569,8 +1158,22 @@ const STORES = [
     address: '台南市善化區中山路199號',
     dishes: ['招牌凍圓', '仙草凍圓', '芋圓／地瓜圓'], order: null,
     price: '$55–65', priceMin: 55, priceMax: 65,
-    hoursText: '每天 10:00–22:00',
+    hoursText: '每天 10:00–22:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '621 Studio', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路214之1號',
+    dishes: ['靜岡焙茶巴斯克', '小山園抹茶草莓戚風', '草莓伯爵卡士達塔'], order: null,
+    price: '$125–230', priceMin: 125, priceMax: 230,
+    hoursText: '週三至六 12:30–18:30，週一、二、日休', hoursNote: '營業日依 12 月公休表推得，其他月份可能不同',
+    hours: [['三四五六', '12:30-18:30']], holidays: ['2026-12-01', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-20', '2026-12-21', '2026-12-22', '2026-12-27', '2026-12-28', '2026-12-29'], checkedAt: '2026-12-23' },
+
+  { name: '小皮球手作烘焙坊', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路276號',
+    dishes: ['餐包', '吐司', '檸檬塔'], order: null,
+    price: '$35–55', priceMin: 35, priceMax: 55,
+    hoursText: '週一至四、日 12:00–20:30，週五、六休', hoursNote: '營業時間是約 2 年前的資料，公休日是約 5 年前的資料，可能有變',
+    hours: [['一二三四日', '12:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '烘豆匠咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路283之1號',
@@ -579,11 +1182,18 @@ const STORES = [
     hoursText: '週一 09:00–17:00；週二至六 10:00–19:00，週日休',
     hours: [['一', '09:00-17:00'], ['二三四五六', '10:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '甜在心脆皮爆漿紅豆餅', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路377號（4號店）',
+    dishes: ['紅豆餅', '紅豆奶油餅'], order: null,
+    price: '約 $15', priceMin: 15, priceMax: 15,
+    hoursText: '週二至五 10:00–17:00；週六、日 07:00–12:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['二三四五', '10:00-17:00'], ['六日', '07:00-12:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '福興號蘇家百年冰店', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路377號（善化市場店11，入口近中和街）',
     dishes: ['六種配料剉冰', '麵茶冰', '粉粿'], order: null,
     price: '$50–60', priceMin: 50, priceMax: 60,
-    hoursText: '每天 08:30–17:00（售完為止）',
+    hoursText: '每天 08:30–17:00（售完為止）', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四五六日', '08:30-17:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '烏妲咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
@@ -597,14 +1207,28 @@ const STORES = [
     address: '台南市善化區中山路463號',
     dishes: ['德式香腸鬆餅', '藍莓鬆餅', '豆漿咖啡'], order: null,
     price: '$65–95', priceMin: 65, priceMax: 95,
-    hoursText: '每天 07:00–19:00',
+    hoursText: '每天 07:00–19:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六日', '07:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '貝殼小姐雞蛋糕（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路514號',
+    dishes: ['雞蛋糕'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:30–20:00，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['二三四五六日', '11:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '清雅黑砂糖刨冰', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路55號',
+    dishes: ['古早味選料刨冰'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–20:00，週六、日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四五', '10:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '豆先生傳統豆花', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路67號',
     dishes: ['綠豆湯', '手工豆花'], order: null,
     price: '約 $40', priceMin: 40, priceMax: 40,
-    hoursText: '每天 10:00–21:00',
+    hoursText: '每天 10:00–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '路易莎咖啡（台南善化門市）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
@@ -625,7 +1249,7 @@ const STORES = [
     address: '台南市善化區中興路74號',
     dishes: ['剉冰', '湯圓'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 07:00–14:00',
+    hoursText: '每天 07:00–14:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '07:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '92度半咖啡（善化號）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
@@ -663,6 +1287,13 @@ const STORES = [
     hoursText: '週一至四、日 09:30–22:00，週五、六休',
     hours: [['一二三四日', '09:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: 'NAÜN Coffee', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區民族路105號',
+    dishes: ['檸檬千層蛋糕', '巧克力千層蛋糕', '起士冰淇淋可頌鬆餅'], order: null,
+    price: '$90–150', priceMin: 90, priceMax: 150,
+    hoursText: '週一至三、五 09:30–19:00；週六、日 09:30–18:00，週四休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三五', '09:30-19:00'], ['六日', '09:30-18:00']], holidays: ['2026-12-03', '2026-12-10', '2026-12-17', '2026-12-23', '2026-12-24', '2026-12-31'], checkedAt: '2026-12-24' },
+
   { name: '光文茶園', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區民權路267號',
     dishes: ['光文茶'], order: null,
@@ -677,12 +1308,54 @@ const STORES = [
     hoursText: '週一至六 11:00–22:00，週日休',
     hours: [['一二三四五六', '11:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '宇宙光咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區進學路2號',
+    dishes: ['Espresso'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至四 09:00–16:00；週五至日 09:00–17:00，週一休',
+    hours: [['二三四', '09:00-16:00'], ['五六日', '09:00-17:00']], holidays: ['2026-12-26~2026-12-28'], checkedAt: '2026-12-23' },
+
+  { name: '焗滋香披薩店', type: '餐廳', rating: null,
+    address: '台南市善化區中山路241號',
+    dishes: ['豪華總匯披薩', '和風章魚燒披薩', '茄汁肉醬焗烤飯／麵'], order: null,
+    price: '$80–190', priceMin: 80, priceMax: 190,
+    hoursText: '週三至五 10:30–13:00、15:30–20:00；週六 10:00–20:00，週一、二、日休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['三四五', '10:30-13:00,15:30-20:00'], ['六', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '達美樂披薩（善化南科店）', type: '餐廳', rating: null,
+    address: '台南市善化區中山路281之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、日 11:00–21:00；週五、六 11:00–22:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四日', '11:00-21:00'], ['五六', '11:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '317熱炒', type: '餐廳', rating: null,
+    address: '台南市善化區中山路317號',
+    dishes: ['海鮮炒麵', '蝦仁蛋炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六、日 11:00–14:00、16:30–21:30，週五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四六日', '11:00-14:00,16:30-21:30']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '吉品鐵板燒（善化店）', type: '餐廳', rating: null,
     address: '台南市善化區中山路570之13號',
     dishes: ['菲力', '梅花豬', '香煎比目魚'], order: null,
     price: '$180–270', priceMin: 180, priceMax: 270,
     hoursText: '每天 11:00–15:30、16:30–21:30',
     hours: [['一二三四五六日', '11:00-15:30,16:30-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '後頭厝', type: '餐廳', rating: null,
+    address: '台南市善化區中山路571號',
+    dishes: ['泰式椒麻雞', '一品松坂肉', '櫻花蝦炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 17:30–22:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 3 月）；營業時間是約 9 年前的資料，可能有變',
+    hours: [['一二三四五六日', '17:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '板塊牛排（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區中正路383號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:30', hoursNote: '營業時間取自搜尋摘要，日期不明',
+    hours: [['一二三四五六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '宸上熱炒', type: '餐廳', rating: null,
     address: '台南市善化區中正路393號',
@@ -740,6 +1413,13 @@ const STORES = [
     hoursText: '週一至五 11:00–14:30、17:00–21:00；週六、日 11:00–15:00、17:00–21:00',
     hours: [['一二三四五', '11:00-14:30,17:00-21:00'], ['六日', '11:00-15:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '三鮮台海鮮平價料理', type: '餐廳', rating: null,
+    address: '台南市善化區光復路810號',
+    dishes: ['合菜'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三、四、六、日 17:00–21:00；週二 11:00–14:00、17:00–21:00；週五 11:00–23:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['一三四六日', '17:00-21:00'], ['二', '11:00-14:00,17:00-21:00'], ['五', '11:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: 'MEGOPUN Hamburger', type: '餐廳', rating: null,
     address: '台南市善化區大同路130號',
     dishes: ['手作美式漢堡', '和牛吐司套餐', '豬肉瑪芬蛋堡'], order: null,
@@ -761,6 +1441,13 @@ const STORES = [
     hoursText: '週一至六 11:00–14:00、17:00–21:00，週日休',
     hours: [['一二三四五六', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '阿美小吃部無菜單古早味', type: '餐廳', rating: null,
+    address: '台南市善化區建國路178號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 10:30–14:30，週日休',
+    hours: [['一二三四五六', '10:30-14:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: 'Collage咖樂聚（善化店）', type: '餐廳', rating: null,
     address: '台南市善化區建國路339號',
     dishes: [], order: null,
@@ -772,7 +1459,7 @@ const STORES = [
     address: '台南市善化區文昌路31號',
     dishes: ['非裔飛天豬早午餐盤', '經典法式油封鴨'], order: null,
     price: '$200–400', priceMin: 200, priceMax: 400,
-    hoursText: '週二至日 10:00–22:00，週一休',
+    hoursText: '週二至日 10:00–22:00，週一休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '阿根廷牛排館', type: '餐廳', rating: null,
@@ -782,11 +1469,46 @@ const STORES = [
     hoursText: '週三至五 11:00–13:00、17:30–20:00；週六、日 11:00–13:00、17:00–20:00，週一、二休',
     hours: [['三四五', '11:00-13:00,17:30-20:00'], ['六日', '11:00-13:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
+  { name: '斗室食所', type: '餐廳', rating: null,
+    address: '台南市善化區民權路37號',
+    dishes: ['紅茶漬雞腿冷盤'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 18:00–隔天 01:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五六', '18:00-25:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '思犇牛排（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區民權路98之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一 11:00–21:00；週三至日 11:00–14:00、17:00–21:00，週二休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一', '11:00-21:00'], ['三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'CC麻辣館', type: '餐廳', rating: null,
+    address: '台南市善化區民生路286號',
+    dishes: ['酸辣粉', '燃麵', '乾鍋'], order: null,
+    price: '約 $200', priceMin: 200, priceMax: 200,
+    hoursText: '週一至五 11:00–14:00、16:50–20:30；週六 11:30–14:30、16:50–20:30，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-14:00,16:50-20:30'], ['六', '11:30-14:30,16:50-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化大吉利來客多牛排', type: '餐廳', rating: null,
+    address: '台南市善化區民生路403號',
+    dishes: ['厚片豬排'], order: null,
+    price: '$130–370', priceMin: 130, priceMax: 370,
+    hoursText: '每天 17:00–21:00', hoursNote: '來源沒寫公休日，中午是否營業請先確認',
+    hours: [['一二三四五六日', '17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '新萬香餐廳', type: '餐廳', rating: null,
+    address: '台南市善化區民生路432號',
+    dishes: ['白鯧魚米粉', '醉蝦'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、17:00–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '洋食堂', type: '餐廳', rating: null,
     address: '台南市善化區興農路10號',
     dishes: ['西式排餐', '健康餐盒', '菜粿（節令預訂）'], order: '電話 06-581-5257',
     price: '約 $400', priceMin: 400, priceMax: 400,
-    hoursText: '每天 11:00–14:00',
+    hoursText: '每天 11:00–14:00', hoursNote: '近期貼文多為預購和餐盒，內用請先詢問',
     hours: [['一二三四五六日', '11:00-14:00']], holidays: [], checkedAt: '2026-12-24' },
   /* ==== BUILD:END ==== */
 ];
@@ -882,6 +1604,7 @@ const STORES = [
   .status-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid #FFEBD6; font-size: 14px; }
   .status-list .nm { font-weight: 700; font-size: 15px; }
   .status-list .hr { color: var(--muted); font-size: 13px; margin-top: 2px; }
+  .status-list .old { color: #8A5A00; font-size: 12px; margin-top: 2px; line-height: 1.4; }
   .badge { flex: none; display: inline-block; min-width: 64px; text-align: center; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 800; color: #fff; }
   .badge.open { background: #2A9D8F; }
   .badge.rest { background: #F4A261; }
@@ -915,6 +1638,8 @@ const STORES = [
   .btn-go { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 4px 12px rgba(230, 57, 70, .35); }
   .btn-again { background: #FFF1E0; color: #A0522D; }
   .btn-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
+  .r-old { margin: 10px 0 2px; font-size: 13px; color: #7A4F00; background: #FFF6D6; border-radius: 10px; padding: 8px 10px; line-height: 1.5; }
+  .r-old[hidden] { display: none; }
   .r-note { margin: 10px 0 2px; font-size: 13px; color: #B5452B; background: #FFF4EE; border-radius: 10px; padding: 8px 10px; line-height: 1.5; }
 
   .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(30px); background: rgba(90, 46, 14, .92); color: #fff; padding: 12px 20px; border-radius: 999px; font-size: 15px; font-weight: 700; opacity: 0; transition: .3s; z-index: 70; pointer-events: none; white-space: nowrap; }
@@ -1006,6 +1731,7 @@ const STORES = [
   <p class="foot"><a class="foot-report" id="footReport" href="#" target="_blank" rel="noopener" hidden>📝 回報新店／歇業／時間有誤</a><br>
     原有 28 間：Google 地圖資料，2026/12/22 查詢<br>
     新增店家：店家粉專、品牌官網、食記等公開資料，2026/12/23–24 查證<br>
+    標 ⚠️ 的店：營業時間較舊，或不確定是否還在營業，出發前請先確認<br>
     找店來源：財政部稅籍登記、食藥署食品業者登錄（政府資料開放授權條款）、<a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a>、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><br>
     臨時公休以 Google 地圖為準</p>
 </div>
@@ -1026,6 +1752,7 @@ const STORES = [
       <div><dt>每人價位</dt><dd id="rPrice"></dd></div>
       <div><dt>今天營業</dt><dd id="rHours"></dd></div>
     </dl>
+    <p class="r-old" id="rNote" hidden></p>
     <a class="btn btn-map" id="rMap" href="#" target="_blank" rel="noopener">📍 Google 地圖確認營業</a>
     <p class="r-note">⚠️ 臨時公休以 Google 地圖為準，出發前請點上方按鈕確認</p>
     <div class="btn-row">
@@ -1288,7 +2015,7 @@ const STORES = [
     const rows = listed.map(s => ({ s, info: dayInfo(s, now) }))
       .sort((a, b) => order[a.info.cls] - order[b.info.cls]);
     $('#statusList').innerHTML = rows.map(({ s, info }) =>
-      `<li><span class="badge ${info.cls}">${info.status}</span><div><div class="nm">${esc(s.name)}</div><div class="hr">${esc(info.hoursStr)}${info.detail ? '｜' + esc(info.detail) : ''}</div></div></li>`
+      `<li><span class="badge ${info.cls}">${info.status}</span><div><div class="nm">${esc(s.name)}</div><div class="hr">${esc(info.hoursStr)}${info.detail ? '｜' + esc(info.detail) : ''}</div>${s.hoursNote ? `<div class="old">⚠️ ${esc(s.hoursNote)}</div>` : ''}</div></li>`
     ).join('');
   }
 
@@ -1465,6 +2192,8 @@ const STORES = [
     setRow('#rOrder', s.order && esc(s.order));
     setRow('#rPrice', s.price && esc(s.price));
     $('#rHours').textContent = info.hoursStr + (info.detail ? `（${info.detail}）` : '');
+    $('#rNote').textContent = s.hoursNote ? '⚠️ ' + s.hoursNote : '';
+    $('#rNote').hidden = !s.hoursNote;
     $('#rMap').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' ' + (s.address || '台南善化'));
     const ov = $('#overlay');
     ov.classList.remove('show'); void ov.offsetWidth; ov.classList.add('show');
