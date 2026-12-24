@@ -381,9 +381,9 @@
   ],
   "hoursText": "週一至五 17:00–22:30，週六日 12:00–22:30",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$550–590",
+  "priceMin": 550,
+  "priceMax": 590,
   "dishes": [
    "羊肋排",
    "羊大骨",
@@ -424,13 +424,20 @@
     "url": "https://www.facebook.com/509432422244318",
     "date": "2026-10-21",
     "note": "店家貼文公告 10/24 起的營業時間"
+   },
+   {
+    "field": "price",
+    "url": "https://travel.yam.com/article/134600",
+    "date": null,
+    "note": "大雅店 550 元、苓雅店 590 元"
    }
   ],
   "issues": [
    "營業時間只有約兩年前的影片說明（僅搜尋摘要、未打開），粉專無時間欄，建議覆核",
    "查無善化店價位（其他分店 590 元未採用）",
    "主對話：Opus 抽查：店家 2026-10-21 貼文公告 10/24 起改為此時間"
-  ]
+  ],
+  "priceNote": "其他分店的吃到飽價位"
  },
  {
   "name": "手握幸福烘焙坊",

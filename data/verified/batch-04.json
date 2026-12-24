@@ -131,9 +131,9 @@
   ],
   "hoursText": "每日 10:30–20:30",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$70–180",
+  "priceMin": 70,
+  "priceMax": 180,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -170,6 +170,12 @@
     "url": "https://www.8way.com.tw/store",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://www.cashfeel.com.tw/article/%E5%85%AB%E6%96%B9%E9%9B%B2%E9%9B%86-%E5%85%AB%E6%96%B9%E9%9B%B2%E9%9B%86%E8%8F%9C%E5%96%AE-%E9%BB%9E%E9%A4%90",
+    "date": null,
+    "note": "鍋貼每顆 7 元，湯麵 105–178 元"
    }
   ],
   "issues": [
@@ -178,7 +184,8 @@
    "菜色與價位無本店來源；官網抓取回 403",
    "同名不同址：善化大成店（大成路332號）",
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "品牌參考價，2026 年"
  },
  {
   "name": "太記麻糬",
@@ -230,8 +237,17 @@
   "village": "東關里",
   "type": "早餐",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "二三四五",
+    "05:00-11:30"
+   ],
+   [
+    "六日",
+    "06:00-11:00"
+   ]
+  ],
+  "hoursText": "週二至五 05:00–11:30；週六、日 06:00–11:00，週一休",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -241,7 +257,7 @@
   "rating": null,
   "phone": "06-581-0568",
   "status": "B",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -266,6 +282,12 @@
     "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/126798/",
     "date": "2023-09-21",
     "note": "名錄頁；星期二 05:00–09:00"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E5%AE%B6%E5%A5%BD%E6%97%A9%E9%A4%90%E5%BA%97%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF377%E8%99%9F%EF%BC%88%E5%BA%975%EF%BC%89",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -284,7 +306,8 @@
    ]
   ],
   "oldHoursNote": "名錄頁，2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/126798/",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 3 年前的資料，可能有變"
+  "hoursLabel": "不確定是否還在營業（最近查到的評論約 11 個月前）",
+  "unsure": true
  },
  {
   "name": "美女與野獸雞排善化總店",

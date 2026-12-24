@@ -366,8 +366,13 @@
   "village": "光文里",
   "type": "燒烤炸物滷味",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "二三四五六日",
+    "18:00-23:00"
+   ]
+  ],
+  "hoursText": "週二至日 18:00–23:00，週一休",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -376,8 +381,8 @@
   "order": null,
   "rating": null,
   "phone": "06-583-8877",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -402,6 +407,18 @@
     "url": "https://blog.footinder.app/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80-2/%E5%8F%B0%E5%8D%97%E5%B8%82-%E5%96%84%E5%8C%96%E5%8D%80-%E4%BC%8A%E9%81%94%E7%82%AD%E7%81%AB%E7%87%92%E8%82%89/",
     "date": "2023-09-13",
     "note": "名錄頁；星期二 18:00–23:00"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%81%94%E7%82%AD%E7%81%AB%E7%87%92%E8%82%89%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF231%E4%B9%8B6%E8%99%9F",
+    "date": "2026-11-25",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 個月前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%BC%8A%E9%81%94%E7%82%AD%E7%81%AB%E7%87%92%E8%82%89%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF231%E4%B9%8B6%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -417,7 +434,7 @@
    ]
   ],
   "oldHoursNote": "名錄頁，2023-09-13 https://blog.footinder.app/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80-2/%E5%8F%B0%E5%8D%97%E5%B8%82-%E5%96%84%E5%8C%96%E5%8D%80-%E4%BC%8A%E9%81%94%E7%82%AD%E7%81%AB%E7%87%92%E8%82%89/",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 3 年前的資料，可能有變"
+  "hoursLabel": null
  },
  {
   "name": "道口麵食館",
@@ -631,10 +648,10 @@
   "hours": [
    [
     "一二三四五六",
-    "10:00-14:00,16:00-20:00"
+    "10:30-14:00,16:00-20:00"
    ]
   ],
-  "hoursText": "週一至六 10:00–14:00、16:00–20:00，週日休",
+  "hoursText": "週一至六 10:30–14:00、16:00–20:00，週日休",
   "holidays": [],
   "price": "$40–75",
   "priceMin": 40,
@@ -647,8 +664,8 @@
   "order": null,
   "rating": null,
   "phone": "06-583-1827",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -673,6 +690,18 @@
     "url": "https://www.facebook.com/photo/?fbid=772305868236563&set=a.477987794335040",
     "date": "2023-09-11",
     "note": "粉專菜單圖：飯與便當 $40–75"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%96%84%E5%8C%96%E5%98%89%E7%BE%A9%E6%AD%A3%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF261%E8%99%9F",
+    "date": "2026-07-25",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，5 個月前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%96%84%E5%8C%96%E5%98%89%E7%BE%A9%E6%AD%A3%E7%81%AB%E9%9B%9E%E8%82%89%E9%A3%AF%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF261%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -681,7 +710,7 @@
    "清單標示稅籍營業，但最新活動約 10 個月前，未達 A",
    "舊資料衝突：2019 年食記寫隔週休週日"
   ],
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）"
+  "hoursLabel": null
  },
  {
   "name": "一品炊美食專賣店",

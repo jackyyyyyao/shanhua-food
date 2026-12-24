@@ -222,8 +222,13 @@
   "village": "東關里",
   "type": "麵食小吃",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一三四五六日",
+    "10:30-21:30"
+   ]
+  ],
+  "hoursText": "週一、三至日 10:30–21:30，週二休",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -235,7 +240,7 @@
   "rating": null,
   "phone": "06-581-1439",
   "status": "B",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -248,6 +253,12 @@
     "url": "https://tinachiang0824.pixnet.net/blog/post/557182246-%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96|%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5-%E5%96%84%E5%8C%96%E5%8D%80%E7%9A%84%E9%8A%85%E6%9D%BF%E7%BE%8E%E9%A3%9F!!!",
     "date": "2021-04-20",
     "note": "食記；1100-2400(週二休)"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E6%AD%A3%E8%B7%AF525%E4%B9%8B4%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -265,7 +276,8 @@
    ]
   ],
   "oldHoursNote": "食記，2021-04-20 https://tinachiang0824.pixnet.net/blog/post/557182246-%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96|%E9%98%BF%E6%98%8C%E6%84%8F%E9%BA%B5-%E5%96%84%E5%8C%96%E5%8D%80%E7%9A%84%E9%8A%85%E6%9D%BF%E7%BE%8E%E9%A3%9F!!!",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 6 年前的資料，可能有變"
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 6 月）",
+  "unsure": true
  },
  {
   "name": "黃記肉圓",

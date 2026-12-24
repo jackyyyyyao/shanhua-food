@@ -314,8 +314,13 @@
   "village": "文正里",
   "type": "餐廳",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-14:00,17:00-21:30"
+   ]
+  ],
+  "hoursText": "每天 11:00–14:00、17:00–21:30",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -326,8 +331,8 @@
   "order": null,
   "rating": null,
   "phone": "06-5814592",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -346,6 +351,18 @@
     "url": "https://www.facebook.com/samsunsets/",
     "date": "2026-05-26",
     "note": "粉專簡介"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E9%AE%AE%E5%8F%B0%E6%B5%B7%E9%AE%AE%E5%B9%B3%E5%83%B9%E6%96%99%E7%90%86%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF810%E8%99%9F",
+    "date": "2026-12-11",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，2 週前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%89%E9%AE%AE%E5%8F%B0%E6%B5%B7%E9%AE%AE%E5%B9%B3%E5%83%B9%E6%96%99%E7%90%86%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF810%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -368,7 +385,7 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，約5年前更新 https://www.facebook.com/samsunsets/",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 5 年前的資料，可能有變"
+  "hoursLabel": null
  },
  {
   "name": "參吧 × Giacomo 選物",
@@ -554,9 +571,9 @@
   ],
   "hoursText": "週一、三、四、五 11:00–22:00，週六日 11:00–23:00，週二休",
   "holidays": [],
-  "price": "低消$250／位",
+  "price": "約 $250",
   "priceMin": 250,
-  "priceMax": null,
+  "priceMax": 250,
   "dishes": [
    "麻辣火鍋",
    "特選肉盤",
@@ -604,7 +621,8 @@
    "粉專地址只寫78號，清單為76、78號"
   ],
   "oldHours": null,
-  "oldHoursNote": null
+  "oldHoursNote": null,
+  "priceNote": "低消"
  },
  {
   "name": "牛匠太郎 直火炙燒丼飯（台南善化店）",
@@ -612,8 +630,13 @@
   "village": "光文里",
   "type": "日韓異國料理",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四五六日",
+    "11:00-20:45"
+   ]
+  ],
+  "hoursText": "每天 11:00–20:45",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -626,8 +649,8 @@
   "order": null,
   "rating": null,
   "phone": "06-5832523",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -658,6 +681,18 @@
     "url": "https://www.instagram.com/_shanhua_gyuu_sho_tarou_/",
     "date": null,
     "note": "2026春假活動圖（4/3–4/6）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E7%89%9B%E5%8C%A0%E5%A4%AA%E9%83%8E%20%E7%9B%B4%E7%81%AB%E7%82%99%E7%87%92%E4%B8%BC%E9%A3%AF%EF%BC%88%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96%E5%BA%97%EF%BC%89%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF184%E8%99%9F",
+    "date": "2026-12-18",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 週前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E7%89%9B%E5%8C%A0%E5%A4%AA%E9%83%8E%20%E7%9B%B4%E7%81%AB%E7%82%99%E7%87%92%E4%B8%BC%E9%A3%AF%EF%BC%88%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96%E5%BA%97%EF%BC%89%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%92%8C%E5%B9%B3%E8%B7%AF184%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -673,7 +708,7 @@
    ]
   ],
   "oldHoursNote": "來源沒寫公休日；IG 簡介無更新時間 https://www.instagram.com/_shanhua_gyuu_sho_tarou_/",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 4 月）；來源沒寫公休日，出發前請確認"
+  "hoursLabel": null
  },
  {
   "name": "日十。善化店",

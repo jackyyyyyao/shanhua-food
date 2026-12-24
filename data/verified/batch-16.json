@@ -409,12 +409,17 @@
   "village": "文正里",
   "type": "餐廳",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四五六日",
+    "18:00-22:00"
+   ]
+  ],
+  "hoursText": "每天 18:00–22:00",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$200–400",
+  "priceMin": 200,
+  "priceMax": 400,
   "dishes": [
    "泰式椒麻雞",
    "一品松坂肉",
@@ -423,8 +428,8 @@
   "order": null,
   "rating": null,
   "phone": "06-581-3837",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "oldHours": [
    [
     "一二三四五六日",
@@ -462,6 +467,24 @@
     "url": "https://smith1113422.pixnet.net/blog/posts/9463037786",
     "date": "2018-05-12",
     "note": "食記；PM:17:30~PM:22:00"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%8C%E9%A0%AD%E5%8E%9D%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF571%E8%99%9F",
+    "date": "2026-11-25",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 個月前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%BE%8C%E9%A0%AD%E5%8E%9D%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF571%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
+   },
+   {
+    "field": "price",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E7%81%A3%E6%83%85%EF%BC%8C%E5%8F%A4%E6%97%A9%E5%BF%83%EF%BC%8D%E5%BE%8C%E9%A0%AD%E5%8E%9D%20%E5%96%84%E5%8C%96",
+    "date": null,
+    "note": "Google 地圖標示每人 $200–400"
    }
   ],
   "issues": [
@@ -470,7 +493,7 @@
    "查不到營業時間",
    "清單另有「台灣情 古早心」同電話，本次未查到可判定的資料，招牌名待定"
   ],
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 3 月）；營業時間是約 9 年前的資料，可能有變"
+  "hoursLabel": null
  },
  {
   "name": "古早味 品汯大鍋菜",

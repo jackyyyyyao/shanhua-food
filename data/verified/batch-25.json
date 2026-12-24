@@ -720,8 +720,8 @@
   "order": null,
   "rating": null,
   "phone": "06-5854241",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "oldHours": null,
   "oldHoursNote": null,
   "evidence": [
@@ -748,6 +748,18 @@
     "url": "https://data.gov.tw/dataset/9400",
     "date": "2026-12-24",
     "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%B5%B7%E7%81%98%E9%8D%8B%E7%89%A9%E6%B5%B7%E9%B1%BB%E9%A4%A8%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF98%E8%99%9F",
+    "date": "2026-11-25",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 個月前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E4%B8%8A%E6%B5%B7%E7%81%98%E9%8D%8B%E7%89%A9%E6%B5%B7%E9%B1%BB%E9%A4%A8%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E6%B0%91%E6%AC%8A%E8%B7%AF98%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -756,7 +768,7 @@
    "清單電話0903-215679與粉專06-5854241不同，採粉專",
    "缺價位與菜色"
   ],
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）"
+  "hoursLabel": null
  },
  {
   "name": "扌飠捲餅專賣店",

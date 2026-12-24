@@ -270,9 +270,9 @@
   ],
   "hoursText": "週一至五 16:30–20:00，週日 11:00–14:30，週六公休",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$65–80",
+  "priceMin": 65,
+  "priceMax": 80,
   "dishes": [
    "煙燻鴨肉飯",
    "干貝肉粽"
@@ -327,7 +327,8 @@
    "主對話：店家約 2 個月前更新營業時間，視為 90 天內的店家活動，改列 A"
   ],
   "oldHours": null,
-  "oldHoursNote": null
+  "oldHoursNote": null,
+  "priceNote": "舊價位"
  },
  {
   "name": "食三鍋心情專賣店",
@@ -381,8 +382,13 @@
   "village": "光文里",
   "type": "日韓異國料理",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一三四五六日",
+    "10:00-20:00"
+   ]
+  ],
+  "hoursText": "週一、三至日 10:00–20:00，週二休",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -393,8 +399,8 @@
   "order": null,
   "rating": null,
   "phone": "06-583-9222",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -425,6 +431,18 @@
     "url": "https://page.line.me/lpb7051e",
     "date": null,
     "note": "集點卡品項卷卷杯壽司"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E4%B9%85%E5%89%B5%E6%84%8F%E5%A3%BD%E5%8F%B8%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF61%E8%99%9F",
+    "date": "2026-12-11",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，2 週前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E4%B9%85%E5%89%B5%E6%84%8F%E5%A3%BD%E5%8F%B8%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%BF%A0%E5%AD%9D%E8%B7%AF61%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -440,7 +458,7 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，約 5 年前更新 https://www.facebook.com/153119772028984",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 5 年前的資料，可能有變"
+  "hoursLabel": null
  },
  {
   "name": "忞心食堂",
@@ -451,9 +469,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "約 $75",
+  "priceMin": 75,
+  "priceMax": 75,
   "dishes": [
    "打拋豬"
   ],
@@ -506,7 +524,8 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/104110844953356",
-  "hoursLabel": "營業時間來源沒寫日期，可能有變"
+  "hoursLabel": "營業時間來源沒寫日期，可能有變",
+  "priceNote": "2020 年的價位"
  },
  {
   "name": "三牛汕頭沙茶爐海鮮塔",

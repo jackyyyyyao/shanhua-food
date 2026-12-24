@@ -8,9 +8,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$170–220",
+  "priceMin": 170,
+  "priceMax": 220,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -47,6 +47,12 @@
     "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/101862/",
     "date": "2023-09-21",
     "note": "名錄頁；11:00–14:00、16:30–22:30"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/esg/359971",
+    "date": null,
+    "note": "2026 年 4 月調漲後最高 220 元；部分品項 170 元"
    }
   ],
   "issues": [
@@ -60,7 +66,8 @@
    ]
   ],
   "oldHoursNote": "名錄頁，2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/101862/",
-  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變",
+  "priceNote": "品牌參考價，2026 年"
  },
  {
   "name": "八方雲集鍋貼水餃專賣店",
@@ -118,9 +125,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$119–199",
+  "priceMin": 119,
+  "priceMax": 199,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -145,6 +152,12 @@
     "url": "https://www.facebook.com/322292438231992",
     "date": null,
     "note": "粉專列中山路281-1號、06 585 1100"
+   },
+   {
+    "field": "price",
+    "url": "https://udn.com/news/story/124378/9567954",
+    "date": null,
+    "note": "外帶小披薩 119、大披薩 199 元（活動價）"
    }
   ],
   "issues": [
@@ -163,7 +176,8 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，未顯示更新時間 https://www.facebook.com/322292438231992",
-  "hoursLabel": "營業時間來源沒寫日期，可能有變"
+  "hoursLabel": "營業時間來源沒寫日期，可能有變",
+  "priceNote": "外帶優惠價，2026 年"
  },
  {
   "name": "戰鬥雞 油雞/醉雞 台南善化店",
@@ -235,9 +249,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "約 $140",
+  "priceMin": 140,
+  "priceMax": 140,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -262,6 +276,12 @@
     "url": "https://www.facebook.com/378259772047402",
     "date": null,
     "note": "粉專列中山路53號、06 583 3622"
+   },
+   {
+    "field": "price",
+    "url": "https://www.managertoday.com.tw/articles/view/73435",
+    "date": null,
+    "note": "2026-11-16 起香酥雞腿飯包 140 元"
    }
   ],
   "issues": [
@@ -279,7 +299,8 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，約 2 年前更新 https://www.facebook.com/378259772047402",
-  "hoursLabel": "營業時間是約 2 年前的資料，可能有變"
+  "hoursLabel": "營業時間是約 2 年前的資料，可能有變",
+  "priceNote": "香酥雞腿飯包，2026 年 11 月"
  },
  {
   "name": "Isaac Toast & Coffee",
@@ -498,8 +519,13 @@
   "village": "南關里",
   "type": "麵食小吃",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四五六日",
+    "08:00-20:30"
+   ]
+  ],
+  "hoursText": "每天 08:00–20:30",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -510,8 +536,8 @@
   "order": null,
   "rating": null,
   "phone": "06-5812222",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -536,6 +562,18 @@
     "url": "https://yingoyingo.pixnet.net/blog/posts/1034065581",
     "date": "2024-06-06",
     "note": "食記；08:00-20:30"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E6%B8%AF%E5%8F%A3%E5%9C%9F%E9%AD%A0%E9%AD%9A%E7%BE%B9%20%E5%96%84%E5%8C%96%E6%97%97%E8%89%A6%E5%BA%97%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF368%E8%99%9F",
+    "date": "2026-10-25",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，2 個月前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E6%B8%AF%E5%8F%A3%E5%9C%9F%E9%AD%A0%E9%AD%9A%E7%BE%B9%20%E5%96%84%E5%8C%96%E6%97%97%E8%89%A6%E5%BA%97%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%85%89%E5%BE%A9%E8%B7%AF368%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -551,7 +589,7 @@
    ]
   ],
   "oldHoursNote": "食記，2024-06-06，來源沒寫公休日 https://yingoyingo.pixnet.net/blog/posts/1034065581",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 12 月）；營業時間是約 3 年前的資料，來源沒寫公休日"
+  "hoursLabel": null
  },
  {
   "name": "五花馬 善化店",
@@ -840,7 +878,7 @@
   "rating": null,
   "phone": "0981-520146",
   "status": "B",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -871,7 +909,8 @@
    "最新可見貼文 2026-04-29（約 8 個月前），未達 180 天門檻，若人工確認仍營業可改 A",
    "舊時間（約 1 年前）：週一至五 13:00–18:00，週末休",
    "粉專簡介（無日期）寫週一到週五 13:00 至賣完為止",
-   "清單註記同門牌另有易百分肉蛋吐司早餐店"
+   "清單註記同門牌另有易百分肉蛋吐司早餐店",
+   "Google 地圖 2026-12-25 標示「暫時關閉」，先不放進網頁；恢復營業後改回 A 並補營業時間"
   ],
   "oldHours": [
    [
@@ -880,7 +919,7 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，約 1 年前更新 https://www.facebook.com/825731793966989",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 1 年前的資料，可能有變"
+  "hoursLabel": null
  },
  {
   "name": "貝殼小姐雞蛋糕-善化店",

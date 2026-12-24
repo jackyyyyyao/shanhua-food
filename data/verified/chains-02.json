@@ -8,9 +8,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": "$170起",
+  "price": "約 $170",
   "priceMin": 170,
-  "priceMax": null,
+  "priceMax": 170,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -41,6 +41,12 @@
     "url": "https://supertaste.tvbs.com.tw/food/353631",
     "date": null,
     "note": "僅搜尋摘要；全品牌最低 170 元，非本店菜單"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/food/353631",
+    "date": null,
+    "note": "最低 170 元起"
    }
   ],
   "issues": [
@@ -55,7 +61,8 @@
    ]
   ],
   "oldHoursNote": "品牌官網目前顯示 11:00–22:00，但沒寫哪天公休",
-  "hoursLabel": "來源沒寫公休日，出發前請確認"
+  "hoursLabel": "來源沒寫公休日，出發前請確認",
+  "priceNote": "品牌起價，2025 年"
  },
  {
   "name": "洪城牛肉麵 善化店",

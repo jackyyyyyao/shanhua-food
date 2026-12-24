@@ -131,9 +131,13 @@ def render(s):
     days = [h for h in s.get('holidays') or [] if re.fullmatch(r'\d{4}-\d\d-\d\d(~\d{4}-\d\d-\d\d)?', h)]
     meals = f", meals: {js(s['meals'])}" if s.get('meals') else ''
     nums = f"priceMin: {js(s['priceMin'])}, priceMax: {js(s['priceMax'])}" if price else 'priceMin: null, priceMax: null'
+    if price and s.get('priceNote'):
+        nums += f", priceNote: {js(s['priceNote'])}"
+    loc = read_json(ROOT / 'data' / 'locations.json', {}).get(s['address'])
+    extra = (f' loc: {js(loc)},' if loc else '') + (' unsure: true,' if s.get('unsure') else '')
     note = f" hoursNote: {js(s['hoursLabel'])}," if s.get('hoursLabel') else ''
     return '\n'.join([
-        f"  {{ name: {js(name)}, type: {js(s.get('type'))}{meals}, rating: null,",
+        f"  {{ name: {js(name)}, type: {js(s.get('type'))}{meals}, rating: null,{extra}",
         f"    address: {js(s['address'])},",
         f"    dishes: {js((s.get('dishes') or [])[:3])}, order: {js(s.get('order'))},",
         f"    price: {js(price)}, {nums},",
