@@ -2224,7 +2224,7 @@ dl.tb dd{padding:9px 12px;font-size:16px;line-height:1.5}
     if (busy) return; dlg.close();
     if (onClose) { onClose(); onClose = null; }
     if (matched.length > WHEEL_MAX) pickBatch(true); else reprint(false);
-    ($('#hub').disabled ? $('#empty button') : $('#hub')).focus({ preventScroll: true });
+    const f = $('#hub').disabled ? $('#empty button') : $('#hub'); if (f) f.focus({ preventScroll: true });
   }
   $('#go').onclick = () => {
     if (busy) return; busy = true; $('#stamp').classList.add('hit'); saveRecent(current.name);
@@ -2295,6 +2295,7 @@ dl.tb dd{padding:9px 12px;font-size:16px;line-height:1.5}
     document.head.appendChild(link);
   } catch (e) { /* ignore */ }
 
+  syncFont(); size();                                                       // 先量好尺寸，字型還沒載好就按「轉」也不會出錯
   render();
 })();
 </script>
