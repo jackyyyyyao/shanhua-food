@@ -198,7 +198,7 @@
   "rating": null,
   "phone": "0908-799616",
   "status": "B",
-  "checkedAt": "2026-12-23",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -230,7 +230,8 @@
    "粉專時間原文：週一至六 上午11:00–下午2:00、下午5:00–下午12:00；週日 上午11:00–下午2:00。「下午12:00」疑似誤植（應為午夜？），hours 填 null 未自行更正",
    "價位僅依封面菜單可見部分",
    "同門牌有多家店（清單 flags），新舊未能判定",
-   "該門牌清單標示無餐飲稅籍"
+   "該門牌清單標示無餐飲稅籍",
+   "Google 地圖 2026-12-25 標示「暫時關閉」，先不放進網頁；恢復營業後改回 A 並補營業時間"
   ],
   "oldHours": [
    [
@@ -243,7 +244,7 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄，約 2 年前更新（打烊原文寫下午12:00，解讀為午夜） https://www.facebook.com/397720200086359",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 2 年前的資料，可能有變；打烊時間原文疑似寫錯，解讀為午夜"
+  "hoursLabel": null
  },
  {
   "name": "JOHNNY'S 強尼手作三明治漢堡",
@@ -523,9 +524,9 @@
   ],
   "hoursText": "每日 09:30–23:00",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "約 $119",
+  "priceMin": 119,
+  "priceMax": 119,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -568,6 +569,12 @@
     "url": "https://www.kfcclub.com.tw/searchShop",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://cpok.tw/25326",
+    "date": null,
+    "note": "咔啦雞腿堡套餐優惠代碼 119 元"
    }
   ],
   "issues": [
@@ -576,7 +583,8 @@
    "非官方粉專的「24 小時營業」未採用",
    "清單註記地圖座標與光復路可能不符",
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "優惠套餐，2026 年"
  },
  {
   "name": "麥當勞",
@@ -592,9 +600,9 @@
   ],
   "hoursText": "每日 05:00–隔天 04:00（凌晨 04:00–05:00 停業）",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$50–69",
+  "priceMin": 50,
+  "priceMax": 69,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -637,6 +645,12 @@
     "url": "https://www.mcdonalds.com/tw/zh-tw/restaurant-locator.html",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://www.businesstoday.com.tw/article/category/183030/post/202605190028/",
+    "date": null,
+    "note": "1+1 星級點 50／69 元"
    }
   ],
   "issues": [
@@ -644,7 +658,8 @@
    "缺價位、菜色",
    "電話取自清單，頁面未顯示",
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "1+1 星級點，2026 年"
  },
  {
   "name": "立緹餐廳",

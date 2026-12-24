@@ -221,9 +221,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$160–250",
+  "priceMin": 160,
+  "priceMax": 250,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -260,6 +260,12 @@
     "url": "http://www.benkuaisteak.com/edcontent.php?lang=tw&tb=3",
     "date": null,
     "note": "搜尋摘要，未開啟原頁；11:00至21:30"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/hot/352836",
+    "date": null,
+    "note": "安南店排餐約 160 元起，大份約 250 元"
    }
   ],
   "oldHours": [
@@ -276,7 +282,8 @@
    "搜尋摘要另有來源寫中正路350號或385號；清單有同電話「板塊＠中正路385號」",
    "稅籍名稱"
   ],
-  "hoursLabel": "營業時間取自搜尋摘要，日期不明"
+  "hoursLabel": "營業時間取自搜尋摘要，日期不明",
+  "priceNote": "安南店 2024 年的價位"
  },
  {
   "name": "憶嫺鮮魚湯",
@@ -767,9 +774,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "約 $120",
+  "priceMin": 120,
+  "priceMax": 120,
   "dishes": [
    "經典瑪格麗特披薩",
    "綜合香草嫩雞披薩"
@@ -825,7 +832,8 @@
    "缺價位：2020 年 8 吋 $120；粉專相片縮圖有新版 10 吋菜單（含營業時間欄），縮圖太小讀不清，未開相片頁，建議人工查看",
    "菜色來源為 2020 年"
   ],
-  "hoursLabel": "營業時間是約 6 年前的資料，可能有變；週一是否營業來源沒寫"
+  "hoursLabel": "營業時間是約 6 年前的資料，可能有變；週一是否營業來源沒寫",
+  "priceNote": "8 吋，2020 年"
  },
  {
   "name": "大上海香酥雞",

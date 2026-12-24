@@ -9,11 +9,19 @@
 | 店家 | 來源 | 日期 | 怎麼改 |
 |---|---|---|---|
 | 原有 28 間 | Google 地圖資料 | 2026/12/22 查詢 | 直接編輯 `STORES` |
-| 新增店家（`BUILD` 標記之間） | 店家粉專、品牌官網、食記等公開資料 | 2026/12/23–24 查證 | 改 `data/` 後重新產生，不要手改 |
+| 新增店家（`BUILD` 標記之間） | 店家粉專、品牌官網、食記、Google 地圖等公開資料 | 2026/12/23–25 查證 | 改 `data/` 後重新產生，不要手改 |
 
 找店來源：財政部「全國營業(稅籍)登記資料集」、食藥署「食品業者登錄資料集」（政府資料開放授權條款）、[Overture Maps Foundation](https://overturemaps.org)（CDLA-Permissive-2.0）、[© OpenStreetMap contributors](https://www.openstreetmap.org/copyright)（ODbL）。
 
 營業時間可能變動，臨時公休以 Google 地圖為準。有紅字提醒的店營業時間較舊，或不確定是否還在營業，出發前請先確認。
+
+## 篩選與提醒
+
+- **不確定還有沒有開的店**：資料裡 `unsure: true`，預設不放上轉盤，勾「也放不確定還有沒有開的店」才會出現。確認有營業後，把 `data/verified/` 裡的 `unsure` 和 `hoursLabel` 拿掉。
+- **價位**：不是本店近期資料的，用 `priceNote` 註明來源。沒有價位的店，選價位後要勾「也放價位不明的店」才會出現。
+- **離我多遠**：用 `data/locations.json` 的座標算直線距離，座標來自 OpenStreetMap 的門牌。使用者的位置只在瀏覽器裡計算。
+- **不要再出現**：記在使用者自己的瀏覽器，換手機不會跟著走。
+- **連假提醒**：日期在 `index.html` 的 `LONG_WEEKENDS`，每年年底要補上隔年的。
 
 ## 字型
 

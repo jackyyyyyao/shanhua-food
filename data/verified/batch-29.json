@@ -70,14 +70,14 @@
   "hours": [
    [
     "一",
-    "12:00-18:00"
+    "11:00-18:30"
    ],
    [
-    "二三四五六",
-    "10:30-18:00"
+    "二三四五",
+    "10:30-18:30"
    ]
   ],
-  "hoursText": "週一 12:00–18:00，週二至六 10:30–18:00，週日休",
+  "hoursText": "週一 11:00–18:30；週二至五 10:30–18:30，週六、日休（售完為止）",
   "holidays": [],
   "price": null,
   "priceMin": null,
@@ -88,8 +88,8 @@
   "order": null,
   "rating": null,
   "phone": "0921-274795",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -114,6 +114,18 @@
     "url": "https://www.facebook.com/891700414030591",
     "date": "2026-08-10",
     "note": "簡介與公告貼文地址、電話"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E9%A5%85%E5%A5%BD-%E8%84%86%E7%9A%AE%E7%83%A4%E9%A5%85%E9%A0%AD%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF583%E8%99%9F",
+    "date": "2026-12-18",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 週前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E9%A5%85%E5%A5%BD-%E8%84%86%E7%9A%AE%E7%83%A4%E9%A5%85%E9%A0%AD%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF583%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -123,7 +135,7 @@
   ],
   "oldHours": null,
   "oldHoursNote": null,
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 8 月）"
+  "hoursLabel": null
  },
  {
   "name": "知慶飯糰（善化店）",
@@ -334,8 +346,13 @@
   "village": "東關里",
   "type": "早餐",
   "meals": null,
-  "hours": null,
-  "hoursText": "",
+  "hours": [
+   [
+    "一二三四六日",
+    "05:30-13:30"
+   ]
+  ],
+  "hoursText": "週一至四、六、日 05:30–13:30，週五休",
   "holidays": [],
   "price": "$30–75",
   "priceMin": 30,
@@ -348,8 +365,8 @@
   "order": null,
   "rating": null,
   "phone": "0956-276428",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -368,6 +385,18 @@
     "url": "https://www.facebook.com/514160031780645",
     "date": "2026-08-20",
     "note": "貼文寫供應時間 5:30–13:30，未寫星期或公休日，未填入 hours"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=Q%E5%A4%A7%E5%8F%94%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF128%E8%99%9F",
+    "date": "2026-12-18",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 週前有評論（日期為推算）"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.google.com/maps/search/?api=1&query=Q%E5%A4%A7%E5%8F%94%E7%B2%89%E6%BC%BF%E8%9B%8B%E9%A4%85%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E4%B8%AD%E8%88%88%E8%B7%AF128%E8%99%9F",
+    "date": "2026-12-25",
+    "note": "Google 地圖營業時間欄"
    }
   ],
   "issues": [
@@ -383,7 +412,7 @@
    ]
   ],
   "oldHoursNote": "來源沒寫公休日；2026-08-20 貼文 https://www.facebook.com/514160031780645",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 8 月）；來源沒寫公休日，出發前請確認"
+  "hoursLabel": null
  },
  {
   "name": "美而美漢堡",

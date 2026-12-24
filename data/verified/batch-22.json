@@ -602,7 +602,7 @@
   "rating": null,
   "phone": "06-5831118",
   "status": "B",
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -650,7 +650,8 @@
   ],
   "oldHours": null,
   "oldHoursNote": null,
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）"
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 2 月）",
+  "unsure": true
  },
  {
   "name": "神武日本拉麵",
@@ -864,8 +865,8 @@
   "order": null,
   "rating": null,
   "phone": "06-5830222",
-  "status": "B",
-  "checkedAt": "2026-12-24",
+  "status": "A",
+  "checkedAt": "2026-12-25",
   "evidence": [
    {
     "field": "status",
@@ -890,6 +891,12 @@
     "url": "https://www.facebook.com/907977285728326",
     "date": "2026-02-04",
     "note": "粉專營業時間欄與公告（先前查證）；16:00–23:00"
+   },
+   {
+    "field": "status",
+    "url": "https://www.google.com/maps/search/?api=1&query=%E8%9D%A6%E9%9C%B8%E7%B4%85%E8%9F%B3%E8%96%91%E6%AF%8D%E9%B4%A8%EF%BC%88%E9%87%A3%E8%9D%A6%E5%A0%B4%EF%BC%89%20%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80%E5%BB%BA%E5%9C%8B%E8%B7%AF18%E8%99%9F",
+    "date": "2026-12-18",
+    "note": "Google 地圖 2026-12-25 查詢：沒有標示歇業，1 週前有評論（日期為推算）"
    }
   ],
   "issues": [
@@ -905,6 +912,6 @@
    ]
   ],
   "oldHoursNote": "粉專營業時間欄與公告，2026-02-04 https://www.facebook.com/907977285728326",
-  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 11 月）；週三的營業時間來源疑似寫錯，沒有列入"
+  "hoursLabel": "週三的營業時間來源疑似寫錯，沒有列入"
  }
 ]

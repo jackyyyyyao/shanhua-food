@@ -13,9 +13,9 @@
   ],
   "hoursText": "每日 10:30–14:30、16:30–21:00",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$70–180",
+  "priceMin": 70,
+  "priceMax": 180,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -40,11 +40,18 @@
     "url": "https://www.8way.com.tw/store",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://www.cashfeel.com.tw/article/%E5%85%AB%E6%96%B9%E9%9B%B2%E9%9B%86-%E5%85%AB%E6%96%B9%E9%9B%B2%E9%9B%86%E8%8F%9C%E5%96%AE-%E9%BB%9E%E9%A4%90",
+    "date": null,
+    "note": "鍋貼每顆 7 元，湯麵 105–178 元"
    }
   ],
   "issues": [
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "品牌參考價，2026 年"
  },
  {
   "name": "路易莎咖啡（台南善化門市）",
@@ -63,9 +70,9 @@
   ],
   "hoursText": "每日 07:00–19:00",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$60–80",
+  "priceMin": 60,
+  "priceMax": 80,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -90,11 +97,18 @@
     "url": "https://www.louisacoffee.co/visit?filter_name=善化",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5654093",
+    "date": null,
+    "note": "2026 年 1 月調價後美式 60、拿鐵 80 元"
    }
   ],
   "issues": [
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "美式到拿鐵，2026 年"
  },
  {
   "name": "拉亞漢堡（善化光復店）",
@@ -105,9 +119,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$55–145",
+  "priceMin": 55,
+  "priceMax": 145,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -132,6 +146,12 @@
     "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/146088/",
     "date": "2023-09-21",
     "note": "名錄頁；05:30–11:30"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/amp/travel/360859",
+    "date": null,
+    "note": "2026 年限定品項單點 55 元起、套餐 145 元"
    }
   ],
   "issues": [
@@ -148,7 +168,8 @@
    ]
   ],
   "oldHoursNote": "名錄頁，2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/146088/",
-  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變",
+  "priceNote": "品牌參考價，2026 年"
  },
  {
   "name": "拉亞漢堡（善化大成店）",
@@ -159,9 +180,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$55–145",
+  "priceMin": 55,
+  "priceMax": 145,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -186,6 +207,12 @@
     "url": "https://www.ubereats.com/tw/store/%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1-%E5%96%84%E5%8C%96%E5%A4%A7%E6%88%90%E5%BA%97/mXf_4OD8Q7SYRbhRqtKijw",
     "date": null,
     "note": "搜尋摘要，未開啟原頁；上午05:45 - 下午12:00"
+   },
+   {
+    "field": "price",
+    "url": "https://supertaste.tvbs.com.tw/amp/travel/360859",
+    "date": null,
+    "note": "2026 年限定品項單點 55 元起、套餐 145 元"
    }
   ],
   "issues": [
@@ -202,7 +229,8 @@
    ]
   ],
   "oldHoursNote": "搜尋摘要，未開啟原頁，沒有日期 https://www.ubereats.com/tw/store/%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1-%E5%96%84%E5%8C%96%E5%A4%A7%E6%88%90%E5%BA%97/mXf_4OD8Q7SYRbhRqtKijw",
-  "hoursLabel": "時間取自外送平台的搜尋摘要，可能和店面不同"
+  "hoursLabel": "時間取自外送平台的搜尋摘要，可能和店面不同",
+  "priceNote": "品牌參考價，2026 年"
  },
  {
   "name": "麥味登（善化光復店）",
@@ -285,9 +313,9 @@
   "hours": null,
   "hoursText": "",
   "holidays": [],
-  "price": null,
-  "priceMin": null,
-  "priceMax": null,
+  "price": "$129–149",
+  "priceMin": 129,
+  "priceMax": 149,
   "dishes": [],
   "order": null,
   "rating": null,
@@ -306,10 +334,17 @@
     "url": "https://www.macc.com.tw/stores.php?act=list&cid=0&city_id=22&dist_id=280",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "price",
+    "url": "https://www.4gamers.com.tw/news/detail/82476/goodmorning-taiwan-breakfast-brand-dandadan-collab",
+    "date": null,
+    "note": "聯名套餐 129、149 元"
    }
   ],
   "issues": [
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "priceNote": "品牌套餐參考價"
  }
 ]
