@@ -565,7 +565,7 @@
    "黑鑽松露義大利麵",
    "巴斯克蛋糕"
   ],
-  "order": "https://inline.app/booking/-OJWB1pbOy8Gm9vEDZT8:inline-live-3/-OJWB1xnPYXAGr-M0aCf",
+  "order": null,
   "rating": null,
   "phone": "06-581-9967",
   "status": "A",
@@ -603,6 +603,7 @@
    }
   ],
   "issues": [
+   "訂購方式（不是推薦點法，不顯示）：https://inline.app/booking/-OJWB1pbOy8Gm9vEDZT8:inline-live-3/-OJWB1xnPYXAGr-M0aCf",
    "舊時間（約1年前）：每天 11:00–14:30、17:00–21:00；2025-11-18食記(https://wasai117.pixnet.net/blog/posts/9578143152)與愛食記目前顯示的時段相同，但食記約13個月前、愛食記非訂餐頁，故未採用，建議主對話考慮採用",
    "inline可選時段午11:00–12:50、晚17:00–19:10（僅可訂位時段，非營業時間）",
    "價位為愛食記均消；菜色取自無日期文章 https://nowhot01.com/earthborn/",
