@@ -77,8 +77,9 @@ def collect():
     stores = {}
     key = lambda s: (simple(s['name']), norm(s['address']))
     for s in load():
-        if s['status'] == 'A':
-            stores[key(s)] = s
+        # hoursLabel：採用舊時間或未確認營業的店，網頁會顯示這段提醒
+        if s['status'] == 'A' or s['status'] == 'B' and s.get('hoursLabel'):
+            stores[key(s)] = dict(s, hours=s['hours'] or s.get('hoursLabel') and s.get('oldHours'))
     for k in read_json(ROOT / 'data' / 'known-stores.json', {'stores': []})['stores']:
         if not k.get('confirmedOpen'):
             continue
@@ -86,6 +87,8 @@ def collect():
         for f in ('hours', 'meals'):
             if k.get(f):
                 s[f] = k[f]
+                if f == 'hours':
+                    s.pop('hoursLabel', None)
     skip = set()
     for m in read_json(ROOT / 'data' / 'manual.json', {'stores': []})['stores']:
         base = stores.get(key(m)) or next((s for s in load() if key(s) == key(m)), {})
@@ -93,6 +96,8 @@ def collect():
             skip.add(key(m))
             continue
         s = dict(base, **{f: v for f, v in m.items() if v is not None}, status='A', checkedAt=m['confirmedAt'], manual=True)
+        if m.get('hours'):
+            s.pop('hoursLabel', None)
         stores[key(m)] = s
     names, addrs = existing_keys()
     out, dup = [], []
@@ -126,12 +131,13 @@ def render(s):
     days = [h for h in s.get('holidays') or [] if re.fullmatch(r'\d{4}-\d\d-\d\d(~\d{4}-\d\d-\d\d)?', h)]
     meals = f", meals: {js(s['meals'])}" if s.get('meals') else ''
     nums = f"priceMin: {js(s['priceMin'])}, priceMax: {js(s['priceMax'])}" if price else 'priceMin: null, priceMax: null'
+    note = f" hoursNote: {js(s['hoursLabel'])}," if s.get('hoursLabel') else ''
     return '\n'.join([
         f"  {{ name: {js(name)}, type: {js(s.get('type'))}{meals}, rating: null,",
         f"    address: {js(s['address'])},",
         f"    dishes: {js((s.get('dishes') or [])[:3])}, order: {js(s.get('order'))},",
         f"    price: {js(price)}, {nums},",
-        f"    hoursText: {js(text)},",
+        f"    hoursText: {js(text)},{note}",
         f"    hours: {js(s['hours'])}, holidays: {js(days)}, checkedAt: {js(s.get('checkedAt') or s.get('confirmedOpen'))} }},"])
 
 

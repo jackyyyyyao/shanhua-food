@@ -24,6 +24,7 @@
                星期用「一二三四五六日」任意組合；多個時段用逗號分隔
                跨過午夜寫成 24 以上，例如凌晨 2:00 寫成 26:00
                沒有列到的星期 = 固定公休日
+     hoursNote 選填，營業時間較舊、或不確定是否還在營業時的提醒文字
      holidays  臨時公休日期：'YYYY-MM-DD' 或區間 'YYYY-MM-DD~YYYY-MM-DD'
      lunchOnly true = 只排進午餐
    ===================================================================== */
@@ -201,33 +202,89 @@ const STORES = [
     hours: [['一二三四五六日', '10:00-20:30']], holidays: [] },
 
   /* ==== BUILD:START 新增店家（由 scripts/build_stores.py 產生，請勿手改） ==== */
+  { name: '初。早點', type: '早餐', rating: null,
+    address: '台南市善化區三民路1之9號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 05:30–11:00，週六、日休',
+    hours: [['一二三四五', '05:30-11:00']], holidays: ['2026-12-25'], checkedAt: '2026-12-24' },
+
+  { name: '易百分肉蛋吐司', type: '早餐', rating: null,
+    address: '台南市善化區中山路127號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 06:30–13:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '06:30-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '2829好食光', type: '早餐', rating: null,
+    address: '台南市善化區中山路134號',
+    dishes: ['牛肉堡', '韓式年糕蛋餅'], order: null,
+    price: '$45–160', priceMin: 45, priceMax: 160,
+    hoursText: '每天 05:30–17:00', hoursNote: '週末打烊時間可能更晚，來源沒寫清楚',
+    hours: [['一二三四五六日', '05:30-17:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '早安美芝城（中山概念店）', type: '早餐', rating: null,
+    address: '台南市善化區中山路138號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 06:00–12:30', hoursNote: '來源沒寫公休日，舊資料寫週二休，週二請先確認',
+    hours: [['一二三四五六日', '06:00-12:30']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '晨間廚房（中山店）', type: '早餐', rating: null,
     address: '台南市善化區中山路191號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 06:00–13:00',
+    hoursText: '每天 06:00–13:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '麥味登（善化中山店）', type: '早餐', rating: null,
     address: '台南市善化區中山路247號',
     dishes: ['蘑菇鐵板麵', '卡滋雞腿漢堡'], order: null,
     price: '$70–95', priceMin: 70, priceMax: 95,
-    hoursText: '週一至三、五至日 06:00–14:00，週四休',
+    hoursText: '週一至三、五至日 06:00–14:00，週四休', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三五六日', '06:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '苜見（手工苜蓿芽捲）', type: '早餐', rating: null,
     address: '台南市善化區中山路334號（後方）',
     dishes: ['原味綜合卷', '菠菜綜合卷', '火龍果綜合卷'], order: null,
     price: '$75–85', priceMin: 75, priceMax: 85,
-    hoursText: '週二至日 06:00–11:00，週一休',
+    hoursText: '週二至日 06:00–11:00，週一休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
     hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '大家好早餐店', type: '早餐', rating: null,
+    address: '台南市善化區中山路377號（店5）',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至五 05:00–09:00；週六、日 06:00–11:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五', '05:00-09:00'], ['六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: 'Q大叔粉漿蛋餅', type: '早餐', rating: null,
+    address: '台南市善化區中興路128號',
+    dishes: ['原味蛋餅', '豬排蛋餅', '打拋豬飯'], order: null,
+    price: '$30–75', priceMin: 30, priceMax: 75,
+    hoursText: '每天 05:30–13:30', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）；來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '05:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '麥町吐司工坊', type: '早餐', rating: null,
     address: '台南市善化區中興路192號',
     dishes: ['吐司'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 06:00–13:00',
+    hoursText: '每天 06:00–13:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '強尼手作三明治漢堡', type: '早餐', rating: null,
+    address: '台南市善化區光復路190號',
+    dishes: ['手作三明治', '漢堡'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週二至日 06:00–11:00，週一休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '06:00-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '拉亞漢堡（善化光復店）', type: '早餐', rating: null,
+    address: '台南市善化區光復路228號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 05:30–11:30；週六、日 06:00–12:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '05:30-11:30'], ['六日', '06:00-12:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '春天手作包子', type: '早餐', rating: null,
     address: '台南市善化區光明路17號',
@@ -236,12 +293,33 @@ const STORES = [
     hoursText: '週二至日 06:00–12:00、15:00–18:30，週一休',
     hours: [['二三四五六日', '06:00-12:00,15:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '愛樂活輕食小舖', type: '早餐', rating: null,
+    address: '台南市善化區光明路57號',
+    dishes: ['沙拉', '三明治', '綠拿鐵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 06:00–12:30，週日休', hoursNote: '營業時間來自舊食記，可能有變',
+    hours: [['一二三四五六', '06:00-12:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '拉亞漢堡（善化大成店）', type: '早餐', rating: null,
+    address: '台南市善化區大成路268號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 05:45–11:00；週六、日 05:45–12:00', hoursNote: '時間取自外送平台的搜尋摘要，可能和店面不同',
+    hours: [['一二三四五', '05:45-11:00'], ['六日', '05:45-12:00']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '早安山丘（善化忠孝店）', type: '早餐', rating: null,
     address: '台南市善化區忠孝路38號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週二、四至日 05:30–12:00；週三 05:30–11:00，週一休',
+    hoursText: '週二、四至日 05:30–12:00；週三 05:30–11:00，週一休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['二四五六日', '05:30-12:00'], ['三', '05:30-11:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '東月蛋餅', type: '早餐', rating: null,
+    address: '台南市善化區文昌路26之6號',
+    dishes: ['蛋餅'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 06:00–10:00，週六、日休', hoursNote: '粉專的營業時間疑似寫錯，這裡取週三至五的時段',
+    hours: [['一二三四五', '06:00-10:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '富田炭烤饅頭•吐司', type: '早餐', rating: null,
     address: '台南市善化區文昌路3之2號',
@@ -257,12 +335,47 @@ const STORES = [
     hoursText: '每天 06:00–13:00',
     hours: [['一二三四五六日', '06:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '善化一碗牛', type: '牛肉湯', rating: null,
+    address: '台南市善化區光復路31號',
+    dishes: ['牛肉湯', '牛肉爐', '現炒料理'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 16:00–隔天 02:00，週一休',
+    hours: [['二三四五六日', '16:00-26:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '阿春土產牛肉', type: '牛肉湯', rating: null,
+    address: '台南市善化區永福路126號',
+    dishes: ['牛肉湯', '芥藍炒牛肉', '牛肉燴飯'], order: null,
+    price: '$50–100', priceMin: 50, priceMax: 100,
+    hoursText: '週一、三至日 07:00–18:00，週二休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一三四五六日', '07:00-18:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '香埕筒仔米糕', type: '麵食小吃', rating: null,
     address: '台南市善化區中山路229之3號',
     dishes: ['筒仔米糕', '香菇雞米糕'], order: null,
     price: '$35–60', priceMin: 35, priceMax: 60,
-    hoursText: '週二至六 11:00–21:00；週日 11:00–14:00、17:00–21:00，週一休',
+    hoursText: '週二至六 11:00–21:00；週日 11:00–14:00、17:00–21:00，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['二三四五六', '11:00-21:00'], ['日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '善化嘉義正火雞肉飯', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路261號',
+    dishes: ['火雞肉飯', '豬腦湯', '五香雞捲'], order: null,
+    price: '$40–75', priceMin: 40, priceMax: 75,
+    hoursText: '週一至六 10:00–14:00、16:00–20:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['一二三四五六', '10:00-14:00,16:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '虎尾當歸鴨麵線', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路285之2號',
+    dishes: ['當歸鴨肉麵線'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:00–21:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '香夫子牛肉麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路285之4號',
+    dishes: ['牛肉麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 10:30–20:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六日', '10:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '八方雲集（善化中山店）', type: '麵食小吃', rating: null,
     address: '台南市善化區中山路351之3號',
@@ -271,26 +384,138 @@ const STORES = [
     hoursText: '每天 10:30–20:30',
     hours: [['一二三四五六日', '10:30-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '上玉食棧', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路377號（市場7號攤）',
+    dishes: ['鍋燒意麵', '雞肉飯', '麻醬麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 05:00–10:30，週一休', hoursNote: '時間取自外送平台的搜尋摘要，可能和店面不同',
+    hours: [['二三四五六日', '05:00-10:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '尋羹', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路381號',
+    dishes: ['香菇肉羹', '瓜仔肉飯'], order: null,
+    price: '$40–85', priceMin: 40, priceMax: 85,
+    hoursText: '週一至六 06:00–13:30，週日休', hoursNote: '營業時間是約 4 年前的資料，近期貼文顯示週日也有營業',
+    hours: [['一二三四五六', '06:00-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '五十年自製意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路458號',
+    dishes: ['麻醬乾意麵', '鴨蛋意麵', '滷味'], order: null,
+    price: '$45–80', priceMin: 45, priceMax: 80,
+    hoursText: '週一、三至六 17:30–23:30，週二、日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六', '17:30-23:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '阿霞麵店', type: '麵食小吃', rating: null,
+    address: '台南市善化區中山路53號',
+    dishes: ['陽春麵', '切料'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四、五 10:30–15:00、16:30–19:00；週六、日 10:00–16:30，週三休', hoursNote: '營業時間是約 3 年前的資料，可能有變；地址有中山路 53 號和 69 號兩種寫法',
+    hours: [['一二四五', '10:30-15:00,16:30-19:00'], ['六日', '10:00-16:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '饅好-脆皮烤饅頭', type: '麵食小吃', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路583號',
+    dishes: ['脆皮烤饅頭'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一 12:00–18:00；週二至六 10:30–18:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）',
+    hours: [['一', '12:00-18:00'], ['二三四五六', '10:30-18:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '桐國虱目魚', type: '麵食小吃', rating: null,
     address: '台南市善化區中正路340號',
     dishes: ['虱目魚料理', '蒜頭飯', '肉燥飯'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至六 17:00–23:00，週日休',
+    hoursText: '週一至六 17:00–23:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六', '17:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '鮮喫粥', type: '麵食小吃', rating: null,
     address: '台南市善化區中正路382之1號',
     dishes: ['粥'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 10:30–14:00、17:00–21:00',
+    hoursText: '每天 10:30–14:00、17:00–21:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四五六日', '10:30-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '好口味廣東粥', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路382之8號',
+    dishes: ['廣東粥'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–13:00、17:00–20:00；週六 10:00–13:00，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-13:00,17:00-20:00'], ['六', '10:00-13:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '微笑快炒麵館', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路477號',
+    dishes: ['蝦仁炒飯', '什錦炒河粉', '滷味'], order: null,
+    price: '$60–80', priceMin: 60, priceMax: 80,
+    hoursText: '週一至六 10:00–13:30、16:30–21:00，週日休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六', '10:00-13:30,16:30-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '阿昌意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區中正路525之4號',
+    dishes: ['意麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–24:00，週二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 6 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-24:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '老匠牛肉麵食館', type: '麵食小吃', rating: null,
+    address: '台南市善化區中興路149號',
+    dishes: ['紅燒牛肉麵', '紅燒排骨麵', '手工水餃'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–14:30、16:30–20:25，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['二三四五六日', '11:00-14:30,16:30-20:25']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麵兒見', type: '麵食小吃', rating: null,
+    address: '台南市善化區中華路176號',
+    dishes: ['家傳麻醬麵', '私房滷菜', '手工水餃'], order: null,
+    price: '$50–155', priceMin: 50, priceMax: 155,
+    hoursText: '週一至五 10:30–14:00、17:00–20:00；週六、日 10:30–16:00、17:00–20:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 9 月）；營業時間來自品牌報導，各分店可能不同',
+    hours: [['一二三四五', '10:30-14:00,17:00-20:00'], ['六日', '10:30-16:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '虎樺海產麵粥', type: '麵食小吃', rating: null,
+    address: '台南市善化區信義路172號',
+    dishes: ['蝦仁炒麵', '小卷炒麵', '綜合炒飯'], order: null,
+    price: '$70–130', priceMin: 70, priceMax: 130,
+    hoursText: '週一至六 11:00–14:00、17:00–24:00；週日 11:00–14:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 2 年前的資料，可能有變；打烊時間原文疑似寫錯，解讀為午夜',
+    hours: [['一二三四五六', '11:00-14:00,17:00-24:00'], ['日', '11:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '港口土魠魚羹（善化旗艦店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區光復路368號',
+    dishes: ['土魠魚羹'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 08:00–20:30', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 12 月）；營業時間是約 3 年前的資料，來源沒寫公休日',
+    hours: [['一二三四五六日', '08:00-20:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '康情涼麵', type: '麵食小吃', rating: null,
     address: '台南市善化區大信路38號',
     dishes: ['涼麵'], order: null,
     price: '約 $55', priceMin: 55, priceMax: 55,
-    hoursText: '週一至五 07:00–20:30；週六 07:00–21:00，週日休',
+    hoursText: '週一至五 07:00–20:30；週六 07:00–21:00，週日休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
     hours: [['一二三四五', '07:00-20:30'], ['六', '07:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '小橙喫鍋', type: '麵食小吃', rating: null,
+    address: '台南市善化區大信路51號',
+    dishes: ['鍋燒', '炒泡麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 10:30–14:00、17:00–20:00，週日休',
+    hours: [['一二三四五六', '10:30-14:00,17:00-20:00']], holidays: ['2026-12-05', '2026-12-06', '2026-12-13', '2026-12-20', '2026-12-27'], checkedAt: '2026-12-24' },
+
+  { name: '淳樸（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大同路392號',
+    dishes: ['原味意麵（鍋燒）', '淳樸鮮奶茶', '淳樸紅茶'], order: null,
+    price: '$30–105', priceMin: 30, priceMax: 105,
+    hoursText: '週二至四 10:30–22:30；週五至日 10:00–22:00，週一休', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['二三四', '10:30-22:30'], ['五六日', '10:00-22:00']], holidays: ['2026-12-31', '2027-01-01', '2027-01-02', '2027-01-03', '2027-01-04'], checkedAt: '2026-12-24' },
+
+  { name: '伶鹽水意麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區大同路397號',
+    dishes: ['大餛飩湯', '麻醬鹽水意麵', '滷味'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週一至四、六、日 10:00–14:00、16:30–21:30，週五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四六日', '10:00-14:00,16:30-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '味道食堂', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路238號',
+    dishes: ['榨菜肉絲麵', '炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–20:30；週六 10:30–14:00、17:00–20:00，週日休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '10:30-20:30'], ['六', '10:30-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '八方雲集（善化大成店）', type: '麵食小吃', rating: null,
     address: '台南市善化區大成路332號',
@@ -299,12 +524,40 @@ const STORES = [
     hoursText: '每天 10:30–14:30、16:30–21:00',
     hours: [['一二三四五六日', '10:30-14:30,16:30-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '小平正宗火雞肉飯（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路352號',
+    dishes: ['雞滷飯', '火雞肉切片', '白菜滷'], order: null,
+    price: '$80–150', priceMin: 80, priceMax: 150,
+    hoursText: '週一至三 10:00–13:30、16:00–22:00；週四至日 10:00–22:00', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三', '10:00-13:30,16:00-22:00'], ['四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '洪城牛肉麵（善化店）', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路358號',
+    dishes: ['半筋半肉紅燒牛肉麵', '清燉牛肉麵'], order: null,
+    price: '$140–170', priceMin: 140, priceMax: 170,
+    hoursText: '每天 11:00–14:00、17:00–21:00',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '藥膳麻油排骨', type: '麵食小吃', rating: null,
+    address: '台南市善化區大成路392之1號',
+    dishes: ['藥膳麻油雞'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週六、日 16:45–23:00，週一至五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['六日', '16:45-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '狀元李虱目魚（善化店）', type: '麵食小吃', rating: null,
     address: '台南市善化區大成路410號',
     dishes: ['虱目魚料理'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 11:00–21:00',
+    hoursText: '每天 11:00–21:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '胡舍麵店', type: '麵食小吃', rating: null,
+    address: '台南市善化區建國路62號',
+    dishes: ['酸白菜鮮肉麵', '打拋豬拌麵', '花雕嗆豬麵'], order: null,
+    price: '約 $120', priceMin: 120, priceMax: 120,
+    hoursText: '週二至日 11:00–14:15、17:00–20:45，週一休', hoursNote: '營業時間是約 7 年前的資料，可能有變',
+    hours: [['二三四五六日', '11:00-14:15,17:00-20:45']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '福慧臭豆腐', type: '麵食小吃', meals: ['tea', 'dinner'], rating: null,
     address: '台南市善化區忠孝路16號對面',
@@ -313,12 +566,152 @@ const STORES = [
     hoursText: '週二至日 15:00–20:00，週一休',
     hours: [['二三四五六日', '15:00-20:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '咯吱碗', type: '麵食小吃', rating: null,
+    address: '台南市善化區忠孝路26號',
+    dishes: ['煙燻鴨肉飯', '干貝肉粽'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 16:30–20:00；週日 11:00–14:30，週六休',
+    hours: [['一二三四五', '16:30-20:00'], ['日', '11:00-14:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '連長小吃店', type: '麵食小吃', rating: null,
+    address: '台南市善化區文昌路119號',
+    dishes: ['半筋半肉牛肉麵', '芥蘭炒牛肉'], order: null,
+    price: '$1–200', priceMin: 1, priceMax: 200,
+    hoursText: '週一至五 10:00–14:00、17:00–20:00，週六、日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '品軒牛肉麵食館', type: '麵食小吃', rating: null,
+    address: '台南市善化區文昌路3之3號',
+    dishes: ['牛肉麵', '牛乾拌', '紅油抄手'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:00–14:00、17:00–20:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六', '11:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '隱麵寓所', type: '麵食小吃', rating: null,
+    address: '台南市善化區民生路143號',
+    dishes: ['牛肉麵', '肉燥飯', '鮮蝦雲吞湯麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、16:30–20:30', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-14:00,16:30-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '台東牛肉麵', type: '麵食小吃', rating: null,
+    address: '台南市善化區永福路157號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至六 11:00–14:00，週一、日休', hoursNote: '營業時間由朋友提供，沒有其他來源可以核對',
+    hours: [['二三四五六', '11:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '心裡麵yakitori', type: '麵食小吃', rating: null,
+    address: '台南市善化區進學路8號',
+    dishes: ['中華拉麵', '丼飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 11:00–13:00、16:30–20:00，週日休', hoursNote: '營業時間來源沒寫日期；另有不定休',
+    hours: [['一二三四五六', '11:00-13:00,16:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
+
   { name: '喬月', type: '便當自助餐', rating: null,
     address: '台南市善化區三民路43之1號',
     dishes: [], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週一、二、四至日 11:00–13:30、17:00–19:30；週三 11:30–13:30、17:00–19:30',
     hours: [['一二四五六日', '11:00-13:30,17:00-19:30'], ['三', '11:30-13:30,17:00-19:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八廚職人弁當', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路319號',
+    dishes: ['照燒雞腿弁当', '招牌燒肉弁当', '蜜汁雞排弁当'], order: null,
+    price: '$99–135', priceMin: 99, priceMax: 135,
+    hoursText: '每天 10:30–20:00', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '10:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '一品炊美食專賣店', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路412號',
+    dishes: ['牛肉飯', '炸雞腿飯', '香煎魚肚飯'], order: null,
+    price: '$85–140', priceMin: 85, priceMax: 140,
+    hoursText: '週一至六 10:30–13:30，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五六', '10:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '悟饕池上飯包', type: '便當自助餐', rating: null,
+    address: '台南市善化區中山路53號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–13:45、16:30–19:45；週六 10:30–13:45，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '10:30-13:45,16:30-19:45'], ['六', '10:30-13:45']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '未盒 原型餐盒', type: '便當自助餐', rating: null,
+    address: '台南市善化區中正路348號',
+    dishes: ['鱸魚菲力佐法式蒜苗奶油醬（週限定）', '善化麻油薑燒豬（週限定）'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 11:00–13:30、16:30–20:00，週六、日休',
+    hours: [['一二三四五', '11:00-13:30,16:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '職饗健康餐', type: '便當自助餐', rating: null,
+    address: '台南市善化區中正路517號北邊鐵皮屋B格',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四至日 10:30–13:30、16:30–19:30，週三休',
+    hours: [['一二四五六日', '10:30-13:30,16:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '百陞雞腿飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區光明路26號',
+    dishes: ['雞腿飯', '雞排'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '每天 09:00–13:30、16:00–19:30', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六日', '09:00-13:30,16:00-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '日煦中式餐盒', type: '便當自助餐', rating: null,
+    address: '台南市善化區文昌路4之7號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六 10:00–14:00；週五 10:00–14:00、16:30–19:00，週日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四六', '10:00-14:00'], ['五', '10:00-14:00,16:30-19:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '王記排骨飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區文賢街10號',
+    dishes: ['排骨飯', '爌肉飯', '三杯雞便當'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 11:00–13:30、16:30–21:00；週六 11:00–13:30、16:00–21:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 6 月）；營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-13:30,16:30-21:00'], ['六', '11:00-13:30,16:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '灶腳豬腳飯', type: '便當自助餐', rating: null,
+    address: '台南市善化區民權路258號',
+    dishes: ['腿庫飯', '豬腳飯', '親子丼'], order: null,
+    price: '$110–120', priceMin: 110, priceMax: 120,
+    hoursText: '週一、三至五 11:30–13:30、16:30–19:30；週二、六 11:30–13:30，週日休（售完為止）', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五', '11:30-13:30,16:30-19:30'], ['二六', '11:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '葉師父燒烤便當', type: '便當自助餐', rating: null,
+    address: '台南市善化區民生路276號',
+    dishes: ['炸雞腿', '烤雞腿', '日式燒肉'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–14:00、16:30–19:30；週六、日 10:00–14:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '10:00-14:00,16:30-19:30'], ['六日', '10:00-14:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '輕營健康餐', type: '便當自助餐', rating: null,
+    address: '台南市善化區進學路30號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四 11:00–13:30、17:00–19:00；週五 11:00–13:30，週六、日休',
+    hours: [['一二三四', '11:00-13:30,17:00-19:00'], ['五', '11:00-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '東池池上飯包', type: '便當自助餐', rating: null,
+    address: '台南市善化區青年路156號',
+    dishes: ['香雞排飯包', '排骨飯包'], order: null,
+    price: '$80–85', priceMin: 80, priceMax: 85,
+    hoursText: '週一至五 09:30–19:00；週六 09:30–13:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五', '09:30-19:00'], ['六', '09:30-13:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '三媽臭臭鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區中山路121號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–14:00、16:30–22:30，週二休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-14:00,16:30-22:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '鍋就好（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區中山路570之4號',
+    dishes: ['臭豆腐煲', '鴨血煲', '綜合煲'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 17:00–20:00；週六、日 11:00–20:00',
+    hours: [['一二三四五', '17:00-20:00'], ['六日', '11:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '迦犇溫體牛肉火鍋', type: '火鍋', rating: null,
     address: '台南市善化區中正路477號',
@@ -327,12 +720,89 @@ const STORES = [
     hoursText: '週二至五 17:00–24:00；週六、日 11:30–20:00，週一休',
     hours: [['二三四五', '17:00-24:00'], ['六日', '11:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '億品鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區光明路49號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–22:00', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '錢樂日式涮涮鍋', type: '火鍋', rating: null,
+    address: '台南市善化區光明路76、78號',
+    dishes: ['麻辣火鍋', '特選肉盤', '海鮮盤'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至五 11:00–22:00；週六、日 11:00–23:00，週二休',
+    hours: [['一三四五', '11:00-22:00'], ['六日', '11:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '蝦霸紅蟳薑母鴨（釣蝦場）', type: '火鍋', rating: null,
+    address: '台南市善化區建國路18號',
+    dishes: ['紅蟳薑母鴨', '薑母鴨'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、二、四至日 16:00–23:00，週三休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 11 月）；週三的營業時間來源疑似寫錯，沒有列入',
+    hours: [['一二四五六日', '16:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '正老林羊肉爐（善化店）', type: '火鍋', rating: null,
     address: '台南市善化區忠孝路1之2號',
     dishes: ['羊肋排', '羊大骨', '羊角筋'], order: null,
     price: null, priceMin: null, priceMax: null,
     hoursText: '週一至五 17:00–22:30；週六、日 12:00–22:30',
     hours: [['一二三四五', '17:00-22:30'], ['六日', '12:00-22:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '饗翻天平價小火鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區文昌路80號',
+    dishes: ['龍骨原味鍋', '大腸臭臭鍋'], order: null,
+    price: '$170–190', priceMin: 170, priceMax: 190,
+    hoursText: '週一至五 11:00–14:00、17:00–21:30；週六、日 11:00–21:30',
+    hours: [['一二三四五', '11:00-14:00,17:00-21:30'], ['六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '麻辣天后炒香鍋', type: '火鍋', rating: null,
+    address: '台南市善化區民權路248號',
+    dishes: ['麻辣香鍋'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 16:30–22:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變；週一開店時間原文疑似寫錯，比照其他天',
+    hours: [['一二三四五六', '16:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '上海灘鍋物海鱻館', type: '火鍋', rating: null,
+    address: '台南市善化區民權路98號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 17:00–23:00，週日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['一二三四五六', '17:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '好口福石頭火鍋', type: '火鍋', rating: null,
+    address: '台南市善化區民生路359號',
+    dishes: ['牛肉鍋', '海鮮鍋'], order: null,
+    price: '$200–250', priceMin: 200, priceMax: 250,
+    hoursText: '每天 15:30–23:00', hoursNote: '營業時間是約 8 年前的資料，可能有變',
+    hours: [['一二三四五六日', '15:30-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '順福溫體牛肉火鍋（善化店）', type: '火鍋', rating: null,
+    address: '台南市善化區青年路190號',
+    dishes: ['招牌牛肉湯', '醬爆牛舌', '滑蛋牛肉蓋飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–21:00，週一休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '二姐炸雞（善化店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路124號',
+    dishes: ['台式香雞排', '卡滋雞腿'], order: null,
+    price: '$30–55', priceMin: 30, priceMax: 55,
+    hoursText: '每天 10:00–21:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 8 月）；營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '楊氏鹹酥雞', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路185號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六、日 14:45–24:00，週五休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四六日', '14:45-24:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '伊達炭火燒肉', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路231之6號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 18:00–23:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）；營業時間是約 3 年前的資料，可能有變',
+    hours: [['二三四五六日', '18:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '八方緣櫻桃烤鴨庄', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路312號',
@@ -341,33 +811,61 @@ const STORES = [
     hoursText: '週一至五 10:30–21:00；週六、日 10:00–21:00',
     hours: [['一二三四五', '10:30-21:00'], ['六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '潮味決（湯滷專門店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路320之2號',
+    dishes: ['湯滷合作套餐', '胖打熊貓豆腐套餐', '健人最愛多纖高蛋白套餐'], order: null,
+    price: '$185–275', priceMin: 185, priceMax: 275,
+    hoursText: '每天 11:00–21:00、22:00–隔天 00:30', hoursNote: '來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-21:00,22:00-24:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '雞多汁', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路355之3號',
+    dishes: ['炸雞'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 13:30–19:30，週二休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一三四五六日', '13:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '美女與野獸雞排（善化總店）', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路377號',
     dishes: ['野獸雞排', '美女雞排（檸檬）', '雞貢丸'], order: null,
     price: '$40–99', priceMin: 40, priceMax: 99,
-    hoursText: '週一至四 14:30–22:30；週五 14:30–22:00；週六 15:30–22:00，週日休',
+    hoursText: '週一至四 14:30–22:30；週五 14:30–22:00；週六 15:30–22:00，週日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['一二三四', '14:30-22:30'], ['五', '14:30-22:00'], ['六', '15:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '焱炸雞（善化店）', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中山路409號',
     dishes: ['脆皮雞排', '香雞排', '咔拉雞腿'], order: null,
     price: '$55–90', priceMin: 55, priceMax: 90,
-    hoursText: '週一至三、五、日 12:00–20:00；週四 12:00–21:00；週六 12:00–20:30',
+    hoursText: '週一至三、五、日 12:00–20:00；週四 12:00–21:00；週六 12:00–20:30', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三五日', '12:00-20:00'], ['四', '12:00-21:00'], ['六', '12:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '呷知味', type: '燒烤炸物滷味', meals: ['tea'], rating: null,
     address: '台南市善化區中山路429號',
     dishes: ['特醬黑輪', '米血', '甜不辣'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 11:00–18:30',
+    hoursText: '每天 11:00–18:30', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['一二三四五六日', '11:00-18:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '舞奇雞善化店', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區中山路48之13號',
+    dishes: ['酥皮雞排', '脆皮雞排', '卡啦雞腿'], order: null,
+    price: '$105–130', priceMin: 105, priceMax: 130,
+    hoursText: '週一至五 14:30–20:00，週六、日休',
+    hours: [['一二三四五', '14:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '鬍鬚碳烤（善化店）', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區中華路173號',
     dishes: ['雞肉捲', '雞屁股', '雞腿'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至四 17:00–22:45；週五、六 17:00–23:30，週日休',
+    hoursText: '週一至四 17:00–22:45；週五、六 17:00–23:30，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四', '17:00-22:45'], ['五六', '17:00-23:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '阿力香雞排', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區大同路250號旁',
+    dishes: ['香雞排'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 16:00–24:00，週二休', hoursNote: '營業時間是約 2 年前的資料，可能有變；打烊時間原文疑似寫錯，解讀為午夜',
+    hours: [['一三四五六日', '16:00-24:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '台灣第一家鹽酥雞', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區大同路373號',
@@ -376,12 +874,26 @@ const STORES = [
     hoursText: '週一至六 15:30–23:30，週日休',
     hours: [['一二三四五六', '15:30-23:30']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '肉肉控一人燒肉（善化店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區大同路375號',
+    dishes: ['雙豚套餐', '牛豚綜合套餐', 'SUPER！牛小排套餐'], order: null,
+    price: '$330–580', priceMin: 330, priceMax: 580,
+    hoursText: '週一至六 16:00–23:30，週日休',
+    hours: [['一二三四五六', '16:00-23:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '麥基香雞排', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區建國路145號',
     dishes: ['炸雞肉丸', '甜不辣'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週二至六 14:00–22:00，週一、日休',
+    hoursText: '週二至六 14:00–22:00，週一、日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['二三四五六', '14:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '雞優股烤雞（善化饅仔店）', type: '燒烤炸物滷味', rating: null,
+    address: '台南市善化區文昌路13號',
+    dishes: ['脆皮烤雞', '脆皮豬五花', '辛香胡椒魚'], order: null,
+    price: '$88–499', priceMin: 88, priceMax: 499,
+    hoursText: '週一至五 14:00–22:00，週六、日休',
+    hours: [['一二三四五', '14:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '健達炸雞鹹酥雞', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區民權路142號',
@@ -401,15 +913,71 @@ const STORES = [
     address: '台南市善化區民生路390號',
     dishes: ['煉乳玉米肋排'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 12:30–22:30',
+    hoursText: '每天 12:30–22:30', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四五六日', '12:30-22:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '蘇-東山鴨頭', type: '燒烤炸物滷味', rating: null,
     address: '台南市善化區進學路1號',
     dishes: ['東山鴨頭'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至五 15:30–21:00；週六 15:00–21:00，週日休',
+    hoursText: '週一至五 15:30–21:00；週六 15:00–21:00，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['一二三四五', '15:30-21:00'], ['六', '15:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '港仔厨房', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路207號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–21:00，週一休', hoursNote: '營業時間來源沒寫日期，下午可能休息',
+    hours: [['二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '玉禾田越南美食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路46號',
+    dishes: ['牛肉河粉', '炸春捲', '涼拌木瓜絲'], order: null,
+    price: '$60–100', priceMin: 60, priceMax: 100,
+    hoursText: '週一至五 10:00–14:00；週六、日 10:00–20:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:00'], ['六日', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '千代婆婆', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路510號',
+    dishes: ['低溫烹調豚梅花豬排'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–14:00、17:00–21:00，週一休',
+    hours: [['二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '万滋商店（醬煎豬排）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中山路540之1號',
+    dishes: ['醬燒厚切煎豬排', '生薑燒豬排', '咖哩豬排'], order: null,
+    price: '$300–360', priceMin: 300, priceMax: 360,
+    hoursText: '週一、二、四至日 11:00–14:00、17:00–21:00，週三休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '爭鮮PLUS（善化店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中正路363號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:30', hoursNote: '營業時間取自搜尋摘要，來源沒寫公休日',
+    hours: [['一二三四五六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '原型披薩', type: '日韓異國料理', rating: null,
+    address: '台南市善化區中正路517號北側第四間',
+    dishes: ['經典瑪格麗特披薩', '綜合香草嫩雞披薩'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週三至日 16:00–21:00，週一、二休', hoursNote: '營業時間是約 6 年前的資料，可能有變；週一是否營業來源沒寫',
+    hours: [['三四五六日', '16:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '媽媽的越南美食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區仁愛路41號',
+    dishes: ['海鮮河粉', '牛肉乾河粉', '脆皮豬'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:00–14:30、16:30–19:30，週六、日休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四五', '10:00-14:30,16:30-19:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '海老大叔壽司本舖', type: '日韓異國料理', rating: null,
+    address: '台南市善化區仁愛路51之1號',
+    dishes: ['壽司'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 15:00–19:00，週一休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['二三四五六日', '15:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '大韓名鍋韓式料理（善化信義店）', type: '日韓異國料理', rating: null,
     address: '台南市善化區信義路166號',
@@ -425,6 +993,146 @@ const STORES = [
     hoursText: '每天 11:00–21:00',
     hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '牛匠太郎（善化店）', type: '日韓異國料理', rating: null,
+    address: '台南市善化區和平路184號',
+    dishes: ['雪花牛肉丼', '雪花豚肉丼', '山盛牛肉丼'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；來源沒寫公休日，出發前請確認',
+    hours: [['一二三四五六日', '11:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '泰味食足', type: '日韓異國料理', rating: null,
+    address: '台南市善化區大成路262、266號',
+    dishes: ['月亮蝦餅', '打拋豬', '鳳梨炒飯'], order: null,
+    price: '$200–400', priceMin: 200, priceMax: 400,
+    hoursText: '每天 11:00–14:00、17:00–21:00',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '櫻桃和風洋食', type: '日韓異國料理', rating: null,
+    address: '台南市善化區大成路331號',
+    dishes: ['巨無霸牛排（22oz）', '打拋豬', '泰北咖哩雞腿煲'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 11:00–14:00、17:00–21:00，週二休', hoursNote: '營業時間是約 7 年前的資料，可能有變',
+    hours: [['一三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '豚吉屋豚骨拉麵', type: '日韓異國料理', rating: null,
+    address: '台南市善化區大成路359號',
+    dishes: ['豚骨拉麵', '紅油擔擔豚骨拉麵（限定）', '雞豚W雙湯（期間限定）'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至三、五至日 11:00–13:30、17:00–20:30，週四休',
+    hours: [['一二三五六日', '11:00-13:30,17:00-20:30']], holidays: ['2027-01-01'], checkedAt: '2026-12-24' },
+
+  { name: '印度能量餐飲', type: '日韓異國料理', rating: null,
+    address: '台南市善化區大成路432之2號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至五 11:30–14:30、16:30–21:30；週六、日 12:00–14:30、17:00–22:30，週一休',
+    hours: [['二三四五', '11:30-14:30,16:30-21:30'], ['六日', '12:00-14:30,17:00-22:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '久丼日式料理', type: '日韓異國料理', rating: null,
+    address: '台南市善化區建國路139號',
+    dishes: ['特盛海景丼飯', '藥燉羊肉鍋', '壽喜燒豬肉'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週三至日 11:00–13:00、17:00–20:00，週一、二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 2 月）',
+    hours: [['三四五六日', '11:00-13:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '神武日本拉麵', type: '日韓異國料理', rating: null,
+    address: '台南市善化區建國路140號',
+    dishes: ['火山修羅拉麵', '黃金味增拉麵'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、17:00–21:00', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '居久創意壽司', type: '日韓異國料理', rating: null,
+    address: '台南市善化區忠孝路61號',
+    dishes: ['卷卷杯壽司'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三至日 10:00–20:00，週二休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['一三四五六日', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '忞心食堂', type: '日韓異國料理', rating: null,
+    address: '台南市善化區忠孝路8號',
+    dishes: ['打拋豬'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:30–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '11:30-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麵家壹霖丸', type: '日韓異國料理', rating: null,
+    address: '台南市善化區文昌路12號',
+    dishes: ['濃厚白湯拉麵', '清湯拉麵淡儷', '叉燒飯'], order: null,
+    price: '$200–250', priceMin: 200, priceMax: 250,
+    hoursText: '週三至五 17:30–21:00；週六 11:30–14:00、17:30–20:30；週日 11:30–14:00，週一、二休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['三四五', '17:30-21:00'], ['六', '11:30-14:00,17:30-20:30'], ['日', '11:30-14:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'HiDO Curry', type: '日韓異國料理', rating: null,
+    address: '台南市善化區民生路420號',
+    dishes: ['炸豬排咖哩飯', '喀滋豬排丼', '牛丼'], order: null,
+    price: '$83–153', priceMin: 83, priceMax: 153,
+    hoursText: '週一至五 11:00–14:00、16:30–20:30，週六、日休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-14:00,16:30-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '老外的壽司', type: '日韓異國料理', rating: null,
+    address: '台南市善化區興華路319號',
+    dishes: ['炸蝦壽司', '龍蝦沙拉壽司'], order: null,
+    price: '約 $100', priceMin: 100, priceMax: 100,
+    hoursText: '週一至五 11:00–13:30、16:30–20:00；週六 10:00–13:00，週日休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五', '11:00-13:30,16:30-20:00'], ['六', '10:00-13:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '双赫日式拉麵', type: '日韓異國料理', rating: null,
+    address: '台南市善化區進學路12號',
+    dishes: ['雞白湯拉麵', '柚子鹽味拉麵', '辛口雞拉麵'], order: null,
+    price: '約 $200', priceMin: 200, priceMax: 200,
+    hoursText: '週一、二、四至日 11:00–14:00、17:00–20:30，週三休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二四五六日', '11:00-14:00,17:00-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '唯咖喱', type: '日韓異國料理', rating: null,
+    address: '台南市善化區進學路22號',
+    dishes: ['養生雞湯', '咖喱套餐'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五、日 11:00–14:00、17:00–20:00，週六休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五日', '11:00-14:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化素食', type: '素食', rating: null,
+    address: '台南市善化區中和街9號',
+    dishes: ['當歸湯', '竹筍素肉', '綜合蔬菜炸物'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 05:30–13:30', hoursNote: '營業時間是約 6 年前的資料，可能有變',
+    hours: [['一二三四五六日', '05:30-13:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '麒珍素食', type: '素食', rating: null,
+    address: '台南市善化區中山路304之2號',
+    dishes: ['素燥飯', '人蔘蓮子湯', '麻油麵線'], order: null,
+    price: '$35–120', priceMin: 35, priceMax: 120,
+    hoursText: '週一至五、日 10:00–13:30、16:00–19:00，週六休',
+    hours: [['一二三四五日', '10:00-13:30,16:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '兒本蔬食餐廳（善化店）', type: '素食', rating: null,
+    address: '台南市善化區中華路17號',
+    dishes: ['金黃流蝦燉飯', '黑鑽松露義大利麵', '巴斯克蛋糕'], order: null,
+    price: '約 $450', priceMin: 450, priceMax: 450,
+    hoursText: '每天 11:00–14:30、17:00–21:00', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五六日', '11:00-14:30,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化素食炸炸與杏鮑菇', type: '素食', rating: null,
+    address: '台南市善化區大同路395號',
+    dishes: ['炒飯', '鍋燒意麵', '菇菇大魷魚（串）'], order: null,
+    price: '$30–100', priceMin: 30, priceMax: 100,
+    hoursText: '週一至六 13:00–19:00，週日休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一二三四五六', '13:00-19:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '萬德福素食鹹酥雞（善化店）', type: '素食', rating: null,
+    address: '台南市善化區忠孝路1之3號',
+    dishes: ['招牌香G排', '獨家臭G排'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 15:30–22:00，週一休',
+    hours: [['二三四五六日', '15:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '台灣鯛魚燒（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路127號',
+    dishes: ['杜拜巧克力鯛魚燒'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 13:00–18:00，週六、日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 4 月）；營業時間是約 1 年前的資料，可能有變',
+    hours: [['一二三四五', '13:00-18:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '雪森菓堂（日式刨冰）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路138號',
     dishes: ['日式刨冰', '白玉紅豆湯'], order: null,
@@ -436,8 +1144,22 @@ const STORES = [
     address: '台南市善化區中山路199號',
     dishes: ['招牌凍圓', '仙草凍圓', '芋圓／地瓜圓'], order: null,
     price: '$55–65', priceMin: 55, priceMax: 65,
-    hoursText: '每天 10:00–22:00',
+    hoursText: '每天 10:00–22:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '621 Studio', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路214之1號',
+    dishes: ['靜岡焙茶巴斯克', '小山園抹茶草莓戚風', '草莓伯爵卡士達塔'], order: null,
+    price: '$125–230', priceMin: 125, priceMax: 230,
+    hoursText: '週三至六 12:30–18:30，週一、二、日休', hoursNote: '營業日依 12 月公休表推得，其他月份可能不同',
+    hours: [['三四五六', '12:30-18:30']], holidays: ['2026-12-01', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-13', '2026-12-14', '2026-12-15', '2026-12-20', '2026-12-21', '2026-12-22', '2026-12-27', '2026-12-28', '2026-12-29'], checkedAt: '2026-12-23' },
+
+  { name: '小皮球手作烘焙坊', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路276號',
+    dishes: ['餐包', '吐司', '檸檬塔'], order: null,
+    price: '$35–55', priceMin: 35, priceMax: 55,
+    hoursText: '週一至四、日 12:00–20:30，週五、六休', hoursNote: '營業時間是約 2 年前的資料，公休日是約 5 年前的資料，可能有變',
+    hours: [['一二三四日', '12:00-20:30']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '烘豆匠咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路283之1號',
@@ -446,11 +1168,18 @@ const STORES = [
     hoursText: '週一 09:00–17:00；週二至六 10:00–19:00，週日休',
     hours: [['一', '09:00-17:00'], ['二三四五六', '10:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '甜在心脆皮爆漿紅豆餅', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路377號（4號店）',
+    dishes: ['紅豆餅', '紅豆奶油餅'], order: null,
+    price: '約 $15', priceMin: 15, priceMax: 15,
+    hoursText: '週二至五 10:00–17:00；週六、日 07:00–12:00，週一休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['二三四五', '10:00-17:00'], ['六日', '07:00-12:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '福興號蘇家百年冰店', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路377號（善化市場店11，入口近中和街）',
     dishes: ['六種配料剉冰', '麵茶冰', '粉粿'], order: null,
     price: '$50–60', priceMin: 50, priceMax: 60,
-    hoursText: '每天 08:30–17:00（售完為止）',
+    hoursText: '每天 08:30–17:00（售完為止）', hoursNote: '營業時間是約 2 年前的資料，可能有變',
     hours: [['一二三四五六日', '08:30-17:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '烏妲咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
@@ -464,14 +1193,28 @@ const STORES = [
     address: '台南市善化區中山路463號',
     dishes: ['德式香腸鬆餅', '藍莓鬆餅', '豆漿咖啡'], order: null,
     price: '$65–95', priceMin: 65, priceMax: 95,
-    hoursText: '每天 07:00–19:00',
+    hoursText: '每天 07:00–19:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五六日', '07:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '貝殼小姐雞蛋糕（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路514號',
+    dishes: ['雞蛋糕'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:30–20:00，週一休', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['二三四五六日', '11:30-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '清雅黑砂糖刨冰', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中山路55號',
+    dishes: ['古早味選料刨冰'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 10:30–20:00，週六、日休', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 1 月）；營業時間是約 4 年前的資料，可能有變',
+    hours: [['一二三四五', '10:30-20:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '豆先生傳統豆花', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區中山路67號',
     dishes: ['綠豆湯', '手工豆花'], order: null,
     price: '約 $40', priceMin: 40, priceMax: 40,
-    hoursText: '每天 10:00–21:00',
+    hoursText: '每天 10:00–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '路易莎咖啡（台南善化門市）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
@@ -481,11 +1224,18 @@ const STORES = [
     hoursText: '每天 07:00–19:00',
     hours: [['一二三四五六日', '07:00-19:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '真饌軒綠豆湯（善化店）', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區中正路511號',
+    dishes: ['紫米紅豆粥', '紅豆湯圓', '客家麻糬'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至五 09:40–21:00；週六、日 10:00–21:00',
+    hours: [['一二三四五', '09:40-21:00'], ['六日', '10:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '張家剉冰&湯圓（善化市場）', type: '咖啡甜點冰品', meals: ['breakfast', 'lunch'], rating: null,
     address: '台南市善化區中興路74號',
     dishes: ['剉冰', '湯圓'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '每天 07:00–14:00',
+    hoursText: '每天 07:00–14:00', hoursNote: '營業時間來源沒寫日期，可能有變',
     hours: [['一二三四五六日', '07:00-14:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '92度半咖啡（善化號）', type: '咖啡甜點冰品', meals: ['breakfast', 'tea'], rating: null,
@@ -523,11 +1273,18 @@ const STORES = [
     hoursText: '週一至四、日 09:30–22:00，週五、六休',
     hours: [['一二三四日', '09:30-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: 'NAÜN Coffee', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區民族路105號',
+    dishes: ['檸檬千層蛋糕', '巧克力千層蛋糕', '起士冰淇淋可頌鬆餅'], order: null,
+    price: '$90–150', priceMin: 90, priceMax: 150,
+    hoursText: '週一至三、五 09:30–19:00；週六、日 09:30–18:00，週四休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三五', '09:30-19:00'], ['六日', '09:30-18:00']], holidays: ['2026-12-03', '2026-12-10', '2026-12-17', '2026-12-23', '2026-12-24', '2026-12-31'], checkedAt: '2026-12-24' },
+
   { name: '光文茶園', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
     address: '台南市善化區民權路267號',
     dishes: ['光文茶'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週一至五 14:00–23:00；週六、日 11:00–23:00',
+    hoursText: '週一至五 14:00–23:00；週六、日 11:00–23:00', hoursNote: '營業時間是約 5 年前的資料，可能有變',
     hours: [['一二三四五', '14:00-23:00'], ['六日', '11:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
 
   { name: '守夏留晴豆花城', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
@@ -537,12 +1294,89 @@ const STORES = [
     hoursText: '週一至六 11:00–22:00，週日休',
     hours: [['一二三四五六', '11:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '宇宙光咖啡', type: '咖啡甜點冰品', meals: ['tea'], rating: null,
+    address: '台南市善化區進學路2號',
+    dishes: ['Espresso'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至四 09:00–16:00；週五至日 09:00–17:00，週一休',
+    hours: [['二三四', '09:00-16:00'], ['五六日', '09:00-17:00']], holidays: ['2026-12-26~2026-12-28'], checkedAt: '2026-12-23' },
+
+  { name: '焗滋香披薩店', type: '餐廳', rating: null,
+    address: '台南市善化區中山路241號',
+    dishes: ['豪華總匯披薩', '和風章魚燒披薩', '茄汁肉醬焗烤飯／麵'], order: null,
+    price: '$80–190', priceMin: 80, priceMax: 190,
+    hoursText: '週三至五 10:30–13:00、15:30–20:00；週六 10:00–20:00，週一、二、日休', hoursNote: '營業時間是約 1 年前的資料，可能有變',
+    hours: [['三四五', '10:30-13:00,15:30-20:00'], ['六', '10:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '達美樂披薩（善化南科店）', type: '餐廳', rating: null,
+    address: '台南市善化區中山路281之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、日 11:00–21:00；週五、六 11:00–22:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四日', '11:00-21:00'], ['五六', '11:00-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '317熱炒', type: '餐廳', rating: null,
+    address: '台南市善化區中山路317號',
+    dishes: ['海鮮炒麵', '蝦仁蛋炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六、日 11:00–14:00、16:30–21:30，週五休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四六日', '11:00-14:00,16:30-21:30']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '吉品鐵板燒（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區中山路570之13號',
+    dishes: ['菲力', '梅花豬', '香煎比目魚'], order: null,
+    price: '$180–270', priceMin: 180, priceMax: 270,
+    hoursText: '每天 11:00–15:30、16:30–21:30',
+    hours: [['一二三四五六日', '11:00-15:30,16:30-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '後頭厝', type: '餐廳', rating: null,
+    address: '台南市善化區中山路571號',
+    dishes: ['泰式椒麻雞', '一品松坂肉', '櫻花蝦炒飯'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 17:30–22:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 3 月）；營業時間是約 9 年前的資料，可能有變',
+    hours: [['一二三四五六日', '17:30-22:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '板塊牛排（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區中正路383號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–21:30', hoursNote: '營業時間取自搜尋摘要，日期不明',
+    hours: [['一二三四五六日', '11:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: '宸上熱炒', type: '餐廳', rating: null,
     address: '台南市善化區中正路393號',
     dishes: ['海鮮熱炒', '炒飯', '炒麵'], order: null,
     price: null, priceMin: null, priceMax: null,
-    hoursText: '週二至六 16:00–23:00，週一、日休',
+    hoursText: '週二至六 16:00–23:00，週一、日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
     hours: [['二三四五六', '16:00-23:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '八饌', type: '餐廳', rating: null,
+    address: '台南市善化區中興路198號',
+    dishes: ['櫻桃鴨', '活鰻料理', '熱炒海鮮'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–14:00、17:00–21:30，週一休',
+    hours: [['二三四五六日', '11:00-14:00,17:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '荳樂小食堂', type: '餐廳', rating: null,
+    address: '台南市善化區中興路58號',
+    dishes: ['咖哩飯', '鍋燒'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至四、六、日 11:00–20:00；週五 11:00–17:00',
+    hours: [['一二三四六日', '11:00-20:00'], ['五', '11:00-17:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'Yo義思（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區光復三街6號',
+    dishes: ['招牌起司焗蛋', '青醬義大利麵', '剝皮辣椒雞鍋'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週二至日 11:00–14:30、17:00–21:00，週一休',
+    hours: [['二三四五六日', '11:00-14:30,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'LA時尚川菜（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區光復路48號',
+    dishes: ['樟茶烤鴨', '脆皮鴨肉湯包', '川麻口水雞'], order: null,
+    price: '約 $656', priceMin: 656, priceMax: 656,
+    hoursText: '每天 11:00–14:00、17:00–21:30',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:30']], holidays: [], checkedAt: '2026-12-24' },
 
   { name: '肯德基', type: '餐廳', rating: null,
     address: '台南市善化區光復路51號',
@@ -565,6 +1399,13 @@ const STORES = [
     hoursText: '週一至五 11:00–14:30、17:00–21:00；週六、日 11:00–15:00、17:00–21:00',
     hours: [['一二三四五', '11:00-14:30,17:00-21:00'], ['六日', '11:00-15:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '三鮮台海鮮平價料理', type: '餐廳', rating: null,
+    address: '台南市善化區光復路810號',
+    dishes: ['合菜'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一、三、四、六、日 17:00–21:00；週二 11:00–14:00、17:00–21:00；週五 11:00–23:00', hoursNote: '不確定是否還在營業（最後查到的動態是 2026 年 5 月）；營業時間是約 5 年前的資料，可能有變',
+    hours: [['一三四六日', '17:00-21:00'], ['二', '11:00-14:00,17:00-21:00'], ['五', '11:00-23:00']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: 'MEGOPUN Hamburger', type: '餐廳', rating: null,
     address: '台南市善化區大同路130號',
     dishes: ['手作美式漢堡', '和牛吐司套餐', '豬肉瑪芬蛋堡'], order: null,
@@ -586,6 +1427,13 @@ const STORES = [
     hoursText: '週一至六 11:00–14:00、17:00–21:00，週日休',
     hours: [['一二三四五六', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-23' },
 
+  { name: '阿美小吃部無菜單古早味', type: '餐廳', rating: null,
+    address: '台南市善化區建國路178號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 10:30–14:30，週日休',
+    hours: [['一二三四五六', '10:30-14:30']], holidays: [], checkedAt: '2026-12-24' },
+
   { name: 'Collage咖樂聚（善化店）', type: '餐廳', rating: null,
     address: '台南市善化區建國路339號',
     dishes: [], order: null,
@@ -597,15 +1445,64 @@ const STORES = [
     address: '台南市善化區文昌路31號',
     dishes: ['非裔飛天豬早午餐盤', '經典法式油封鴨'], order: null,
     price: '$200–400', priceMin: 200, priceMax: 400,
-    hoursText: '週二至日 10:00–22:00，週一休',
+    hoursText: '週二至日 10:00–22:00，週一休', hoursNote: '營業時間是約 4 年前的資料，可能有變',
     hours: [['二三四五六日', '10:00-22:00']], holidays: [], checkedAt: '2026-12-23' },
+
+  { name: '阿根廷牛排館', type: '餐廳', rating: null,
+    address: '台南市善化區民權路288號',
+    dishes: ['無骨牛小排', '沙朗牛排', '客家小炒'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週三至五 11:00–13:00、17:30–20:00；週六、日 11:00–13:00、17:00–20:00，週一、二休',
+    hours: [['三四五', '11:00-13:00,17:30-20:00'], ['六日', '11:00-13:00,17:00-20:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '斗室食所', type: '餐廳', rating: null,
+    address: '台南市善化區民權路37號',
+    dishes: ['紅茶漬雞腿冷盤'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一至六 18:00–隔天 01:00，週日休', hoursNote: '營業時間是約 5 年前的資料，可能有變',
+    hours: [['一二三四五六', '18:00-25:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '思犇牛排（善化店）', type: '餐廳', rating: null,
+    address: '台南市善化區民權路98之1號',
+    dishes: [], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '週一 11:00–21:00；週三至日 11:00–14:00、17:00–21:00，週二休', hoursNote: '營業時間是約 2 年前的資料，可能有變',
+    hours: [['一', '11:00-21:00'], ['三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: 'CC麻辣館', type: '餐廳', rating: null,
+    address: '台南市善化區民生路286號',
+    dishes: ['酸辣粉', '燃麵', '乾鍋'], order: null,
+    price: '約 $200', priceMin: 200, priceMax: 200,
+    hoursText: '週一至五 11:00–14:00、16:50–20:30；週六 11:30–14:30、16:50–20:30，週日休', hoursNote: '營業時間是約 3 年前的資料，可能有變',
+    hours: [['一二三四五', '11:00-14:00,16:50-20:30'], ['六', '11:30-14:30,16:50-20:30']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '善化大吉利來客多牛排', type: '餐廳', rating: null,
+    address: '台南市善化區民生路403號',
+    dishes: ['厚片豬排'], order: null,
+    price: '$130–370', priceMin: 130, priceMax: 370,
+    hoursText: '每天 17:00–21:00', hoursNote: '來源沒寫公休日，中午是否營業請先確認',
+    hours: [['一二三四五六日', '17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '新萬香餐廳', type: '餐廳', rating: null,
+    address: '台南市善化區民生路432號',
+    dishes: ['白鯧魚米粉', '醉蝦'], order: null,
+    price: null, priceMin: null, priceMax: null,
+    hoursText: '每天 11:00–14:00、17:00–21:00', hoursNote: '營業時間來源沒寫日期，可能有變',
+    hours: [['一二三四五六日', '11:00-14:00,17:00-21:00']], holidays: [], checkedAt: '2026-12-24' },
+
+  { name: '洋食堂', type: '餐廳', rating: null,
+    address: '台南市善化區興農路10號',
+    dishes: ['西式排餐', '健康餐盒', '菜粿（節令預訂）'], order: null,
+    price: '約 $400', priceMin: 400, priceMax: 400,
+    hoursText: '每天 11:00–14:00', hoursNote: '近期貼文多為預購和餐盒，內用請先詢問',
+    hours: [['一二三四五六日', '11:00-14:00']], holidays: [], checkedAt: '2026-12-24' },
   /* ==== BUILD:END ==== */
 ];
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>善化今天吃什麼</title>
 <meta name="description" content="台南善化美食轉盤，早餐、午餐、下午茶、晚餐、宵夜都能抽，自動判斷今天哪些店有營業。">
-<meta name="theme-color" content="#FF6B35">
+<meta name="theme-color" content="#D92A1C">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -614,239 +1511,294 @@ const STORES = [
 <meta name="format-detection" content="telephone=no">
 <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
+<!-- 備援字型：子集（fonts/）沒收的字才會去抓 -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chiron-goround-tc@5.3.2/700.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/chiron-goround-tc@5.3.2/900.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/iansui@5.3.2/400.css" media="print" onload="this.media='all'">
 <style>
-  :root {
-    --orange: #FF6B35; --red: #E63946; --deep: #C1121F; --yellow: #FFC93C;
-    --brown: #5A2E0E; --muted: #8A5A2B; --line: #FFD9B3;
-  }
-  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-  html, body { margin: 0; }
-  [hidden] { display: none !important; }
-  body { overflow-x: hidden; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Heiti TC", sans-serif;
-    background: linear-gradient(180deg, #FFF3DF 0%, #FFE2BF 100%);
-    background-attachment: fixed;
-    color: var(--brown);
-    min-height: 100vh;
-    -webkit-text-size-adjust: 100%;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  }
-  button { font: inherit; color: inherit; cursor: pointer; }
-  .app { max-width: 560px; margin: 0 auto; padding: 12px 16px 40px; }
-  header { text-align: center; padding: 6px 0 2px; }
-  h1 { font-size: clamp(25px, 7.4vw, 34px); margin: 4px 0 2px; color: var(--red); letter-spacing: 1px; font-weight: 900; }
-  h1 .emoji { font-size: .9em; }
-  .clock { font-size: 14px; color: var(--muted); }
+/* 子集字型：只含目前店名與介面用到的字。新店名若有新字，會自動改用後面的 CDN 版 */
+@font-face{font-family:"SH Round";font-weight:700;font-display:swap;src:url(fonts/round-700.woff2) format("woff2")}
+@font-face{font-family:"SH Round";font-weight:900;font-display:swap;src:url(fonts/round-900.woff2) format("woff2")}
+@font-face{font-family:"SH Hand";font-display:swap;src:url(fonts/hand.woff2) format("woff2")}
+/* 一本糊頭點菜單：五種餐別＝五種紙色，兩個墨色（印刷藍、紅筆） */
+:root{
+  --paper:#F7F8F3; --ink:#1C3A8C; --pen:#D92A1C; --pen-text:#A8160C; --on-pen:#fff; --table:#AEB9C0;
+  --tint:color-mix(in srgb,var(--ink) 13%,var(--paper));
+  --hair:color-mix(in srgb,var(--ink) 38%,var(--paper));
+  --f-print:"SH Round","Chiron GoRound TC","PingFang TC","Microsoft JhengHei",sans-serif; --wb:900; --ws:700;
+  --f-hand:"SH Hand","Iansui","PingFang TC","Microsoft JhengHei",cursive;
+  --f-body:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;
+  --out:cubic-bezier(.23,1,.32,1); --drawer:cubic-bezier(.32,.72,0,1); --inout:cubic-bezier(.77,0,.175,1);
+  --D:clamp(500px,148vw,620px);
+}
+[data-meal=breakfast]{--paper:#FFE583}
+[data-meal=lunch]{--paper:#F7F8F3}
+[data-meal=tea]{--paper:#FFC6D0}
+[data-meal=dinner]{--paper:#BFE4C4}
+[data-meal=late]{--paper:#1B2D68;--ink:#DCE6FF;--pen:#FF6B4F;--pen-text:#FF9A85;--on-pen:#1B2D68;--table:#0E1738}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html{background:var(--table);-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);font:400 16px/1.6 var(--f-body);overflow-x:hidden;
+  padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0;padding:0;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--pen);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 
-  .seg { display: grid; grid-template-columns: repeat(5, 1fr); gap: 2px; background: #fff; border-radius: 18px; padding: 4px; margin: 12px 0 4px; box-shadow: 0 4px 14px rgba(230, 100, 30, .15); }
-  .seg button { min-height: 68px; min-width: 0; padding: 4px 0; border: 0; border-radius: 14px; background: transparent; font-size: 16px; white-space: nowrap; font-weight: 800; color: #B5652A; line-height: 1.2; transition: background .2s, color .2s; }
-  .seg button i { display: block; font-style: normal; font-size: 17px; }
-  .seg button small { display: block; font-size: 11px; font-weight: 500; opacity: .85; }
-  .seg button.on { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 3px 10px rgba(230, 57, 70, .35); }
+/* 紙本：上緣紅色糊頭，下緣露出後面幾張 */
+.pad{position:relative;max-width:620px;margin:0 auto 34px}
+.pad::before,.pad::after{content:"";position:absolute;inset:auto 5px -7px;height:20px;background:color-mix(in srgb,var(--paper) 84%,#000)}
+.pad::after{inset:auto 11px -13px;background:color-mix(in srgb,var(--paper) 72%,#000);z-index:-1}
+.glue{position:relative;z-index:3;height:12px;background:var(--pen)}
+.sheet{position:relative;z-index:1;background:var(--paper);overflow:clip;view-transition-name:sheet}
+.left{display:contents}
 
-  .wheel-area { position: relative; width: min(100%, 440px); margin: 22px auto 0; aspect-ratio: 1 / 1; }
-  .wheel-ring { position: absolute; inset: 0; border-radius: 50%; background: #fff; box-shadow: 0 12px 30px rgba(193, 18, 31, .28), 0 0 0 6px #FFB703 inset; padding: 9px; overflow: hidden; }
-  .wheel-ring > div { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; }
-  #wheel { width: 100%; height: 100%; display: block; border-radius: 50%; touch-action: none; user-select: none; -webkit-user-select: none; will-change: transform; }
-  .pointer { position: absolute; left: 50%; top: -14px; width: 36px; height: 46px; margin-left: -18px; z-index: 3; transform-origin: 50% 20%; filter: drop-shadow(0 3px 3px rgba(0,0,0,.3)); pointer-events: none; }
-  .hub { position: absolute; left: 50%; top: 50%; width: 21%; height: 21%; min-width: 56px; min-height: 56px; transform: translate(-50%, -50%); border-radius: 50%; border: 4px solid #fff; background: radial-gradient(circle at 35% 30%, #FF9A5A, var(--red)); color: #fff; font-size: clamp(18px, 5.5vw, 24px); font-weight: 900; box-shadow: 0 4px 12px rgba(0,0,0,.3); z-index: 2; }
-  .hub:disabled { background: #ccc; }
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:14px 16px 12px}
+h1{white-space:nowrap;font:var(--wb) clamp(32px,10.6vw,50px)/1.12 var(--f-print)}
+.when{flex:none;display:grid;grid-template-columns:auto auto;gap:2px 8px;align-items:end;font:var(--ws) 17px/1.2 var(--f-print)}
+.when b{font:400 21px/1.15 var(--f-hand);color:var(--pen-text);border-bottom:1.5px solid var(--ink);padding:0 4px;min-width:5.2em;text-align:center;font-variant-numeric:tabular-nums}
 
-  .spin-btn { display: block; width: 100%; min-height: 58px; margin: 22px 0 8px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #FFB703, #FF6B35 55%, var(--red)); color: #fff; font-size: 21px; font-weight: 900; letter-spacing: 2px; box-shadow: 0 6px 18px rgba(230, 57, 70, .4); transition: transform .1s; }
-  .spin-btn:active:not(:disabled) { transform: scale(.97); }
-  .spin-btn:disabled { background: #d9c7b5; box-shadow: none; color: #fff8ef; }
-  .count { text-align: center; font-size: 15px; color: var(--muted); margin: 0 0 6px; }
-  .count b { color: var(--red); font-size: 18px; }
-  .shuffle-btn { display: none; min-height: 44px; margin: 0 auto 6px; padding: 0 20px; border-radius: 999px; border: 2px solid var(--orange); background: #fff; color: var(--orange); font-size: 15px; font-weight: 800; }
-  .shuffle-btn.show { display: block; }
-  .shuffle-btn:disabled { opacity: .5; }
-  .notice { display: none; background: #FFF8D6; border: 2px dashed #F4A261; border-radius: 16px; padding: 12px 14px; margin: 10px 0; font-size: 15px; line-height: 1.6; text-align: center; }
-  .notice.show { display: block; }
-  .notice button { margin-top: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 0; background: var(--orange); color: #fff; font-weight: 700; }
+.meals{display:grid;grid-template-columns:repeat(5,1fr);border-block:2px solid var(--ink)}
+.meals button{position:relative;min-height:62px;min-width:0;border-left:1.5px solid var(--ink);font:var(--ws) clamp(16px,4.9vw,22px)/1.2 var(--f-print);white-space:nowrap;transition:background-color .15s ease}
+.meals button:first-child{border-left:0}
+.meals small{display:block;margin-top:3px;font:400 11px/1.2 var(--f-body)}
+.meals button:active{background:var(--tint)}
+svg.ink{position:absolute;overflow:visible;pointer-events:none;fill:none;stroke:var(--pen);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+svg.ink path{stroke-dasharray:1.02;stroke-dashoffset:0}
+svg.ink.draw path{animation:draw .34s var(--inout) both}
+@keyframes draw{from{stroke-dashoffset:1.02}}
 
-  .panel { background: #fff; border-radius: 20px; padding: 14px 14px 6px; margin: 14px 0; box-shadow: 0 4px 14px rgba(230, 100, 30, .12); }
-  .panel h3 { margin: 0 0 8px; font-size: 16px; color: var(--deep); }
-  .group { margin-bottom: 12px; }
-  .group-title { font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
-  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { min-height: 44px; padding: 0 15px; border-radius: 999px; border: 2px solid var(--line); background: #FFFAF3; font-size: 15px; font-weight: 700; color: #A0522D; }
-  .chip.on { background: var(--orange); border-color: var(--orange); color: #fff; }
-  .toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; border-top: 1px solid #FFEBD6; font-size: 16px; font-weight: 700; cursor: pointer; }
-  .toggle small { display: block; font-weight: 400; font-size: 12px; color: var(--muted); }
-  .toggle input { appearance: none; -webkit-appearance: none; flex: none; width: 54px; height: 32px; border-radius: 999px; background: #E8D6C3; position: relative; transition: background .2s; cursor: pointer; margin: 0; }
-  .toggle input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0,0,0,.25); transition: left .2s; }
-  .toggle input:checked { background: var(--orange); }
-  .toggle input:checked::after { left: 25px; }
-  .recent-list { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 12px; font-size: 14px; }
-  .recent-list span { background: #FFF1E0; border-radius: 999px; padding: 6px 12px; }
-  .recent-list .empty { background: none; padding: 6px 0; color: var(--muted); }
-  .link-btn { min-height: 44px; border: 0; background: none; color: var(--red); font-size: 14px; font-weight: 700; padding: 0 4px; text-decoration: underline; }
+/* 轉盤：放大到超出紙面，只看上半圈，店名直書 */
+.stage{position:relative;height:calc(var(--D)/2 + 128px);overflow:hidden;touch-action:pan-y}
+.wheel{position:absolute;left:50%;top:50px;width:var(--D);height:var(--D);margin-left:calc(var(--D)/-2);border-radius:50%;will-change:transform;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab}
+.wheel:active{cursor:grabbing}
+.pen{position:absolute;z-index:3;left:50%;top:-22px;width:30px;height:98px;margin-left:-15px;transform-origin:50% 0;pointer-events:none}
+.hub{position:absolute;z-index:2;left:50%;top:calc(50px + var(--D)/2);width:134px;height:134px;margin:-67px 0 0 -67px;border-radius:50%;background:var(--pen);color:var(--on-pen);box-shadow:0 0 0 6px var(--paper),0 0 0 8px var(--ink);font:var(--wb) 74px/1 var(--f-print);transition:transform .16s var(--out),background-color .2s ease}
+.hub span{display:block;transform:translateY(-2px)}
+.hub:active:not(:disabled){transform:scale(.94)}
+.hub:disabled{cursor:default}
+.hub.spinning{transform:scale(.94)}
+.hub.none{background:var(--hair)}
+.empty{position:absolute;z-index:2;inset:96px 24px auto;text-align:center;font:var(--ws) 22px/1.45 var(--f-print)}
+.empty button{margin-top:10px;min-height:46px;padding:0 20px;border:2px solid var(--ink);background:var(--paper);font-size:19px}
 
-  details.panel summary { min-height: 44px; display: flex; align-items: center; font-size: 16px; font-weight: 800; color: var(--deep); cursor: pointer; list-style: none; }
-  details.panel summary::-webkit-details-marker { display: none; }
-  details.panel summary::after { content: "▾"; margin-left: auto; transition: transform .2s; }
-  details[open].panel summary::after { transform: rotate(180deg); }
-  .status-search { width: 100%; min-height: 44px; margin-bottom: 8px; padding: 0 14px; border: 2px solid var(--line); border-radius: 999px; background: #FFFAF3; color: inherit; font: inherit; font-size: 16px; }
-  .status-hint { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
-  .status-list { list-style: none; margin: 0; padding: 0 0 8px; }
-  .status-list li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-top: 1px solid #FFEBD6; font-size: 14px; }
-  .status-list .nm { font-weight: 700; font-size: 15px; }
-  .status-list .hr { color: var(--muted); font-size: 13px; margin-top: 2px; }
-  .badge { flex: none; display: inline-block; min-width: 64px; text-align: center; border-radius: 999px; padding: 3px 8px; font-size: 12px; font-weight: 800; color: #fff; }
-  .badge.open { background: #2A9D8F; }
-  .badge.rest { background: #F4A261; }
-  .badge.off { background: #9B9B9B; }
-  .foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 18px; line-height: 1.6; }
-  .foot a { color: var(--red); font-weight: 700; }
-  .foot-report { display: inline-flex; align-items: center; min-height: 44px; font-size: 14px; }
-  .r-report { display: block; text-align: center; padding: 14px 0 2px; font-size: 13px; color: var(--muted); }
+.bar{position:sticky;top:0;z-index:4;display:flex;align-items:center;gap:10px;min-height:58px;padding:6px 16px;background:var(--paper);border-block:2px solid var(--ink);font:var(--ws) 18px/1.25 var(--f-print)}
+.bar p{flex:1}
+.bar small{display:block;font:400 13px/1.3 var(--f-body)}
+.bar b{display:inline-block;font:400 27px/1 var(--f-hand);color:var(--pen-text);padding:0 3px;font-variant-numeric:tabular-nums}
+.line-btn{flex:none;min-height:44px;padding:0 14px;border:2px solid var(--ink);font:var(--ws) 18px/1 var(--f-print);transition:transform .16s var(--out),background-color .15s ease}
+.line-btn:active{transform:scale(.96);background:var(--tint)}
+.line-btn:disabled{opacity:.45}
+.mini{flex:none;height:44px;padding:0 18px;background:var(--pen);color:var(--on-pen);font:var(--ws) 22px/1 var(--f-print);transition:transform .16s var(--out)}
+.mini:active{transform:scale(.96)}
+.mini:disabled{background:var(--hair)}
 
-  /* 結果卡片 */
-  .overlay { position: fixed; inset: 0; z-index: 50; background: rgba(70, 25, 0, .55); display: none; align-items: center; justify-content: center; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
-  .overlay.show { display: flex; animation: fade .25s ease; }
-  .card { position: relative; width: 100%; max-width: 460px; max-height: calc(100vh - 32px); overflow-y: auto; background: #fff; border-radius: 26px; padding: 22px 18px 18px; box-shadow: 0 20px 50px rgba(0,0,0,.35); border-top: 8px solid var(--orange); }
-  .overlay.show .card { animation: pop .6s cubic-bezier(.2, 1.5, .4, 1); }
-  .close-x { position: absolute; top: 6px; right: 6px; width: 44px; height: 44px; border: 0; background: none; font-size: 24px; color: #b08060; }
-  .r-label { text-align: center; font-size: 14px; font-weight: 700; color: var(--muted); }
-  .r-name { text-align: center; font-size: clamp(24px, 7vw, 30px); margin: 4px 0 8px; color: var(--red); line-height: 1.25; font-weight: 900; }
-  .r-meta { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-  .r-meta span { border-radius: 999px; padding: 5px 12px; font-size: 14px; font-weight: 800; }
-  .r-rate { background: #FFF3C4; color: #B7791F; }
-  .r-type { background: #FFE3D3; color: #C0461B; }
-  .r-status { color: #fff; }
-  .r-status.open { background: #2A9D8F; } .r-status.rest { background: #F4A261; } .r-status.off { background: #9B9B9B; }
-  .r-rows { margin: 0; }
-  .r-rows > div { display: grid; grid-template-columns: 5.2em 1fr; gap: 8px; padding: 9px 0; border-top: 1px dashed #FFD3A8; font-size: 15px; line-height: 1.55; }
-  .r-rows dt { font-weight: 800; color: var(--muted); }
-  .r-rows dd { margin: 0; }
-  .dish { display: inline-block; background: #FFF1E0; border-radius: 8px; padding: 1px 8px; margin: 2px 4px 2px 0; }
-  .btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 52px; border-radius: 16px; border: 0; font-size: 17px; font-weight: 800; text-decoration: none; margin-top: 10px; }
-  .btn-map { background: #fff; color: #1A73E8; border: 2px solid #1A73E8; }
-  .btn-go { background: linear-gradient(135deg, #FF8C42, var(--red)); color: #fff; box-shadow: 0 4px 12px rgba(230, 57, 70, .35); }
-  .btn-again { background: #FFF1E0; color: #A0522D; }
-  .btn-row { display: grid; grid-template-columns: 1.3fr 1fr; gap: 10px; }
-  .r-note { margin: 10px 0 2px; font-size: 13px; color: #B5452B; background: #FFF4EE; border-radius: 10px; padding: 8px 10px; line-height: 1.5; }
+/* 表格式篩選 */
+.row{display:grid;grid-template-columns:74px 1fr;border-bottom:1.5px solid var(--ink)}
+.row>h3{display:flex;align-items:center;justify-content:center;padding:8px;text-align:center;font:var(--ws) 19px/1.15 var(--f-print);border-right:1.5px solid var(--ink);background:var(--tint)}
+.price{display:grid;grid-template-columns:repeat(4,1fr)}
+.price button{position:relative;min-height:54px;font:var(--ws) clamp(13.5px,3.9vw,17px)/1.1 var(--f-print);white-space:nowrap}
+.types{display:grid;grid-template-columns:1fr 1fr}
+.opt{position:relative;display:flex;align-items:center;gap:5px;width:100%;min-height:46px;padding:0 7px 0 8px;text-align:left;font:var(--ws) clamp(14px,4vw,17px)/1.2 var(--f-print);cursor:pointer;transition:background-color .15s ease}
+.types .opt{border-bottom:1px solid var(--hair)}
+.types .opt:nth-child(odd){border-right:1px solid var(--hair)}
+.types .opt:nth-last-child(-n+2){border-bottom:0}
+.opt i{flex:none;width:19px;height:19px;border:2px solid var(--ink)}
+.opt em{margin-left:auto;font:400 17px/1 var(--f-hand);opacity:.85}
+.opt.zero:not([aria-pressed=true]){opacity:.5}
+.opt:active{background:var(--tint)}
+.opt svg.ink{left:7px;top:50%;width:32px;height:32px;margin-top:-23px}
+.opt input{position:absolute;opacity:0;width:100%;height:100%;inset:0;margin:0;cursor:pointer}
+.opt:has(input:focus-visible){outline:3px solid var(--pen);outline-offset:-3px}
+.stack .opt+.opt{border-top:1px solid var(--hair)}
+.recent{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;min-height:54px;padding:8px 12px;font:400 19px/1.35 var(--f-hand);color:var(--pen-text)}
+.recent .none{color:inherit;font-size:17px}
+.recent button{min-height:44px;color:var(--ink);font:var(--ws) 17px/1 var(--f-print);text-decoration:underline;text-underline-offset:4px}
 
-  .toast { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(30px); background: rgba(90, 46, 14, .92); color: #fff; padding: 12px 20px; border-radius: 999px; font-size: 15px; font-weight: 700; opacity: 0; transition: .3s; z-index: 70; pointer-events: none; white-space: nowrap; }
-  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-  #confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+details>summary{display:flex;align-items:center;justify-content:space-between;min-height:58px;padding:0 16px;font:var(--ws) 21px/1.2 var(--f-print);cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:11px;height:11px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s var(--out)}
+details[open]>summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.find{display:block;width:calc(100% - 32px);height:48px;margin:0 16px 8px;padding:0 4px;border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;font:400 20px/1 var(--f-hand)}
+.find::placeholder{color:inherit;opacity:.65}
+.hint{padding:0 16px 8px;font-size:13px}
+.list{list-style:none;border-top:1.5px solid var(--ink)}
+.list li{display:grid;grid-template-columns:74px 1fr;border-bottom:1px solid var(--hair);content-visibility:auto;contain-intrinsic-size:auto 64px}
+.list .st{display:flex;align-items:center;justify-content:center;font:var(--ws) 17px/1.1 var(--f-print)}
+.list .open .st{background:var(--ink);color:var(--paper)}
+.list .off{opacity:.62}
+.list .nm{font:var(--ws) 20px/1.25 var(--f-print)}
+.list div{padding:9px 14px;font-size:13.5px;line-height:1.5}
+.list .old{display:block;color:var(--pen-text);font:400 16px/1.35 var(--f-hand)}
+.foot{padding:18px 16px 26px;font-size:12px;line-height:1.75}
+.foot a{color:inherit}
+.foot .report{display:inline-flex;align-items:center;min-height:44px;font:var(--ws) 17px/1.2 var(--f-print);text-underline-offset:4px}
+.r-report{display:block;width:fit-content;margin:12px auto 0;padding:12px;color:inherit;font-size:13px}
 
-  @keyframes pop { 0% { transform: scale(.4); opacity: 0; } 60% { transform: scale(1.06); opacity: 1; } 80% { transform: scale(.97); } 100% { transform: scale(1); } }
-  @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes wiggle { 0% { transform: rotate(0); } 40% { transform: rotate(-14deg); } 100% { transform: rotate(0); } }
-  .pointer.tick { animation: wiggle .12s ease-out; }
-  @media (prefers-reduced-motion: reduce) { .overlay.show .card { animation: none; } }
+/* 結果：撕下來的那一張 */
+dialog{width:min(100%,520px);max-width:none;max-height:92dvh;margin:auto auto 0;padding:0;border:0;color:var(--ink);background:none;overflow:visible;
+  transform:translateY(104%);transition:transform .24s cubic-bezier(.4,0,1,1),overlay .24s allow-discrete,display .24s allow-discrete}
+dialog[open]{transform:none;transition:transform .44s var(--drawer),overlay .44s allow-discrete,display .44s allow-discrete}
+@starting-style{dialog[open]{transform:translateY(104%)}}
+dialog::backdrop{background:rgb(10 16 40/0);transition:background-color .24s ease,overlay .24s allow-discrete,display .24s allow-discrete}
+dialog[open]::backdrop{background:rgb(10 16 40/.5)}
+@starting-style{dialog[open]::backdrop{background:rgb(10 16 40/0)}}
+.slip{position:relative;max-height:92dvh;overflow:auto;overscroll-behavior:contain;background:var(--paper);padding:26px 18px calc(18px + env(safe-area-inset-bottom));
+  --t:9px;-webkit-mask:conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/calc(var(--t)*2) var(--t) repeat-x,linear-gradient(#000 0 0) 0 calc(var(--t) - .5px)/100% 100% no-repeat;
+  mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) top/calc(var(--t)*2) var(--t) repeat-x,linear-gradient(#000 0 0) 0 calc(var(--t) - .5px)/100% 100% no-repeat}
+.slip.thud{animation:thud .22s var(--out)}
+@keyframes thud{30%{transform:translateY(3px) rotate(-.25deg)}}
+.x{position:absolute;right:6px;top:14px;width:48px;height:48px}
+.x::before,.x::after{content:"";position:absolute;left:14px;top:23px;width:20px;height:2.5px;background:var(--ink);transform:rotate(45deg)}
+.x::after{transform:rotate(-45deg)}
+.r-top{font:var(--ws) 18px/1.2 var(--f-print)}
+.name{position:relative;width:fit-content;max-width:100%;margin:12px auto 20px;padding:17px 26px 15px}
+.name h2:focus{outline:0}
+.name h2{font:var(--wb) clamp(36px,11vw,56px)/1.08 var(--f-print);text-align:center;text-wrap:balance}
+.name h2 small{display:block;margin-top:4px;font-size:.46em}
+.name svg.ink{stroke-width:4}
+.name svg.ink.draw path{animation-duration:.52s;animation-delay:.24s}
+dl.tb{border:2px solid var(--ink);border-bottom:0}
+dl.tb>div{display:grid;grid-template-columns:86px 1fr;border-bottom:1.5px solid var(--ink)}
+dl.tb>div:last-child{border-bottom-width:2px}
+dl.tb dt{display:flex;align-items:center;padding:8px 10px;font:var(--ws) 17px/1.15 var(--f-print);background:var(--tint);border-right:1.5px solid var(--ink)}
+dl.tb dd{min-width:0;padding:9px 12px;font-size:16px;line-height:1.5;overflow-wrap:anywhere}
+.day{position:relative;height:16px;margin:8px 0 2px;border:1.5px solid var(--ink)}
+.day s{position:absolute;inset-block:0;background:var(--ink)}
+.day u{position:absolute;top:-6px;bottom:-6px;width:3.5px;margin-left:-1.75px;background:var(--pen);box-shadow:0 0 0 1.5px var(--paper)}
+.day-l{display:flex;justify-content:space-between;font-size:11px;line-height:1.3}
+.memo{margin:12px 2px 0;color:var(--pen-text);font:400 19px/1.4 var(--f-hand)}
+.memo+.memo{margin-top:4px}
+.acts{display:grid;grid-template-columns:1fr 1.5fr;gap:10px;margin-top:16px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:56px;border:2px solid var(--ink);color:var(--ink);font:var(--ws) 22px/1 var(--f-print);text-decoration:none;transition:transform .16s var(--out),background-color .15s ease}
+.btn:active{transform:scale(.97);background-color:var(--tint)}
+.btn.map{grid-column:1/-1}
+.btn.go{background:var(--pen);border-color:var(--pen);color:var(--on-pen);font-size:26px}
+.tbw{position:relative}
+.stamp{position:absolute;right:10px;bottom:10px;width:86px;height:86px;display:grid;place-content:center;text-align:center;border:4px solid var(--pen);border-radius:50%;box-shadow:inset 0 0 0 3px var(--paper),inset 0 0 0 5px var(--pen);background:color-mix(in srgb,var(--paper) 72%,transparent);color:var(--pen);font:var(--wb) 28px/1 var(--f-print);transform:rotate(-14deg);opacity:0;pointer-events:none}
+.stamp small{font-size:15px;margin-top:4px}
+.stamp.hit{opacity:1;animation:hit .17s cubic-bezier(.5,0,.9,.6)}
+@keyframes hit{from{opacity:0;transform:rotate(-6deg) scale(1.7)}}
+.toast{position:fixed;z-index:9;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));max-width:calc(100% - 32px);padding:13px 20px;background:var(--ink);color:var(--paper);font:var(--ws) 19px/1.3 var(--f-print);transform:translate(-50%,24px);opacity:0;pointer-events:none;transition:transform .3s var(--out),opacity .2s ease}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 換餐別＝撕掉上面那張 */
+::view-transition{pointer-events:none}
+::view-transition-group(*){animation-duration:.52s}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+::view-transition-image-pair(sheet){isolation:auto}
+::view-transition-old(sheet),::view-transition-new(sheet){height:100%;object-fit:cover;object-position:top;mix-blend-mode:normal}
+::view-transition-old(sheet){z-index:2;transform-origin:0 0;animation:tear .52s both}
+::view-transition-new(sheet){z-index:1;animation:none}
+@keyframes tear{
+  0%{transform:none;animation-timing-function:cubic-bezier(.3,0,.5,1)}
+  26%{transform:translateY(10px) rotate(1.6deg);animation-timing-function:cubic-bezier(.5,0,.8,.5)}
+  100%{transform:translate(-14%,115vh) rotate(13deg)}
+}
+
+@media (min-width:960px){
+  :root{--D:min(560px,74vh)}
+  body{display:grid;min-height:100vh;align-items:start;padding-top:28px}
+  .pad{max-width:1120px;width:calc(100% - 64px)}
+  .sheet{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:auto auto auto 1fr}
+  .head,.meals{grid-column:1/-1}
+  .head{padding:18px 28px 14px} h1{font-size:60px} h1 br{display:none}
+  .left{display:block;border-right:2px solid var(--ink)} .bar{position:relative}
+  .stage{height:calc(var(--D) + 76px)}
+  .hub{width:118px;height:118px;margin:-59px 0 0 -59px;font-size:64px}
+  .right .row:first-child{border-top:0}
+  .right details{max-height:none}
+  .list{max-height:420px;overflow:auto}
+  .foot{grid-column:1/-1;border-top:2px solid var(--ink);padding:16px 28px 22px}
+  dialog{margin:auto;transform:translateY(40px);opacity:0;transition-property:transform,opacity,overlay,display}
+  dialog[open]{opacity:1;transition-property:transform,opacity,overlay,display}
+  @starting-style{dialog[open]{transform:translateY(60px) rotate(-1.5deg);opacity:0}}
+}
+@media (hover:hover) and (pointer:fine){
+  .meals button:hover,.opt:hover,.price button:hover,.line-btn:hover:not(:disabled),.btn:not(.go):hover{background:var(--tint)}
+}
+@media (prefers-reduced-motion:reduce){
+  svg.ink.draw path,.stamp.hit,.slip.thud{animation:none}
+  dialog,dialog[open]{transform:none;opacity:0;transition:opacity .2s ease,overlay .2s allow-discrete,display .2s allow-discrete}
+  dialog[open]{opacity:1}
+  @starting-style{dialog[open]{transform:none;opacity:0}}
+  ::view-transition-old(sheet){animation:fadeout .2s both}
+  .hub:active:not(:disabled),.hub.spinning,.btn:active,.line-btn:active{transform:none}
+}
+@keyframes fadeout{to{opacity:0}}
+
+@media(max-width:350px){h1{font-size:29px}.when{font-size:14px;gap:2px 5px}.when b{font-size:17px;padding:0 2px}.row{grid-template-columns:62px 1fr}.line-btn{padding:0 8px;font-size:16px}.bar{gap:7px;padding-inline:12px;font-size:16px}.bar b{font-size:24px;padding:0 2px}.opt{gap:4px;padding:0 5px 0 6px;font-size:13.5px}.opt i{width:17px;height:17px}.opt em{font-size:16px}.opt svg.ink{left:5px}}
 </style>
+
 </head>
 <body>
-<div class="app">
-  <header>
-    <h1><span class="emoji">🍜</span> 善化今天吃什麼 <span class="emoji">🎡</span></h1>
-    <div class="clock" id="clock">讀取時間中…</div>
-  </header>
-
-  <div class="seg" role="tablist" aria-label="餐別">
-    <button type="button" data-meal="breakfast" role="tab"><i>🍳</i>早餐<small>5–10點半</small></button>
-    <button type="button" data-meal="lunch" role="tab"><i>☀️</i>午餐<small>11–14點</small></button>
-    <button type="button" data-meal="tea" role="tab"><i>🍰</i>下午茶<small>14–17點</small></button>
-    <button type="button" data-meal="dinner" role="tab"><i>🌆</i>晚餐<small>17–20點半</small></button>
-    <button type="button" data-meal="late" role="tab"><i>🌙</i>宵夜<small>21–2點</small></button>
-  </div>
-
-  <div class="wheel-area" id="wheelArea">
-    <svg class="pointer" id="pointer" viewBox="0 0 36 46" aria-hidden="true">
-      <path d="M18 44 L3 12 A15 15 0 1 1 33 12 Z" fill="#C1121F" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
-      <circle cx="18" cy="14" r="5" fill="#FFC93C"/>
-    </svg>
-    <div class="wheel-ring"><div><canvas id="wheel" aria-label="美食轉盤"></canvas></div></div>
-    <button type="button" class="hub" id="hubBtn" aria-label="開始轉">轉</button>
-  </div>
-
-  <button type="button" class="spin-btn" id="spinBtn">🎯 開始轉</button>
-  <p class="count" id="count"></p>
-  <button type="button" class="shuffle-btn" id="shuffleBtn">🔀 換一批</button>
-  <div class="notice" id="notice"></div>
-
-  <section class="panel" aria-label="篩選">
-    <h3>🔍 篩選條件</h3>
-    <div class="group">
-      <div class="group-title">每人價位</div>
-      <div class="chips" id="priceChips">
-        <button type="button" class="chip on" data-price="all">全部</button>
-        <button type="button" class="chip" data-price="low">$150 以下</button>
-        <button type="button" class="chip" data-price="mid">$150–300</button>
-        <button type="button" class="chip" data-price="high">$300 以上</button>
+<div class="pad">
+  <div class="glue"></div>
+  <main class="sheet">
+    <header class="head">
+      <h1>善化今天<br>吃什麼</h1>
+      <div class="when"><span>日期</span><b id="date"></b><span>時間</span><b id="time"></b></div>
+    </header>
+    <div class="meals" id="meals" role="radiogroup" aria-label="餐別">
+      <button type="button" role="radio" data-m="breakfast">早餐<small>5–10點半</small></button>
+      <button type="button" role="radio" data-m="lunch">午餐<small>11–14點</small></button>
+      <button type="button" role="radio" data-m="tea">下午茶<small>14–17點</small></button>
+      <button type="button" role="radio" data-m="dinner">晚餐<small>17–20點半</small></button>
+      <button type="button" role="radio" data-m="late">宵夜<small>21–2點</small></button>
+    </div>
+    <div class="left">
+      <div class="stage" id="stage">
+        <svg class="pen" id="pen" viewBox="0 0 30 98" aria-hidden="true">
+          <path d="M4 0H26V58L21 72H9L4 58Z" fill="var(--pen)" stroke="var(--ink)" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M4 50H26" stroke="var(--ink)" stroke-width="2.5"/>
+          <path d="M10.5 72H19.5L17 90L13 94Z" fill="var(--ink)" stroke="var(--ink)" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <canvas class="wheel" id="wheel" aria-hidden="true"></canvas>
+        <div class="empty" id="empty" hidden></div>
+        <button type="button" class="hub" id="hub" aria-label="開始轉"><span>轉</span></button>
+      </div>
+      <div class="bar">
+        <p id="count" aria-live="polite"></p>
+        <button type="button" class="line-btn" id="sound" aria-pressed="false">音效關</button>
+        <button type="button" class="line-btn" id="shuffle">換一批</button>
+        <button type="button" class="mini" id="mini" hidden>回去轉</button>
       </div>
     </div>
-    <div class="group">
-      <div class="group-title">類型（可複選）</div>
-      <div class="chips" id="typeChips">
-        <button type="button" class="chip on" data-type="all">全部</button>
-        <button type="button" class="chip" data-type="早餐">🍳 早餐</button>
-        <button type="button" class="chip" data-type="牛肉湯">🐮 牛肉湯</button>
-        <button type="button" class="chip" data-type="麵食小吃">🍜 麵食小吃</button>
-        <button type="button" class="chip" data-type="便當自助餐">🍱 便當自助餐</button>
-        <button type="button" class="chip" data-type="火鍋">🍲 火鍋</button>
-        <button type="button" class="chip" data-type="燒烤炸物滷味">🍗 燒烤炸物滷味</button>
-        <button type="button" class="chip" data-type="日韓異國料理">🍣 日韓異國料理</button>
-        <button type="button" class="chip" data-type="素食">🥬 素食</button>
-        <button type="button" class="chip" data-type="咖啡甜點冰品">🍧 咖啡甜點冰品</button>
-        <button type="button" class="chip" data-type="餐廳">🍽️ 餐廳</button>
-      </div>
+    <div class="right">
+      <section class="row"><h3>每人<br>價位</h3>
+        <div class="price" id="price" role="radiogroup" aria-label="每人價位">
+          <button type="button" role="radio" data-p="all">不限</button><button type="button" role="radio" data-p="low">150以下</button><button type="button" role="radio" data-p="mid">150–300</button><button type="button" role="radio" data-p="high">300以上</button>
+        </div></section>
+      <section class="row"><h3>類型<br>可複選</h3><div class="types" id="types"></div></section>
+      <section class="row"><h3>其他</h3><div class="stack">
+        <label class="opt"><input type="checkbox" id="openNow"><i></i>只要現在有開的</label>
+        <label class="opt"><input type="checkbox" id="noRecent"><i></i>跳過最近吃過的 3 間</label></div></section>
+      <section class="row"><h3>最近<br>吃過</h3><div class="recent" id="recent"></div></section>
+      <details id="status"><summary>今天各店營業狀態</summary>
+        <input class="find" type="search" id="find" placeholder="找店名、類型或路名" aria-label="搜尋店家">
+        <p class="hint" id="hint"></p><ul class="list" id="list"></ul></details>
     </div>
-    <label class="toggle">
-      <span>只顯示現在營業中<small>依台灣現在時間判斷</small></span>
-      <input type="checkbox" id="openNowChk">
-    </label>
-    <label class="toggle">
-      <span>排除最近吃過<small>最近選定的 3 間店不放進轉盤</small></span>
-      <input type="checkbox" id="excludeRecentChk">
-    </label>
-    <div class="group-title" style="margin-top:6px">最近吃過</div>
-    <div class="recent-list" id="recentList"></div>
-  </section>
-
-  <details class="panel" id="statusPanel">
-    <summary>📋 今天各店營業狀態</summary>
-    <input type="search" class="status-search" id="statusSearch" placeholder="搜尋全部店名、類型或路名" aria-label="搜尋店家">
-    <p class="status-hint" id="statusHint"></p>
-    <ul class="status-list" id="statusList"></ul>
-  </details>
-
-  <p class="foot"><a class="foot-report" id="footReport" href="#" target="_blank" rel="noopener" hidden>📝 回報新店／歇業／時間有誤</a><br>
+    <p class="foot"><a class="report" id="footReport" href="#" target="_blank" rel="noopener" hidden>回報新店／歇業／時間有誤</a>
     原有 28 間：Google 地圖資料，2026/12/22 查詢<br>
-    新增店家：店家粉專、品牌官網、食記等公開資料，2026/12/23 查證<br>
+    新增店家：店家粉專、品牌官網、食記等公開資料，2026/12/23–24 查證<br>
+    有紅字提醒的店：營業時間較舊，或不確定是否還在營業，出發前請先確認<br>
     找店來源：財政部稅籍登記、食藥署食品業者登錄（政府資料開放授權條款）、<a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps Foundation</a>、<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a><br>
     臨時公休以 Google 地圖為準</p>
+  </main>
 </div>
-
-<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="rName">
-  <div class="card" id="card">
-    <button type="button" class="close-x" id="closeX" aria-label="關閉">✕</button>
-    <div class="r-label">🎉 今天就決定是你了！</div>
-    <h2 class="r-name" id="rName"></h2>
-    <div class="r-meta">
-      <span class="r-rate" id="rRate"></span>
-      <span class="r-type" id="rType"></span>
-      <span class="r-status" id="rStatus"></span>
-    </div>
-    <dl class="r-rows">
-      <div><dt>主打菜</dt><dd id="rDishes"></dd></div>
-      <div><dt>推薦點法</dt><dd id="rOrder"></dd></div>
-      <div><dt>每人價位</dt><dd id="rPrice"></dd></div>
-      <div><dt>今天營業</dt><dd id="rHours"></dd></div>
-    </dl>
-    <a class="btn btn-map" id="rMap" href="#" target="_blank" rel="noopener">📍 Google 地圖確認營業</a>
-    <p class="r-note">⚠️ 臨時公休以 Google 地圖為準，出發前請點上方按鈕確認</p>
-    <div class="btn-row">
-      <button type="button" class="btn btn-go" id="goBtn">就吃這間！</button>
-      <button type="button" class="btn btn-again" id="againBtn">再抽一次</button>
-    </div>
-    <a class="r-report" id="rReport" href="#" target="_blank" rel="noopener" hidden>資料有誤？</a>
-  </div>
-</div>
-<canvas id="confetti" aria-hidden="true"></canvas>
+<dialog id="dlg" aria-labelledby="rName"><div class="slip" id="slip">
+  <p class="r-top" id="rTop"></p>
+  <button type="button" class="x" id="x" aria-label="關閉"></button>
+  <div class="name" id="nameBox"><h2 id="rName" tabindex="-1" autofocus></h2></div>
+  <div class="tbw"><dl class="tb" id="tb"></dl><div class="stamp" id="stamp" aria-hidden="true">決定<small id="stampD"></small></div></div>
+  <p class="memo" id="memo" hidden></p>
+  <p class="memo">臨時公休以 Google 地圖為準</p>
+  <div class="acts"><a class="btn map" id="map" target="_blank" rel="noopener">Google 地圖確認營業</a>
+    <button type="button" class="btn" id="again">再抽一次</button><button type="button" class="btn go" id="go">就吃這間</button></div>
+  <a class="r-report" id="rReport" href="#" target="_blank" rel="noopener" hidden>資料有誤？</a>
+</div></dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -1030,356 +1982,289 @@ const STORES = [
     });
   }
 
-  // 超過上限時隨機抽一批上轉盤；每間店被抽到的機率相同
-  function pickBatch() {
-    cands = matched;
-    if (matched.length > WHEEL_MAX) {
-      const pool = matched.slice();
-      for (let i = 0; i < WHEEL_MAX; i++) {
-        const j = i + Math.floor(Math.random() * (pool.length - i));
-        [pool[i], pool[j]] = [pool[j], pool[i]];
-      }
-      cands = pool.slice(0, WHEEL_MAX);
-    }
-    drawWheel();
-  }
 
-  function render() {
-    const now = getNow();
-    if (!state.meal) state.meal = autoMeal(now);
-    $('#clock').textContent = `台灣時間 ${now.mo}/${now.d}（${DAY_CH[now.dow]}）${pad(Math.floor(now.min / 60))}:${pad(now.min % 60)}`;
-    $$('.seg button').forEach(b => {
-      const on = b.dataset.meal === state.meal;
-      b.classList.toggle('on', on);
-      b.setAttribute('aria-selected', on);
-    });
-
-    if (!spinning) {
-      matched = computeCandidates(now);
-      const key = state.meal + matched.map(s => s.name).join('|');
-      if (key !== wheelKey) { wheelKey = key; pickBatch(); }
-    }
-
-    const n = cands.length;
-    const enough = n >= 2;
-    $('#spinBtn').disabled = !enough || spinning;
-    $('#hubBtn').disabled = !enough || spinning;
-    const total = matched.length;
-    $('#count').innerHTML = `${MEALS[state.meal].label}符合條件共 <b>${total}</b> 間` + (total > n ? `，這輪隨機放 ${n} 間` : '');
-    $('#shuffleBtn').classList.toggle('show', total > WHEEL_MAX);
-    $('#shuffleBtn').disabled = spinning;
-    const notice = $('#notice');
-    if (!enough) {
-      notice.classList.add('show');
-      if (n === 1) {
-        notice.innerHTML = `符合條件的店只有 1 間：<b>${esc(cands[0].name)}</b><br>放寬篩選條件就能轉囉！<br><button type="button" id="onlyOneBtn">直接看這間</button>`;
-        $('#onlyOneBtn').onclick = () => showResult(cands[0]);
-      } else {
-        notice.innerHTML = '😢 目前沒有符合條件的店家<br>試試切換餐別、關掉「只顯示現在營業中」或放寬篩選條件';
-      }
-    } else {
-      notice.classList.remove('show');
-    }
-
-    // 最近吃過
-    const recent = loadRecent();
-    $('#recentList').innerHTML = recent.length
-      ? recent.map(r => `<span>${esc(r)}</span>`).join('') + '<button type="button" class="link-btn" id="clearRecent">清除</button>'
-      : '<span class="empty">還沒有紀錄，抽中後按「就吃這間！」就會記住</span>';
-    const cr = $('#clearRecent');
-    if (cr) cr.onclick = () => { try { localStorage.removeItem(RECENT_KEY); } catch (e) {} render(); toast('已清除最近吃過'); };
-
-    // 營業狀態清單
-    const order = { open: 0, rest: 1, off: 2 };
-    const kw = $('#statusSearch').value.trim().toLowerCase();
-    const listed = STORES.filter(s => kw
-      ? [s.name, s.type, s.address].some(t => t && t.toLowerCase().includes(kw))
-      : servesMeal(s, now, state.meal));
-    $('#statusHint').textContent = kw ? `找到 ${listed.length} 間` : `目前列出${MEALS[state.meal].label}有營業的 ${listed.length} 間，搜尋可查全部 ${STORES.length} 間`;
-    const rows = listed.map(s => ({ s, info: dayInfo(s, now) }))
-      .sort((a, b) => order[a.info.cls] - order[b.info.cls]);
-    $('#statusList').innerHTML = rows.map(({ s, info }) =>
-      `<li><span class="badge ${info.cls}">${info.status}</span><div><div class="nm">${esc(s.name)}</div><div class="hr">${esc(info.hoursStr)}${info.detail ? '｜' + esc(info.detail) : ''}</div></div></li>`
-    ).join('');
-  }
-
+  /* ================= 介面 ================= */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const cv = $('#wheel'), ctx = cv.getContext('2d'), penEl = $('#pen');
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  // canvas 用的字體與字重，跟 CSS 變數同步
+  let FF = '', FW = '';
+  const syncFont = () => { FF = css('--f-print'); FW = css('--wb'); };
   function esc(t) { return String(t).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 
-  // ---------- 轉盤繪製 ----------
-  const canvas = $('#wheel');
-  const ctx = canvas.getContext('2d');
+  // ---------- 紅筆：圈選（單選）與打勾（複選），每次筆跡略有不同 ----------
+  function ring(el, draw, pad = 2) {
+    const old = el.querySelector(':scope>svg.ink'); if (old) old.remove();
+    const h = el.clientHeight - pad * 2, w = Math.min(el.clientWidth - pad * 2, el.id === 'nameBox' ? 1e4 : 116), left = (el.clientWidth - w) / 2; if (w < 8) return;
+    const j = k => (Math.random() - .5) * k, P = (x, y) => `${(x * w + j(w * .025)).toFixed(1)} ${(y * h + j(h * .05)).toFixed(1)}`;
+    el.insertAdjacentHTML('beforeend', `<svg class="ink${draw ? ' draw' : ''}" style="left:${left}px;top:${pad}px;width:${w}px;height:${h}px" aria-hidden="true"><path pathLength="1" d="M${P(.66, .07)} C${P(.36, -.03)} ${P(.03, .14)} ${P(.03, .5)} C${P(.03, .88)} ${P(.34, .98)} ${P(.58, .95)} C${P(.86, .92)} ${P(.99, .72)} ${P(.97, .44)} C${P(.95, .14)} ${P(.7, .02)} ${P(.4, .1)}"/></svg>`);
+  }
+  const unring = el => { const o = el.querySelector(':scope>svg.ink'); if (o) o.remove(); };
+  const tick = (el, draw) => { unring(el); el.insertAdjacentHTML('beforeend', `<svg class="ink${draw ? ' draw' : ''}" viewBox="0 0 32 32" aria-hidden="true"><path pathLength="1" d="M4 ${17 + Math.random() * 2} L11 25 C15 17 20 9 ${28 + Math.random() * 3} 3"/></svg>`); };
+  function choose(group, attr, val, draw) {
+    group.querySelectorAll('button').forEach(b => {
+      const on = b.dataset[attr] === val, was = b.getAttribute('aria-checked') === 'true';
+      b.setAttribute('aria-checked', on); b.tabIndex = on ? 0 : -1;
+      if (on && (!was || !b.querySelector('svg.ink'))) ring(b, draw); else if (!on) unring(b);
+    });
+  }
 
-  function drawWheel() {
-    const size = Math.max(200, Math.round(canvas.clientWidth || 300));
-    const dpr = Math.min(window.devicePixelRatio || 1, 3);
-    canvas.width = size * dpr; canvas.height = size * dpr;
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const r = size / 2, cx = r, cy = r;
-    ctx.clearRect(0, 0, size, size);
-    const n = cands.length;
-
-    if (n < 2) {
-      ctx.fillStyle = '#F1E3D3';
-      ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.fill();
-      ctx.fillStyle = '#B79A7D';
-      ctx.font = `700 ${Math.round(r / 9)}px ${getComputedStyle(document.body).fontFamily}`;
-      ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.fillText(n === 1 ? '只有 1 間店' : '沒有符合的店', cx, cy - r * 0.42);
-      return;
+  // ---------- 轉盤：兩色印刷＋網點，店名直書 ----------
+  let dots = null, S = 0, dpr = 1;
+  function makeDots() {
+    const c = document.createElement('canvas'), k = 5 * dpr; c.width = c.height = Math.round(k * 2);
+    const g = c.getContext('2d'); g.fillStyle = css('--ink');
+    [[.5, .5], [1.5, 1.5]].forEach(([x, y]) => { g.beginPath(); g.arc(x * k, y * k, k * .27, 0, TAU); g.fill(); });
+    dots = ctx.createPattern(c, 'repeat'); dots.setTransform(new DOMMatrix().scale(1 / dpr));
+  }
+  // 直書排版：中文一字一格，連續英數整段轉 90 度
+  const units = t => t.match(/[\x20-\x7E\u00C0-\u024F]+|./gu) || [];
+  function label(text, r, inner, maxW, color, halo, seg) {
+    const put = (u, x, y) => { if (halo) { ctx.strokeStyle = halo; ctx.lineWidth = 5; ctx.lineJoin = 'round'; ctx.strokeText(u, x, y); } ctx.fillText(u, x, y); };
+    const us = units(text).map(u => u.trim()).filter(Boolean);
+    const len = fs => us.reduce((n, u) => { if (u.length > 1 || /[!-~]/.test(u)) { ctx.font = `${FW} ${fs}px ${FF}`; return n + ctx.measureText(u).width + fs * .16; } return n + fs * (/[·・。、]/.test(u) ? .6 : 1.04); }, 0);
+    let fs = Math.min(30, maxW * .62); const room = r - inner;
+    while (fs > 11 && (len(fs) > room || fs > (r - len(fs)) * seg * .9)) fs -= .5;    // 越靠圓心格子越窄，字也不能超出格線
+    ctx.fillStyle = color; ctx.textBaseline = 'middle';
+    let y = -r;
+    for (const u of us) {
+      ctx.font = `${FW} ${fs}px ${FF}`;
+      if (u.length > 1 || /[!-~]/.test(u)) {
+        const w = ctx.measureText(u).width; if (y + w > -inner + fs) break;
+        ctx.save(); ctx.translate(0, y); ctx.rotate(Math.PI / 2); ctx.textAlign = 'left'; put(u, 0, 0); ctx.restore(); y += w + fs * .16;
+      } else { const st = fs * (/[·・。、]/.test(u) ? .6 : 1.04); ctx.textAlign = 'center'; put(u, 0, y + st / 2); y += st; }
     }
-
-    const seg = TAU / n;
-    const font = getComputedStyle(document.body).fontFamily;
-    const hubR = Math.max(28, size * 0.105) + 6;
-    for (let i = 0; i < n; i++) {
-      let ci = i % COLORS.length;
-      if (i === n - 1 && ci === 0 && n > 1) ci = 3; // 避免頭尾同色相鄰
-      const [bg, fg] = COLORS[ci];
-      const a0 = -Math.PI / 2 + i * seg, a1 = a0 + seg;
-      ctx.beginPath(); ctx.moveTo(cx, cy); ctx.arc(cx, cy, r, a0, a1); ctx.closePath();
-      ctx.fillStyle = bg; ctx.fill();
-      ctx.strokeStyle = 'rgba(255,255,255,.85)'; ctx.lineWidth = 1.5; ctx.stroke();
-
-      // 文字（沿半徑方向）
-      ctx.save();
-      ctx.translate(cx, cy);
-      ctx.rotate(a0 + seg / 2);
-      ctx.fillStyle = fg; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
-      const label = cands[i].short;
-      const outer = r - 12;
-      let fs = Math.min(19, r / 8.5, r * seg * 0.42);
-      let maxLen = 0;
-      const fit = () => {
-        maxLen = Math.min(outer - hubR, outer - (fs * 1.1) / Math.sin(Math.min(seg, Math.PI / 2)));
-        ctx.font = `800 ${fs}px ${font}`;
-        return ctx.measureText(label).width <= maxLen;
-      };
-      while (!fit() && fs > 10) fs -= 0.5;
-      let text = label;
-      if (ctx.measureText(text).width > maxLen) {
-        while (text.length > 1 && ctx.measureText(text + '…').width > maxLen) text = text.slice(0, -1);
-        text += '…';
-      }
-      ctx.fillText(text, outer, 0);
+  }
+  // sweep 0→1：順時針重新印出；win/hot：中獎格變紅、其他退淡
+  function paint({ sweep = 1, win = -1, hot = 0 } = {}) {
+    const R = S / 2, n = cands.length, ink = css('--ink'), paper = css('--paper'), pen = css('--pen'), onPen = css('--on-pen');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, S, S); ctx.translate(R, R);
+    ctx.fillStyle = paper; ctx.beginPath(); ctx.arc(0, 0, R - 1, 0, TAU); ctx.fill();
+    const rim = R - 15, seg = TAU / Math.max(1, n), inner = 84;
+    if (n > 1) for (let i = 0; i < n; i++) {
+      if ((i + 1) / n > sweep + 1e-6) break;
+      let k = i % 3; if (i === n - 1 && n % 3 === 1) k = 1;
+      const a = i * seg; ctx.save(); ctx.rotate(a);                       // 0 = 正上方
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, rim, -Math.PI / 2, -Math.PI / 2 + seg); ctx.closePath();
+      const fill = c => { ctx.fillStyle = c; ctx.fill(); };
+      if (k === 0) fill(ink); else if (k === 2) { ctx.globalAlpha = .5; fill(dots); ctx.globalAlpha = 1; }
+      if (win >= 0) { ctx.globalAlpha = i === win ? hot : hot * .72; fill(i === win ? pen : paper); ctx.globalAlpha = 1; }
+      ctx.strokeStyle = ink; ctx.lineWidth = 1.5; ctx.stroke();
+      ctx.rotate(seg / 2);
+      const hotNow = i === win && hot > .5;
+      if (win >= 0 && i !== win) ctx.globalAlpha = 1 - hot * .5;
+      const fg = hotNow ? onPen : k === 0 ? (win >= 0 && hot > .5 ? ink : paper) : ink;
+      label(cands[i].short, rim - 13, inner, Math.min(56, (rim - 60) * seg), fg, k === 2 && !hotNow ? paper : null, seg);
       ctx.restore();
     }
-    // 外圈小燈
-    const dots = Math.max(12, Math.min(24, n));
-    for (let i = 0; i < dots; i++) {
-      const a = i * TAU / dots;
-      ctx.beginPath(); ctx.arc(cx + Math.cos(a) * (r - 4), cy + Math.sin(a) * (r - 4), 2.2, 0, TAU);
-      ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.fill();
-    }
+    ctx.strokeStyle = ink; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(0, 0, rim, 0, TAU); ctx.stroke();
+    ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(0, 0, R - 2, 0, TAU); ctx.stroke();
+    if (n > 1) for (let i = 0; i < n; i++) { ctx.save(); ctx.rotate(i * seg); ctx.fillStyle = ink; ctx.beginPath(); ctx.arc(0, -(R - 8.5), 3.6, 0, TAU); ctx.fill(); ctx.restore(); }
   }
-
-  function applyRot() { canvas.style.transform = `rotate(${rot}rad)`; }
-  function indexAtPointer() {
-    const n = cands.length; if (n < 2) return -1;
-    const off = ((-rot % TAU) + TAU) % TAU;
-    return Math.min(n - 1, Math.floor(off / (TAU / n)));
-  }
-  function tickPointer() {
-    const idx = indexAtPointer();
-    if (idx !== lastIdx) {
-      lastIdx = idx;
-      const p = $('#pointer');
-      p.classList.remove('tick'); void p.getBoundingClientRect(); p.classList.add('tick');
-    }
-  }
-
-  // ---------- 轉動 ----------
-  function spin(dir) {
-    if (spinning || cands.length < 2) return;
-    dir = dir < 0 ? -1 : 1;
-    spinning = true;
-    render();
-    const duration = 3000 + Math.random() * 2000;              // 3～5 秒
-    const delta = dir * (TAU * (5 + Math.random() * 3) + Math.random() * TAU);
-    const start = rot;
+  function size() { S = cv.clientWidth; dpr = Math.min(devicePixelRatio || 1, 2); cv.width = cv.height = Math.round(S * dpr); makeDots(); }
+  let sweepId = 0;
+  async function reprint(animate) {
+    syncFont(); const id = ++sweepId, text = cands.map(s => s.short).join('');
+    // 畫到 canvas 前要先等字型載好，最多 1.2 秒。只等第一個子集字型，整串一起載會把 CDN 版也抓下來
+    try { await Promise.race([document.fonts.load(`${FW} 20px ${FF.split(',')[0]}`, text || '轉'), new Promise(r => setTimeout(r, 1200))]); } catch (e) { /* 用備援字型 */ }
+    if (id !== sweepId) return;
+    size();
+    if (!animate || reduce.matches) return paint();
     const t0 = performance.now();
-    const ease = p => 1 - Math.pow(1 - p, 4);                   // 由快到慢
-    function frame(t) {
-      const p = Math.min(1, (t - t0) / duration);
-      rot = start + delta * ease(p);
-      applyRot(); tickPointer();
-      if (p < 1) requestAnimationFrame(frame);
-      else finish();
+    (function f(t) { if (id !== sweepId) return; const p = Math.min(1, Math.max(0, (t - t0) / 420)); paint({ sweep: 1 - Math.pow(1 - p, 3) }); if (p < 1) requestAnimationFrame(f); })(t0);
+  }
+  function pickBatch(animate) {
+    cands = matched.slice();
+    if (matched.length > WHEEL_MAX) {
+      for (let i = 0; i < WHEEL_MAX; i++) { const j = i + Math.floor(Math.random() * (cands.length - i)); [cands[i], cands[j]] = [cands[j], cands[i]]; }
+      cands.length = WHEEL_MAX;
     }
-    requestAnimationFrame(frame);
+    reprint(animate);
   }
 
-  function finish() {
-    rot = ((rot % TAU) + TAU) % TAU; applyRot();
-    const store = cands[indexAtPointer()];
-    spinning = false;
-    const ua = navigator.userActivation;
-    if (navigator.vibrate && (!ua || ua.hasBeenActive)) { try { navigator.vibrate(200); } catch (e) { /* ignore */ } }
-    showResult(store);
-    render();
+  // ---------- 音效（預設關）與震動 ----------
+  let ac = null, soundOn = false; try { soundOn = localStorage.getItem('shanhuaFoodSound') === '1'; } catch (e) { /* ignore */ }
+  function snd(kind, v = 1) {
+    if (!soundOn) return; ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume();
+    const t = ac.currentTime, o = ac.createOscillator(), g = ac.createGain(); o.connect(g).connect(ac.destination);
+    if (kind === 'tick') { o.type = 'triangle'; o.frequency.setValueAtTime(1500 + 500 * v, t); o.frequency.exponentialRampToValueAtTime(500, t + .025); g.gain.setValueAtTime(.05 + .07 * v, t); g.gain.exponentialRampToValueAtTime(.0001, t + .035); o.start(t); o.stop(t + .04); }
+    else { o.type = 'sine'; o.frequency.setValueAtTime(170, t); o.frequency.exponentialRampToValueAtTime(48, t + .12); g.gain.setValueAtTime(.5, t); g.gain.exponentialRampToValueAtTime(.0001, t + .16); o.start(t); o.stop(t + .18); }
+  }
+  const buzz = ms => { try { if (navigator.vibrate && navigator.userActivation && navigator.userActivation.hasBeenActive) navigator.vibrate(ms); } catch (e) { /* iOS 沒有 */ } };
+
+  // ---------- 紅筆指針：被釘子撥動的彈簧 ----------
+  let pa = 0, pv = 0, penRun = false, lastTick = 0;
+  function penLoop() {
+    penRun = true; let last = performance.now();
+    requestAnimationFrame(function f(t) {
+      let dt = Math.min(.032, (t - last) / 1000); last = t;
+      for (let i = 0; i < 4; i++) { pv += (-900 * pa - 26 * pv) * dt / 4; pa += pv * dt / 4; }
+      penEl.style.transform = `rotate(${pa.toFixed(3)}deg)`;
+      if (Math.abs(pa) + Math.abs(pv) > .05 || spinning || dragging) requestAnimationFrame(f); else { penRun = false; penEl.style.transform = ''; }
+    });
+  }
+  const idxAt = () => { const n = cands.length; return n < 2 ? -1 : Math.min(n - 1, Math.floor((((-rot % TAU) + TAU) % TAU) / (TAU / n))); };
+  function turn(speed) {                                                     // speed：rad/s，有正負
+    cv.style.transform = `rotate(${rot}rad)`;
+    const i = idxAt(); if (i === lastIdx) return; lastIdx = i;
+    const now = performance.now(), v = Math.min(1, Math.abs(speed) / 14);
+    pv = Math.max(-420, Math.min(420, pv - Math.sign(speed || 1) * (120 + 200 * v))); if (!penRun) penLoop();
+    if (now - lastTick > 42) { lastTick = now; snd('tick', v); if (v < .35) buzz(6); }
   }
 
-  // ---------- 手指滑動轉盤 ----------
-  function angleOf(e) {
-    const b = canvas.getBoundingClientRect();
-    return Math.atan2(e.clientY - (b.top + b.height / 2), e.clientX - (b.left + b.width / 2));
-  }
-  canvas.addEventListener('pointerdown', e => {
+  // ---------- 轉動：先決定結果（每格機率相同），再倒推停點 ----------
+  function spin(dir = 1, v0 = 0) {
     if (spinning || cands.length < 2) return;
-    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
-    const a = angleOf(e);
-    dragging = { last: a, samples: [{ t: performance.now(), rot }], moved: 0 };
-    e.preventDefault();
-  });
-  canvas.addEventListener('pointermove', e => {
-    if (!dragging) return;
-    const a = angleOf(e);
-    let d = a - dragging.last;
-    if (d > Math.PI) d -= TAU; else if (d < -Math.PI) d += TAU;
-    dragging.last = a;
-    dragging.moved += Math.abs(d);
-    rot += d; applyRot(); tickPointer();
-    const now = performance.now();
-    dragging.samples.push({ t: now, rot });
-    while (dragging.samples.length > 2 && now - dragging.samples[0].t > 120) dragging.samples.shift();
-  });
-  function endDrag() {
-    if (!dragging) return;
-    const s = dragging.samples, now = performance.now();
-    const first = s[0], last = s[s.length - 1];
-    const dt = Math.max(1, last.t - first.t);
-    const v = (last.rot - first.rot) / dt;   // rad/ms
-    const fresh = now - last.t < 100;
-    const moved = dragging.moved;
-    dragging = null;
-    if (fresh && Math.abs(v) > 0.002 && moved > 0.15) spin(Math.sign(v));
-  }
-  canvas.addEventListener('pointerup', endDrag);
-  canvas.addEventListener('pointercancel', endDrag);
-
-  // ---------- 結果卡片 ----------
-  // 沒有資料的欄位整列隱藏
-  function setRow(id, html) {
-    const dd = $(id);
-    dd.innerHTML = html || '';
-    dd.parentElement.style.display = html ? '' : 'none';
-  }
-  function showResult(s) {
-    current = s;
-    const info = dayInfo(s, getNow());
-    $('#rName').textContent = s.name;
-    $('#rRate').textContent = s.rating == null ? '' : `★ ${s.rating.toFixed(1)}`;
-    $('#rRate').style.display = s.rating == null ? 'none' : '';
-    $('#rType').textContent = s.type;
-    const st = $('#rStatus');
-    st.textContent = info.status; st.className = 'r-status ' + info.cls;
-    setRow('#rDishes', (s.dishes || []).map(d => `<span class="dish">${esc(d)}</span>`).join(''));
-    setRow('#rOrder', s.order && esc(s.order));
-    setRow('#rPrice', s.price && esc(s.price));
-    $('#rHours').textContent = info.hoursStr + (info.detail ? `（${info.detail}）` : '');
-    $('#rMap').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' ' + (s.address || '台南善化'));
-    const ov = $('#overlay');
-    ov.classList.remove('show'); void ov.offsetWidth; ov.classList.add('show');
-    $('#card').scrollTop = 0;
-    confetti();
-  }
-  function closeResult() {
-    const ov = $('#overlay');
-    if (!ov.classList.contains('show')) return;
-    ov.classList.remove('show');
-    if (matched.length > WHEEL_MAX) pickBatch();                   // 每輪重抽一批
-  }
-
-  $('#goBtn').addEventListener('click', () => {
-    if (current) saveRecent(current.name);
-    closeResult(); render();
-    toast(`就決定吃 ${current ? current.short : ''}，祝用餐愉快！`);
-  });
-  $('#againBtn').addEventListener('click', () => { closeResult(); setTimeout(() => spin(1), 250); });
-  $('#closeX').addEventListener('click', closeResult);
-  $('#overlay').addEventListener('click', e => { if (e.target.id === 'overlay') closeResult(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeResult(); });
-
-  // ---------- 彩帶 ----------
-  function confetti() {
-    if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const c = $('#confetti'), g = c.getContext('2d');
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const W = c.width = innerWidth * dpr, H = c.height = innerHeight * dpr;
-    const cols = ['#E63946', '#FF9F1C', '#FFD166', '#F25C05', '#FFB703', '#2A9D8F', '#fff'];
-    const parts = Array.from({ length: 150 }, () => ({
-      x: W / 2 + (Math.random() - 0.5) * W * 0.4, y: H * 0.42,
-      vx: (Math.random() - 0.5) * 16 * dpr, vy: (-Math.random() * 15 - 5) * dpr,
-      w: (6 + Math.random() * 6) * dpr, h: (9 + Math.random() * 9) * dpr,
-      r: Math.random() * TAU, vr: (Math.random() - 0.5) * 0.35, c: cols[(Math.random() * cols.length) | 0],
-    }));
-    const t0 = performance.now(), life = 2800;
-    function f(t) {
+    spinning = true; sweepId++; paint(); render();
+    const n = cands.length, seg = TAU / n, win = Math.floor(Math.random() * n);
+    const inSeg = .16 + Math.random() * .68;                                 // 不停在線上，避免看不出是哪一間
+    const target = -(win + inSeg) * seg, turns = 4 + Math.min(4, Math.abs(v0) / 6) + Math.floor(Math.random() * 2);
+    const base = rot; let delta = ((target - rot) % TAU + TAU) % TAU; if (dir < 0) delta -= TAU;
+    delta += dir * Math.floor(turns) * TAU;
+    if (reduce.matches) { rot = target; cv.style.transform = `rotate(${rot}rad)`; return setTimeout(() => finish(win), 250); }
+    const back = v0 ? 0 : -dir * .13, T0 = v0 ? 0 : 170, T = 3600 + Math.random() * 900, t0 = performance.now(); let prev = rot, pt = t0;
+    // 起步先往後拉一點，之後摩擦減速；末段放慢讓人看得到差一格
+    const E = p => 1 - Math.pow(1 - p, 3.6);
+    requestAnimationFrame(function f(t) {
       const el = t - t0;
-      g.clearRect(0, 0, W, H);
-      g.globalAlpha = Math.max(0, 1 - Math.max(0, el - 1800) / 1000);
-      parts.forEach(p => {
-        p.vy += 0.38 * dpr; p.vx *= 0.99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
-        g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c;
-        g.fillRect(-p.w / 2, -p.h / 2 * Math.abs(Math.cos(p.r * 2)), p.w, p.h * Math.abs(Math.cos(p.r * 2)) + 1);
-        g.restore();
-      });
-      if (el < life) requestAnimationFrame(f); else g.clearRect(0, 0, W, H);
-    }
-    requestAnimationFrame(f);
+      if (el < T0) rot = base + back * Math.sin(Math.max(0, el) / T0 * Math.PI / 2);
+      else rot = base + back + (delta - back) * E(Math.min(1, (el - T0) / T));
+      const sp = (rot - prev) / Math.max(.001, (t - pt) / 1000); prev = rot; pt = t; turn(sp);
+      if (el < T0 + T) requestAnimationFrame(f); else finish(win);
+    });
+  }
+  function finish(win) {
+    rot = ((rot % TAU) + TAU) % TAU; const s = cands[win]; buzz([14, 40, 24]); snd('thud');
+    const t0 = performance.now(), D = reduce.matches ? 1 : 220;
+    requestAnimationFrame(function f(t) { const p = Math.min(1, Math.max(0, (t - t0) / D)); paint({ win, hot: p }); if (p < 1) requestAnimationFrame(f); });
+    setTimeout(() => { spinning = false; show(s); render(); }, reduce.matches ? 200 : 620);      // 先看清楚停在哪一格，再出單
   }
 
-  let toastTimer;
-  function toast(msg) {
-    const t = $('#toast'); t.textContent = msg; t.classList.add('show');
-    clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  // ---------- 手指撥盤：跟手，放開時的速度會影響圈數 ----------
+  const stage = $('#stage');
+  const ang = e => { const b = stage.getBoundingClientRect(); return Math.atan2(e.clientY - (b.top + 50 + S / 2), e.clientX - (b.left + b.width / 2)); };
+  cv.addEventListener('pointerdown', e => { if (spinning || cands.length < 2 || dragging) return; cv.setPointerCapture(e.pointerId); const a = ang(e); dragging = { id: e.pointerId, a, m: 0, s: [[performance.now(), rot]] }; });
+  cv.addEventListener('pointermove', e => {
+    if (!dragging || e.pointerId !== dragging.id) return; const a = ang(e); let d = a - dragging.a; if (d > Math.PI) d -= TAU; else if (d < -Math.PI) d += TAU;
+    dragging.a = a; dragging.m += Math.abs(d); rot += d; const now = performance.now(); dragging.s.push([now, rot]); while (dragging.s.length > 2 && now - dragging.s[0][0] > 110) dragging.s.shift();
+    turn(d * 60);
+  });
+  const drop = () => { if (!dragging) return; const { s, m } = dragging, a = s[0], b = s[s.length - 1]; dragging = null; const v = (b[1] - a[1]) / Math.max(1, b[0] - a[0]) * 1000; if (performance.now() - b[0] < 100 && Math.abs(v) > 1.6 && m > .1) spin(Math.sign(v), v); };
+  cv.addEventListener('pointerup', drop); cv.addEventListener('pointercancel', () => { dragging = null; });      // 變成捲動頁面時不要誤轉
+
+  // ---------- 畫面 ----------
+  const TYPES = ['早餐', '牛肉湯', '麵食小吃', '便當自助餐', '火鍋', '燒烤炸物滷味', '日韓異國料理', '素食', '咖啡甜點冰品', '餐廳'].filter(t => STORES.some(s => s.type === t));
+  $('#types').innerHTML = TYPES.map(t => `<button type="button" class="opt" data-t="${t}" aria-pressed="false"><i></i>${t.replace('咖啡甜點冰品', '甜點冰品').replace('燒烤炸物滷味', '炸物滷味').replace('日韓異國料理', '日韓異國')}<em></em></button>`).join('');
+  let first = true, shown = 0, cntId = 0;
+  function roll(to) {                                                       // 數字滾動，中途改變會從目前的數字接著跑
+    const id = ++cntId, from = shown, el = $('#count b'); if (!el) return; if (reduce.matches || from === to) { shown = to; el.textContent = to; return; }
+    const t0 = performance.now(); requestAnimationFrame(function f(t) { if (id !== cntId) return; const p = Math.min(1, Math.max(0, (t - t0) / 320)); shown = Math.round(from + (to - from) * (1 - Math.pow(1 - p, 3))); $('#count b').textContent = shown; if (p < 1) requestAnimationFrame(f); });
+  }
+  function render() {
+    const now = getNow(); if (!state.meal) state.meal = autoMeal(now);
+    if (document.documentElement.dataset.meal !== state.meal) { document.documentElement.dataset.meal = state.meal; $('meta[name=theme-color]').content = css('--pen'); }
+    $('#date').textContent = `${now.mo}/${now.d}（${DAY_CH[now.dow]}）`; $('#time').textContent = `${pad(Math.floor(now.min / 60))}:${pad(now.min % 60)}`;
+    choose($('#meals'), 'm', state.meal, true); choose($('#price'), 'p', state.price, !first);
+    if (!spinning) { matched = computeCandidates(now); const key = state.meal + matched.map(s => s.name + (s.address || '')).join('|'); if (key !== wheelKey) { wheelKey = key; pickBatch(true); } }
+    const n = cands.length, total = matched.length, on = n > 1;
+    const hub = $('#hub'); hub.disabled = !on || spinning; $('#mini').disabled = hub.disabled; hub.classList.toggle('none', !on); hub.classList.toggle('spinning', spinning);
+    if (!spinning) { $('#count').innerHTML = `${MEALS[state.meal].label}有<b>${shown}</b>間` + (total > n ? `<small>這輪抽 ${n} 間</small>` : ''); roll(total); }
+    $('#shuffle').hidden = total <= WHEEL_MAX; $('#shuffle').disabled = spinning;
+    const em = $('#empty'); em.hidden = on;
+    if (!on) { em.innerHTML = n ? `只剩「${esc(cands[0].short)}」符合<br><button type="button" id="one">直接看這間</button>` : '這樣選沒有店<br><button type="button" id="reset">清掉篩選</button>'; const o = $('#one'), r = $('#reset'); if (o) o.onclick = () => show(cands[0]); if (r) r.onclick = () => { state.price = 'all'; state.types.clear(); state.openNow = state.excludeRecent = false; $('#openNow').checked = $('#noRecent').checked = false; render(); }; }
+    // 每個類型後面寫出目前抽得到幾間
+    const keep = state.types; state.types = new Set(); const pool = computeCandidates(now); state.types = keep;
+    $$('#types .opt').forEach(b => { const o = state.types.has(b.dataset.t); if (o !== (b.getAttribute('aria-pressed') === 'true')) o ? tick(b, true) : unring(b); b.setAttribute('aria-pressed', o); const c = pool.filter(s => s.type === b.dataset.t).length; b.querySelector('em').textContent = c; b.classList.toggle('zero', !c); });
+    [['#openNow', state.openNow], ['#noRecent', state.excludeRecent]].forEach(([q, v]) => { const l = $(q).parentElement, has = !!l.querySelector('svg.ink'); if (v && !has) tick(l, true); if (!v) unring(l); });
+    const rc = loadRecent(); $('#recent').innerHTML = rc.length ? rc.map(r => `<span>${esc(r)}</span>`).join('') + '<button type="button" id="clr">清除</button>' : '<span class="none">選「就吃這間」就會記在這裡</span>';
+    if ($('#clr')) $('#clr').onclick = () => { try { localStorage.removeItem(RECENT_KEY); } catch (e) { /* ignore */ } render(); toast('已清除最近吃過'); };
+    if ($('#status').open) list(now);
+    first = false;
+  }
+  function list(now) {
+    const kw = $('#find').value.trim().toLowerCase(), ord = { open: 0, rest: 1, off: 2 };
+    const rows = STORES.filter(s => kw ? [s.name, s.type, s.address].some(t => t && t.toLowerCase().includes(kw)) : servesMeal(s, now, state.meal)).map(s => ({ s, i: dayInfo(s, now) })).sort((a, b) => ord[a.i.cls] - ord[b.i.cls]);
+    $('#hint').textContent = kw ? `找到 ${rows.length} 間` : `${MEALS[state.meal].label}有營業的 ${rows.length} 間，搜尋可查全部 ${STORES.length} 間`;
+    $('#list').innerHTML = rows.map(({ s, i }) => `<li class="${i.cls}"><span class="st">${i.status}</span><div><span class="nm">${esc(s.name)}</span><br>${esc(i.hoursStr)}${i.detail ? `（${esc(i.detail)}）` : ''}${s.hoursNote ? `<span class="old">${esc(s.hoursNote)}</span>` : ''}</div></li>`).join('');
   }
 
-  // ---------- 控制項 ----------
-  // 還沒有任何店家的類型先隱藏
-  const typeBtns = $$('#typeChips .chip').filter(c => c.dataset.type !== 'all' && STORES.some(s => s.type === c.dataset.type));
-  $$('#typeChips .chip').forEach(c => { c.hidden = c.dataset.type !== 'all' && !typeBtns.includes(c); });
+  // ---------- 結果單 ----------
+  const dlg = $('#dlg');
+  function show(s) {
+    current = s; const now = getNow(), i = dayInfo(s, now), m = s.name.match(/^(.*?)（(.*)）$/);
+    $('#rTop').textContent = `${MEALS[state.meal].label}就吃`;
+    $('#rName').innerHTML = m ? `${esc(m[1])}<small>${esc(m[2])}</small>` : esc(s.name);
+    const pc = x => (Math.min(1440, Math.max(0, x)) / 14.4).toFixed(2);
+    const bars = [...carryRanges(s, now), ...i.ranges].map(([a, b]) => `<s style="left:${pc(a)}%;width:${(pc(b) - pc(a)).toFixed(2)}%"></s>`).join('');
+    const rows = [['現在', `${i.status}${i.detail ? `，${esc(i.detail)}` : ''}<div class="day" aria-hidden="true">${bars}<u style="left:${pc(now.min)}%"></u></div><div class="day-l" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>`],
+      ['今天', esc(i.hoursStr)], ['招牌', (s.dishes || []).map(esc).join('、')], ['點法', s.order && esc(s.order)], ['價位', s.price && esc(s.price)], ['評分', s.rating != null && `Google ${s.rating.toFixed(1)}`], ['類型', esc(s.type)], ['地址', s.address && esc(s.address.replace('台南市善化區', ''))]];
+    $('#tb').innerHTML = rows.filter(r => r[1]).map(r => `<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('');
+    $('#memo').hidden = !s.hoursNote; $('#memo').textContent = s.hoursNote ? '＊' + s.hoursNote : '';
+    $('#map').href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(s.name + ' ' + (s.address || '台南善化'));
+    $('#stamp').classList.remove('hit'); $('#stampD').textContent = `${now.mo}/${now.d}`;
+    dlg.showModal(); $('#slip').scrollTop = 0; ring($('#nameBox'), true, 0);
+  }
+  let onClose = null;                                                       // 從背景回來時還在轉，延到關單才做的重設
+  let busy = false;                                                        // 正在蓋章，這時不接受其他操作
+  function close() {
+    if (busy) return; dlg.close();
+    if (onClose) { onClose(); onClose = null; }
+    if (matched.length > WHEEL_MAX) pickBatch(true); else reprint(false);
+    const f = $('#hub').disabled ? $('#empty button') : $('#hub'); if (f) f.focus({ preventScroll: true });
+  }
+  $('#go').onclick = () => {
+    if (busy) return; busy = true; $('#stamp').classList.add('hit'); saveRecent(current.name);
+    setTimeout(() => { snd('thud'); buzz(28); $('#slip').classList.add('thud'); }, reduce.matches ? 0 : 160);
+    setTimeout(() => { busy = false; $('#slip').classList.remove('thud'); close(); render(); toast(`決定吃${current.short}`); }, 820);
+  };
+  $('#again').onclick = () => { if (busy) return; dlg.close(); pickBatch(false); setTimeout(() => spin(1), 260); };
+  $('#x').onclick = () => close(); dlg.addEventListener('click', e => { if (e.target === dlg) close(); }); dlg.addEventListener('cancel', e => { e.preventDefault(); close(); });
+  let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200); }
 
-  $$('.seg button').forEach(b => b.addEventListener('click', () => {
-    if (spinning) return;
-    state.meal = b.dataset.meal; state.manualMeal = true; render();
-  }));
-  $('#priceChips').addEventListener('click', e => {
-    const b = e.target.closest('.chip'); if (!b || spinning) return;
-    state.price = b.dataset.price;
-    $$('#priceChips .chip').forEach(c => c.classList.toggle('on', c === b));
-    render();
-  });
-  $('#typeChips').addEventListener('click', e => {
-    const b = e.target.closest('.chip'); if (!b || spinning) return;
-    const t = b.dataset.type;
-    if (t === 'all') state.types.clear();
-    else if (state.types.has(t)) state.types.delete(t);
-    else state.types.add(t);
-    if (state.types.size === typeBtns.length) state.types.clear(); // 全選等於全部
-    $$('#typeChips .chip').forEach(c => c.classList.toggle('on',
-      c.dataset.type === 'all' ? state.types.size === 0 : state.types.has(c.dataset.type)));
-    render();
-  });
-  $('#openNowChk').addEventListener('change', e => { state.openNow = e.target.checked; render(); });
-  $('#excludeRecentChk').addEventListener('change', e => { state.excludeRecent = e.target.checked; render(); });
-  $('#shuffleBtn').addEventListener('click', () => { if (!spinning) { pickBatch(); render(); } });
-  $('#statusSearch').addEventListener('input', () => { if (!spinning) render(); });
-  if (REPORT_URL) ['#footReport', '#rReport'].forEach(id => { $(id).href = REPORT_URL; $(id).hidden = false; });
-  $('#spinBtn').addEventListener('click', () => spin(1));
-  $('#hubBtn').addEventListener('click', () => spin(1));
-
-  let resizeTimer;
-  window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(drawWheel, 120); });
-
+  // ---------- 操作 ----------
+  let vt = null;
+  function setMeal(m) {
+    if (spinning || m === state.meal) return; state.meal = m; state.manualMeal = true;
+    if (!document.startViewTransition || scrollY > 260) return render();
+    if (vt) vt.skipTransition();
+    // 先載好字、印好新盤面再撕，露出來的就是完整的下一張
+    const v = vt = document.startViewTransition(async () => { render(); await new Promise(r => setTimeout(r, 0)); sweepId++; syncFont(); try { await Promise.race([document.fonts.load(`${FW} 20px ${FF.split(',')[0]}`, cands.map(s => s.short).join('')), new Promise(r => setTimeout(r, 400))]); } catch (e) { /* ignore */ } size(); paint(); });
+    v.finished.finally(() => { if (vt === v) vt = null; }).catch(() => {}); v.ready.catch(() => {}); snd('thud');
+  }
+  const radio = (box, attr, fn) => {
+    box.addEventListener('click', e => { const b = e.target.closest('button'); if (b) fn(b.dataset[attr]); });
+    box.addEventListener('keydown', e => { const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const a = [...box.querySelectorAll('button')], n = a[(a.indexOf(document.activeElement) + d + a.length) % a.length]; n.focus(); fn(n.dataset[attr]); });
+  };
+  radio($('#meals'), 'm', setMeal);
+  radio($('#price'), 'p', p => { if (!spinning) { state.price = p; render(); } });
+  $('#types').onclick = e => { const b = e.target.closest('.opt'); if (!b || spinning) return; const t = b.dataset.t; state.types.has(t) ? state.types.delete(t) : state.types.add(t); render(); };
+  $('#openNow').onchange = e => { state.openNow = e.target.checked; render(); };
+  $('#noRecent').onchange = e => { state.excludeRecent = e.target.checked; render(); };
+  $('#shuffle').onclick = () => { if (!spinning) { pickBatch(true); snd('tick'); } };
+  const sb = () => { $('#sound').textContent = soundOn ? '音效開' : '音效關'; $('#sound').setAttribute('aria-pressed', soundOn); };
+  $('#sound').onclick = () => { soundOn = !soundOn; try { localStorage.setItem('shanhuaFoodSound', soundOn ? '1' : '0'); } catch (e) { /* ignore */ } sb(); snd('tick', 1); }; sb();
+  // 往下捲去改篩選時，間數列黏在上面，並換成「回去轉」
+  let away = false; new IntersectionObserver(([e]) => { away = !e.isIntersecting; $('#mini').hidden = !away; $('#sound').hidden = away; }, { rootMargin: '-60px 0px 0px' }).observe($('#hub'));
+  $('#mini').onclick = () => { scrollTo({ top: 0, behavior: reduce.matches ? 'auto' : 'smooth' }); setTimeout(() => spin(1), reduce.matches ? 0 : 420); };
+  $('#hub').onclick = () => spin(1); $('#status').ontoggle = () => list(getNow()); $('#find').oninput = () => list(getNow());
+  // 新店名有子集沒收的字時，瀏覽器會去抓 CDN 版，抓到後重畫一次
+  document.fonts.addEventListener('loadingdone', () => { if (!spinning && !dragging) { syncFont(); paint(); } });
+  let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { if (!spinning) reprint(false); [['#meals'], ['#price']].forEach(([q]) => { const b = $(q + ' [aria-checked=true]'); if (b) ring(b, false); }); }, 140); });
   // 每分鐘更新一次營業狀態；從背景回來時重新判斷
   let hiddenAt = 0;
-  setInterval(() => { if (!spinning && !$('#overlay').classList.contains('show')) render(); }, 60000);
+  setInterval(() => { if (!spinning && !dlg.open) render(); }, 60000);
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) { hiddenAt = Date.now(); return; }
-    if (hiddenAt && Date.now() - hiddenAt > 30 * 60000 && !state.manualMeal) state.meal = null;
-    if (hiddenAt && Date.now() - hiddenAt > 3 * 3600000) { state.meal = null; state.manualMeal = false; }
-    if (!spinning) render();
+    const gone = hiddenAt ? Date.now() - hiddenAt : 0;
+    const wake = () => {
+      if (gone > 30 * 60000 && !state.manualMeal) state.meal = null;
+      if (gone > 3 * 3600000) { state.meal = null; state.manualMeal = false; }
+      render();
+    };
+    if (spinning) onClose = wake; else wake();                             // 還在轉就先出結果，關單後再重設
   });
+
+  if (REPORT_URL) ['#footReport', '#rReport'].forEach(id => { $(id).href = REPORT_URL; $(id).hidden = false; });
 
   // ---------- 加入主畫面（Android manifest） ----------
   try {
@@ -1387,7 +2272,7 @@ const STORES = [
     const start = location.href.split('#')[0].split('?')[0];
     const manifest = {
       name: '善化今天吃什麼', short_name: '善化吃什麼', start_url: start, scope: start,
-      display: 'standalone', background_color: '#FFF3DF', theme_color: '#FF6B35',
+      display: 'standalone', background_color: '#F7F8F3', theme_color: '#D92A1C',
       icons: [{ src: icon, sizes: '180x180', type: 'image/png', purpose: 'any' }],
     };
     const link = document.createElement('link');
@@ -1396,9 +2281,8 @@ const STORES = [
     document.head.appendChild(link);
   } catch (e) { /* ignore */ }
 
+  syncFont(); size();                                                       // 先量好尺寸，字型還沒載好就按「轉」也不會出錯
   render();
-  drawWheel();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(drawWheel);
 })();
 </script>
 </body>

@@ -1,21 +1,34 @@
-"""挑出要查證的店並分批。用法：python scripts/plan_batches.py 起始批號 間數
+"""挑出要查證的店並分批。用法：python scripts/plan_batches.py 起始批號 間數（填 all 就是剩下的全部，午餐和晚餐優先）
 條件：市區內、有招牌、門牌有粉專連結、還沒查過、不是原有店或熟店。優先早餐／下午茶／宵夜，其次地圖資料信心值高的。"""
-import json, sys
-from discover import ROOT
+import json, re, sys
+from discover import ROOT, norm
 from merge import simple
 
 CAND = ROOT / 'data' / 'candidates'
 
 
-def main(first, total, size=15):
+def choose(pool, total):
+    pick = []
+    share = {'late': .33, 'breakfast': .37, 'tea': .30}
+    for meal, r in share.items():
+        c = [t for t in pool if meal in (t['meals'] or []) and t not in pick]
+        pick += c[:round(total * r)]
+    pick += [t for t in pool if t not in pick and {'breakfast', 'tea', 'late'} & set(t['meals'] or [])][:total - len(pick)]
+    pick = pick[:total]
+    pick.sort(key=lambda t: (t['akey'].rstrip('0123456789之號'), t['akey']))
+    return pick
+
+
+def main(first, total, size=15, listing=False):
     merged = json.loads((CAND / 'merged.json').read_text('utf-8'))
     spots = {s['key']: s for s in json.loads((CAND / 'places.json').read_text('utf-8'))['spots']}
     seen = set()
     for f in (CAND / 'verify').glob('batch-*.json'):
         seen |= {(s['name'], s['address']) for s in json.loads(f.read_text('utf-8'))}
+    done = {(simple(s['name'])[:3], norm(s['address'])) for f in (ROOT / 'data' / 'verified').glob('*.json') for s in json.loads(f.read_text('utf-8'))}
     pool = []
     for t in merged:
-        if not t['inScope'] or t['nameFrom'] == 'registry' or 'existing' in t or 'known' in t or (t['name'], t['address']) in seen:
+        if not t['inScope'] or t['nameFrom'] == 'registry' or 'existing' in t or 'known' in t or (t['name'], t['address']) in seen or (t['simple'][:3], norm(t['address'])) in done:
             continue
         maps = (spots.get(t['akey']) or {}).get('maps', [])
         n = t['simple']
@@ -25,14 +38,17 @@ def main(first, total, size=15):
             conf, url = max(fb)
             pool.append(dict(t, fb=url, others=[l for _, l in fb if l != url], conf=conf, tax=any('tax' in r['sources'] for r in spots[t['akey']]['registry'])))
     pool.sort(key=lambda t: -t['conf'])
-    pick = []
-    share = {'late': .33, 'breakfast': .37, 'tea': .30}
-    for meal, r in share.items():
-        c = [t for t in pool if meal in (t['meals'] or []) and t not in pick]
-        pick += c[:round(total * r)]
-    pick += [t for t in pool if t not in pick and {'breakfast', 'tea', 'late'} & set(t['meals'] or [])][:total - len(pick)]
-    pick = pick[:total]
-    pick.sort(key=lambda t: (t['akey'].rstrip('0123456789之號'), t['akey']))
+    if total == 'all':
+        main_meal = lambda t: not {'lunch', 'dinner'} & set(t['meals'] or [])
+        street = lambda t: (main_meal(t), re.sub(r'\d.*', '', t['akey']), t['akey'])
+        pick = sorted(pool, key=street)
+        if listing:
+            for t in pick:
+                print(t['name'], t['akey'], '/'.join(t['meals'] or []), sep='|')
+            print(len(pick))
+            return
+    else:
+        pick = choose(pool, total)
     for i in range(0, len(pick), size):
         b = first + i // size
         (CAND / 'verify' / f'batch-{b:02d}.json').write_text(json.dumps([dict(
@@ -45,4 +61,4 @@ def main(first, total, size=15):
 
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
-    main(int(sys.argv[1]), int(sys.argv[2]))
+    main(int(sys.argv[1]), sys.argv[2] if sys.argv[2] == 'all' else int(sys.argv[2]), listing='--list' in sys.argv)

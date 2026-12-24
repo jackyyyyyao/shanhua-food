@@ -1,0 +1,717 @@
+[
+ {
+  "name": "舞奇雞善化店",
+  "address": "台南市善化區中山路48之13號",
+  "village": "光文里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": [
+   [
+    "一二三四五",
+    "14:30-20:00"
+   ]
+  ],
+  "hoursText": "週一至五 14:30–20:00（公告圖只寫週一到週五，週末未寫明）",
+  "holidays": [],
+  "price": "$105–130",
+  "priceMin": 105,
+  "priceMax": 130,
+  "dishes": [
+   "酥皮雞排",
+   "脆皮雞排",
+   "卡啦雞腿"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0973-953-999",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/johnsonliujz/",
+    "date": "2026-12-09",
+    "note": "粉專貼文：12月耶誕優惠"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/johnsonliujz/",
+    "date": "2026-12-09",
+    "note": "12/9 貼文公告圖寫營業時間：週一到週五 14:30-20:00"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/johnsonliujz/",
+    "date": "2026-12-09",
+    "note": "粉專簡介與公告圖地址"
+   },
+   {
+    "field": "price",
+    "url": "https://www.facebook.com/photo/?fbid=1132402339777844&set=pcb.1132402493111162",
+    "date": "2026-12-09",
+    "note": "貼文附菜單：雞排 105–115，套餐加購另計"
+   }
+  ],
+  "issues": [
+   "11/2 貼文公告部分商品調價",
+   "地圖分類為餐車攤位；粉專分類為小吃攤，是否固定店面未確認",
+   "price 為雞排單品至含加購的估計，菜單另有 45–75 元小份炸物",
+   "主對話已核對公告圖：週一到週五 14:30–20:00"
+  ]
+ },
+ {
+  "name": "鵝肉林仔",
+  "address": "台南市善化區中山路491號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "粉專 https://www.facebook.com/224284364295495 顯示目前無法查看此內容",
+   "網路搜尋沒有找到任何食記或店家頁面",
+   "列 B 僅依清單的稅籍登記（稅籍名「鵝肉林」，無查證網址）；清單電話 +88665811023 未能查證",
+   "地圖信心值低（0.13），是否仍存在請人工確認"
+  ]
+ },
+ {
+  "name": "尋飽",
+  "address": "台南市善化區中山路496號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-9428",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "二三四五六",
+    "16:30-20:30"
+   ]
+  ],
+  "oldHoursNote": "粉專營業時間欄，約 4 年前更新 https://www.facebook.com/people/%E5%B0%8B%E9%A3%BD/100077755458427/",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E5%B0%8B%E9%A3%BD/100077755458427/",
+    "date": "2023-01-06",
+    "note": "粉專可見的最新貼文"
+   }
+  ],
+  "issues": [
+   "可見最新貼文為 2023-01-06，沒有近期活動證據；非稅籍登記",
+   "舊時間（約 4 年前）：週二至六 16:30–20:30，週一、日未營業",
+   "粉專只寫 Shanhua，沒有門牌；地址沿用清單，未能查證"
+  ]
+ },
+ {
+  "name": "善化土地公臭豆腐",
+  "address": "台南市善化區中山路498之1號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": [
+   "tea"
+  ],
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/100190168895489",
+    "date": null,
+    "note": "頁面顯示目前無法查看此內容"
+   }
+  ],
+  "issues": [
+   "C 原因：找不到可靠證據證明店家存在（粉專無法查看、搜尋無結果、非稅籍登記）；不是有歇業證據",
+   "清單電話 +886989590798 未能查證",
+   "地圖信心值偏低（0.41）；若有人現場看過可改列"
+  ]
+ },
+ {
+  "name": "千代婆婆 肉豕とんかつ",
+  "address": "台南市善化區中山路510號",
+  "village": "頂街里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": [
+   [
+    "二三四五六日",
+    "11:00-14:00,17:00-21:00"
+   ]
+  ],
+  "hoursText": "週二至日 11:00–14:00、17:00–21:00，週一休",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "低溫烹調豚梅花豬排"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "0921-054-986",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E5%8D%83%E4%BB%A3%E5%A9%86%E5%A9%86-%E8%82%89%E8%B1%95%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4/61586348296305/",
+    "date": "2026-12-22",
+    "note": "店家貼文：12/22（二）有開"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.facebook.com/people/%E5%8D%83%E4%BB%A3%E5%A9%86%E5%A9%86-%E8%82%89%E8%B1%95%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4/61586348296305/",
+    "date": "2026-01-24",
+    "note": "粉專營業時間，顯示約 11 個月前更新（日期為推算）"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E5%8D%83%E4%BB%A3%E5%A9%86%E5%A9%86-%E8%82%89%E8%B1%95%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4/61586348296305/",
+    "date": "2026-12-22",
+    "note": "貼文與簡介地址"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/people/%E5%8D%83%E4%BB%A3%E5%A9%86%E5%A9%86-%E8%82%89%E8%B1%95%E3%81%A8%E3%82%93%E3%81%8B%E3%81%A4/61586348296305/",
+    "date": null,
+    "note": "粉專簡介：招牌豚梅花低溫烹調"
+   }
+  ],
+  "issues": [
+   "營業時間欄約 11 個月前更新，接近 12 個月門檻",
+   "最新貼文特別寫「有開唷」，可能有臨時公休，建議出發前確認",
+   "查不到菜單價位；相片分頁跳出登入視窗，未再查看",
+   "清單註記：稅籍名稱登記在 514 號旁土地"
+  ]
+ },
+ {
+  "name": "古都海鮮碳烤",
+  "address": "台南市善化區中山路514號",
+  "village": "頂街里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-2631",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/pages/%E5%8F%A4%E9%83%BD%E6%B5%B7%E9%AE%AE%E7%A2%B3%E7%83%A4/177653385603580/",
+    "date": null,
+    "note": "非官方粉絲專頁，列中山路514號與電話；尚無貼文"
+   }
+  ],
+  "issues": [
+   "沒有任何有日期的活動證據；僅清單稅籍登記與非官方頁（2011 年建立）",
+   "同門牌另有貝殼小姐雞蛋糕-善化店、正宗福州口味，可能是舊店",
+   "地圖信心值偏低（0.38）"
+  ]
+ },
+ {
+  "name": "阿霞麵店",
+  "address": "台南市善化區中山路53號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "陽春麵",
+   "切料"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-583-2181",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二四五",
+    "10:30-15:00,16:30-19:00"
+   ],
+   [
+    "六日",
+    "10:00-16:30"
+   ]
+  ],
+  "oldHoursNote": "名錄頁，2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/68802/",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/pages/%E9%98%BF%E9%9C%9E%E9%BA%B5%E5%BA%97/280534628648412/",
+    "date": "2026-12-08",
+    "note": "非官方頁的顧客打卡貼文；另清單稅籍登記"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/pages/%E9%98%BF%E9%9C%9E%E9%BA%B5%E5%BA%97/280534628648412/",
+    "date": null,
+    "note": "非官方頁列中山路53號與電話"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/pages/%E9%98%BF%E9%9C%9E%E9%BA%B5%E5%BA%97/280534628648412/",
+    "date": "2026-12-08",
+    "note": "顧客打卡貼文提到陽春麵、切料"
+   },
+   {
+    "field": "hours",
+    "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/68802/",
+    "date": "2023-09-21",
+    "note": "名錄頁；星期三 休息"
+   }
+  ],
+  "issues": [
+   "查不到營業時間與價位（只有非官方頁，搜尋無食記）",
+   "搜尋摘要中的公司資料站寫中山路69號，與53號不同（僅搜尋摘要，未採用）",
+   "另有同名不同址：阿霞麵店＠中山路224號",
+   "同門牌另有（名稱略）（稅籍）與 Isaac Toast（地圖），新舊關係不明；打卡貼文未寫門牌，請確認指的是本店"
+  ],
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變；地址有中山路 53 號和 69 號兩種寫法"
+ },
+ {
+  "name": "万滋商店-醬煎豬排專賣店",
+  "address": "台南市善化區中山路540之1號",
+  "village": "頂街里",
+  "type": "日韓異國料理",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$300–360",
+  "priceMin": 300,
+  "priceMax": 360,
+  "dishes": [
+   "醬燒厚切煎豬排",
+   "生薑燒豬排",
+   "咖哩豬排"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-8799",
+  "status": "A",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二四五六日",
+    "11:00-14:00,17:00-21:00"
+   ]
+  ],
+  "oldHoursNote": "食記 2025-07-02（週三公休、另有不定休）https://blog.toko9463.net/%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96%E3%80%82%E4%B8%87%E6%BB%8B%E5%95%86%E5%BA%97-%E9%86%AC%E7%85%8E%E8%B1%AC%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E4%B8%87%E6%BB%8B%E5%95%86%E5%BA%97-%E9%86%AC%E7%85%8E%E8%B1%AC%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97/61573945431629/",
+    "date": "2026-10-23",
+    "note": "店家貼文：店休一日"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E4%B8%87%E6%BB%8B%E5%95%86%E5%BA%97-%E9%86%AC%E7%85%8E%E8%B1%AC%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97/61573945431629/",
+    "date": "2026-10-23",
+    "note": "粉專簡介地址與電話"
+   },
+   {
+    "field": "price",
+    "url": "https://blog.toko9463.net/%E5%8F%B0%E5%8D%97%E5%96%84%E5%8C%96%E3%80%82%E4%B8%87%E6%BB%8B%E5%95%86%E5%BA%97-%E9%86%AC%E7%85%8E%E8%B1%AC%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97",
+    "date": "2025-07-02",
+    "note": "醬燒厚切煎豬排套餐 $300"
+   },
+   {
+    "field": "price",
+    "url": "https://ifoodie.tw/restaurant/67efdc86927f80bfb726a12a-%E4%B8%87%E6%BB%8B%E5%95%86%E5%BA%97-%E9%86%AC%E7%85%8E%E8%B1%AC%E6%8E%92%E5%B0%88%E8%B3%A3%E5%BA%97",
+    "date": null,
+    "note": "愛食記均消 $360"
+   },
+   {
+    "field": "dishes",
+    "url": "https://niceclaup313.pixnet.net/blog/posts/8234594183",
+    "date": "2025-04-04",
+    "note": "厚切醬煎豬排：醬燒、生薑燒、川辣、咖哩"
+   }
+  ],
+  "issues": [
+   "營業時間沒有近 12 個月佐證，hours 填 null",
+   "舊時間（約 2 年前，粉專欄）：週一、二、五、六、日 11:30–14:00、17:30–21:00，週三、四未營業",
+   "舊時間（2025-04-04 食記）：11:30–14:00、17:30–21:00，週三、四休",
+   "舊時間（2025-07-02 食記）：11:00–14:00、17:00–21:00，週三公休、不定休",
+   "愛食記頁目前顯示今日營業 11:00–14:00、17:00–21:00（無完整週表、非官方頁）",
+   "網路另有「昭和日式洋食」主打醬煎豬排（無地址），本次未查到可判定關係的資料",
+   "IG https://www.instagram.com/wanzi_stores/ 簡介無營業時間"
+  ],
+  "hoursLabel": "營業時間是約 1 年前的資料，可能有變"
+ },
+ {
+  "name": "後頭厝",
+  "address": "台南市善化區中山路571號",
+  "village": "文正里",
+  "type": "餐廳",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [
+   "泰式椒麻雞",
+   "一品松坂肉",
+   "櫻花蝦炒飯"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-3837",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "17:30-22:00"
+   ]
+  ],
+  "oldHoursNote": "食記，2018-05-12 https://smith1113422.pixnet.net/blog/posts/9463037786",
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/pages/%E5%96%84%E5%8C%96%20%E5%BE%8C%E9%A0%AD%E5%8E%9D/232918927589242/",
+    "date": "2026-03-11",
+    "note": "非官方頁的顧客打卡貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://www.foodpanda.com.tw/restaurant/dfoi/hou-tou-cuo-re-chao/reviews",
+    "date": null,
+    "note": "僅搜尋摘要（頁面 403）：「後頭厝熱炒」有 2026 年 8 月的評論"
+   },
+   {
+    "field": "address",
+    "url": "https://sweetydorothy.pixnet.net/blog/posts/7110656954",
+    "date": "2015-05-20",
+    "note": "食記地址與電話"
+   },
+   {
+    "field": "dishes",
+    "url": "https://sweetydorothy.pixnet.net/blog/posts/7110656954",
+    "date": "2015-05-20",
+    "note": "2015 年食記所點菜色"
+   },
+   {
+    "field": "hours",
+    "url": "https://smith1113422.pixnet.net/blog/posts/9463037786",
+    "date": "2018-05-12",
+    "note": "食記；PM:17:30~PM:22:00"
+   }
+  ],
+  "issues": [
+   "非稅籍登記；最近的活動證據超過 90 天（3 月打卡；8 月外送評論僅見搜尋摘要），列 B，可能仍營業，建議電話確認",
+   "菜色取自 2015 年食記，當時單品 60–150 元，價位太舊未填",
+   "查不到營業時間",
+   "清單另有「台灣情 古早心」同電話，本次未查到可判定的資料，招牌名待定"
+  ],
+  "hoursLabel": "不確定是否還在營業（最後查到的動態是 2026 年 3 月）；營業時間是約 9 年前的資料，可能有變"
+ },
+ {
+  "name": "古早味 品汯大鍋菜",
+  "address": "台南市善化區中山路599之6號",
+  "village": "頂街里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/454123184461219",
+    "date": null,
+    "note": "頁面顯示目前無法查看此內容"
+   }
+  ],
+  "issues": [
+   "C 原因：找不到可靠證據證明店家存在（粉專無法查看、搜尋無結果、非稅籍登記）；不是有歇業證據",
+   "清單電話 +88665818990 未能查證",
+   "地圖信心值低（0.25）"
+  ]
+ },
+ {
+  "name": "禾香麵食館",
+  "address": "台南市善化區中山路599號",
+  "village": "頂街里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-581-9965",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/HeXiangMianShi/",
+    "date": "2014-07-28",
+    "note": "粉專「禾香麵食」可見的最新貼文"
+   }
+  ],
+  "issues": [
+   "只有舊資料與清單稅籍登記，沒有近期活動證據",
+   "粉專沒有寫地址，地址沿用清單；電話與清單一致",
+   "同門牌另有拉亞漢堡，是否仍在 599 號請確認"
+  ]
+ },
+ {
+  "name": "小南便當",
+  "address": "台南市善化區中山路72號",
+  "village": "光文里",
+  "type": "便當自助餐",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": "06-585-0946",
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": [
+   [
+    "一二三四五六日",
+    "09:30-20:00"
+   ]
+  ],
+  "oldHoursNote": "來源沒寫公休日；2020-11-21 發布的整理文 https://hsimufei.pixnet.net/blog/posts/46509768",
+  "evidence": [
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/people/%E5%B0%8F%E5%8D%97%E6%8E%92%E9%AA%A8%E4%BE%BF%E7%95%B6/100066432370173/",
+    "date": null,
+    "note": "粉專「小南排骨便當」地址與電話；沒有貼文"
+   },
+   {
+    "field": "status",
+    "url": "https://hsimufei.pixnet.net/blog/posts/46509768",
+    "date": "2020-11-21",
+    "note": "舊整理文列小南便當善化店"
+   }
+  ],
+  "issues": [
+   "沒有 180 天內的活動證據；清單稅籍登記在 72、76 號",
+   "粉專標示「24 小時營業」，沒有更新時間且與其他來源矛盾，未採用",
+   "舊時間（2020 年整理文）：09:30–20:00，未寫公休日",
+   "另有同名條目「小南便當＠中山路76號」，可能同一家",
+   "招牌名有「小南便當」與「小南排骨便當」兩種寫法"
+  ]
+ },
+ {
+  "name": "萬八廣東腸粉",
+  "address": "台南市善化區中山路85號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": "$100–190",
+  "priceMin": 100,
+  "priceMax": 190,
+  "dishes": [
+   "廣東腸粉",
+   "滷鴨血"
+  ],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "C",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/people/%E8%90%AC%E5%85%AB%E5%BB%A3%E6%9D%B1%E8%85%B8%E7%B2%89/100064254422854/",
+    "date": "2026-12-16",
+    "note": "店家貼文：餐車到嘉義彌陀夜市"
+   },
+   {
+    "field": "dishes",
+    "url": "https://www.facebook.com/people/%E8%90%AC%E5%85%AB%E5%BB%A3%E6%9D%B1%E8%85%B8%E7%B2%89/100064254422854/",
+    "date": "2026-12-16",
+    "note": "貼文提到廣東腸粉、招牌滷鴨血"
+   },
+   {
+    "field": "price",
+    "url": "https://www.ubereats.com/tw/store/%E8%90%AC%E5%85%AB%E5%BB%A3%E6%9D%B1%E8%85%B8%E7%B2%89/RToCmAyXXbCtnq5LUTeRmQ",
+    "date": null,
+    "note": "僅搜尋摘要（頁面 403）：臺南萬八廣東腸粉，腸粉 100–190 元"
+   }
+  ],
+  "issues": [
+   "店家自稱餐車且會到嘉義夜市出攤，善化是否有固定出攤點／時間未證實，是否收錄請主對話判斷",
+   "地址 85 號僅來自清單，沒有查證網址；85 號登記多個攤商",
+   "價位為外送平台價（通常偏高），且只見搜尋摘要",
+   "查不到營業時間；清單電話 +886906318181 未能查證",
+   "主對話：流動餐車，沒有善化固定攤位的證據，不收"
+  ]
+ },
+ {
+  "name": "小貨車鹹水雞",
+  "address": "台南市善化區中山路85號",
+  "village": "光文里",
+  "type": "麵食小吃",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://data.gov.tw/dataset/9400",
+    "date": "2026-12-24",
+    "note": "門牌有餐飲稅籍（名稱未必是同一家）"
+   }
+  ],
+  "issues": [
+   "粉專 https://www.facebook.com/100955925626901 顯示目前無法查看此內容",
+   "網路搜尋沒有找到本店資料",
+   "列 B 僅依清單的稅籍登記（無查證網址）",
+   "店名像行動餐車，是否流動攤位未證實；地圖信心值低（0.31）",
+   "清單電話 +886983115265 未能查證"
+  ]
+ },
+ {
+  "name": "香串串烤肉",
+  "address": "台南市善化區中正路269號",
+  "village": "文昌里",
+  "type": "燒烤炸物滷味",
+  "meals": null,
+  "hours": null,
+  "hoursText": "",
+  "holidays": [],
+  "price": null,
+  "priceMin": null,
+  "priceMax": null,
+  "dishes": [],
+  "order": null,
+  "rating": null,
+  "phone": null,
+  "status": "B",
+  "checkedAt": "2026-12-24",
+  "oldHours": null,
+  "oldHoursNote": null,
+  "evidence": [
+   {
+    "field": "status",
+    "url": "https://www.facebook.com/pages/%E9%A6%99%E4%B8%B2%E4%B8%B2%E7%83%A4%E8%82%89/197257000288640/",
+    "date": "2019-03-22",
+    "note": "非官方頁的顧客打卡貼文"
+   },
+   {
+    "field": "address",
+    "url": "https://www.facebook.com/pages/%E9%A6%99%E4%B8%B2%E4%B8%B2%E7%83%A4%E8%82%89/197257000288640/",
+    "date": null,
+    "note": "非官方頁列中正路269號"
+   }
+  ],
+  "issues": [
+   "只有 2019 年打卡，非稅籍登記，很可能已不存在；依規則暫列 B，是否改列 C 請主對話判斷",
+   "清單電話 +88665996223 未能查證",
+   "地圖信心值偏低（0.45）"
+  ]
+ }
+]

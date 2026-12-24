@@ -126,11 +126,29 @@
     "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "hours",
+    "url": "https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/146088/",
+    "date": "2023-09-21",
+    "note": "名錄頁；05:30–11:30"
    }
   ],
   "issues": [
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "05:30-11:30"
+   ],
+   [
+    "六日",
+    "06:00-12:00"
+   ]
+  ],
+  "oldHoursNote": "名錄頁，2023-09-21 https://footinder.com.tw/%E5%8F%B0%E5%8D%97%E5%B8%82%E5%96%84%E5%8C%96%E5%8D%80/146088/",
+  "hoursLabel": "營業時間是約 3 年前的資料，可能有變"
  },
  {
   "name": "拉亞漢堡（善化大成店）",
@@ -162,11 +180,29 @@
     "url": "https://www.laya.com.tw/store/?data_county=0&data_district=0&keyword_pc=善化",
     "date": "2026-12-23",
     "note": "品牌官網"
+   },
+   {
+    "field": "hours",
+    "url": "https://www.ubereats.com/tw/store/%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1-%E5%96%84%E5%8C%96%E5%A4%A7%E6%88%90%E5%BA%97/mXf_4OD8Q7SYRbhRqtKijw",
+    "date": null,
+    "note": "搜尋摘要，未開啟原頁；上午05:45 - 下午12:00"
    }
   ],
   "issues": [
    "主對話：以品牌官網門市頁查證"
-  ]
+  ],
+  "oldHours": [
+   [
+    "一二三四五",
+    "05:45-11:00"
+   ],
+   [
+    "六日",
+    "05:45-12:00"
+   ]
+  ],
+  "oldHoursNote": "搜尋摘要，未開啟原頁，沒有日期 https://www.ubereats.com/tw/store/%E6%8B%89%E4%BA%9E%E6%BC%A2%E5%A0%A1-%E5%96%84%E5%8C%96%E5%A4%A7%E6%88%90%E5%BA%97/mXf_4OD8Q7SYRbhRqtKijw",
+  "hoursLabel": "時間取自外送平台的搜尋摘要，可能和店面不同"
  },
  {
   "name": "麥味登（善化光復店）",
